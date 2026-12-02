@@ -1,0 +1,4583 @@
+[
+  {
+    "code": "LS-GIMACB-MAIN",
+    "brand": "LS일렉트릭",
+    "category": "전력계측·전력량계",
+    "name": "LS일렉트릭 디지털 전력계측기 GIMAC-B MAIN TE M 5A 60Hz",
+    "model": "GIMAC-B,TE,M,5A,60Hz",
+    "summary": "LS일렉트릭 전력계측·전력량계 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-2cbfee090b.webp",
+    "tags": [
+      "LS일렉트릭",
+      "디지털전력계측기",
+      "GIMACB",
+      "에너지미터",
+      "분전반계측기",
+      "전력감시"
+    ]
+  },
+  {
+    "code": "LS-LD3410DM",
+    "brand": "LS일렉트릭",
+    "category": "전력계측·전력량계",
+    "name": "LS일렉트릭 전자식 전력량계 3상4선 3P4W 380V LD3410DM",
+    "model": "LD3410DM-040S/080S/120S",
+    "summary": "LS일렉트릭 전력계측·전력량계 · 선택 규격 3종 (3상4선 40(10)A 일반형 ~ 3상4선 120(30)A 일반형)",
+    "options": [
+      "3상4선 40(10)A 일반형",
+      "3상4선 80(20)A 일반형",
+      "3상4선 120(30)A 일반형"
+    ],
+    "image": "/assets/catalog/cat-53bf6fbd95.webp",
+    "tags": [
+      "LS일렉트릭",
+      "3상전력량계",
+      "전자식전력량계",
+      "3상4선계량기",
+      "LD3410DM",
+      "전기계량기"
+    ]
+  },
+  {
+    "code": "LS-LD1210DM",
+    "brand": "LS일렉트릭",
+    "category": "전력계측·전력량계",
+    "name": "LS일렉트릭 전자식 전력량계 단상 1P2W 220V LD1210DM 회전형",
+    "model": "LD1210DM-040S/080S/120S",
+    "summary": "LS일렉트릭 전력계측·전력량계 · 선택 규격 3종 (단상 40(10)A 일반형 ~ 단상 120(30)A 일반형)",
+    "options": [
+      "단상 40(10)A 일반형",
+      "단상 80(20)A 일반형",
+      "단상 120(30)A 일반형"
+    ],
+    "image": "/assets/catalog/cat-a936a2e0b6.webp",
+    "tags": [
+      "LS일렉트릭",
+      "전자식전력량계",
+      "전기계량기",
+      "단상계량기",
+      "LD1210DM",
+      "적산전력계"
+    ]
+  },
+  {
+    "code": "LS-TOR-MT6395",
+    "brand": "LS일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "LS일렉트릭 열동형 과부하계전기 TOR MT-63/3H MT-95/3H 3소자",
+    "model": "Metasol MT-63/3H · MT-95/3H",
+    "summary": "LS일렉트릭 전자접촉기·계전기 · 선택 규격 8종 (MT-63/3H 30A (24~36A) ~ MT-95/3H 90A (80~100A))",
+    "options": [
+      "MT-63/3H 30A (24~36A)",
+      "MT-63/3H 34A (28~40A)",
+      "MT-63/3H 42A (34~50A)",
+      "MT-63/3H 54A (45~65A)",
+      "MT-95/3H 65A (54~75A)",
+      "MT-95/3H 74A (63~85A)",
+      "MT-95/3H 83A (70~95A)",
+      "MT-95/3H 90A (80~100A)"
+    ],
+    "image": "/assets/catalog/cat-dc89bef381.webp",
+    "tags": [
+      "LS일렉트릭",
+      "과부하계전기",
+      "과전류계전기",
+      "MT63",
+      "MT95",
+      "열동계전기"
+    ]
+  },
+  {
+    "code": "LS-TOR-MT32",
+    "brand": "LS일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "LS일렉트릭 열동형 과부하계전기 TOR MT-32/3H 3소자 MC용",
+    "model": "Metasol MT-32/3H",
+    "summary": "LS일렉트릭 전자접촉기·계전기 · 선택 규격 9종 (MT-32/3H 2.1A (1.6~2.5A) ~ MT-32/3H 34A (28~40A))",
+    "options": [
+      "MT-32/3H 2.1A (1.6~2.5A)",
+      "MT-32/3H 3.3A (2.5~4A)",
+      "MT-32/3H 5A (4~6A)",
+      "MT-32/3H 7.5A (6~9A)",
+      "MT-32/3H 11A (9~13A)",
+      "MT-32/3H 15A (12~18A)",
+      "MT-32/3H 21.5A (18~25A)",
+      "MT-32/3H 27A (22~32A)",
+      "MT-32/3H 34A (28~40A)"
+    ],
+    "image": "/assets/catalog/cat-537c6df6cf.webp",
+    "tags": [
+      "LS일렉트릭",
+      "과부하계전기",
+      "열동계전기",
+      "과전류계전기",
+      "MT32",
+      "모터보호"
+    ]
+  },
+  {
+    "code": "LS-MC-130A225A",
+    "brand": "LS일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "LS일렉트릭 대용량 전자접촉기 MC-130a~225a AC/DC220V 3극",
+    "model": "Metasol MC-130a~225a",
+    "summary": "LS일렉트릭 전자접촉기·계전기 · 선택 규격 4종 (MC-130a 130A 60kW ~ MC-225a 225A 132kW)",
+    "options": [
+      "MC-130a 130A 60kW",
+      "MC-150a 150A 75kW",
+      "MC-185a 185A 90kW",
+      "MC-225a 225A 132kW"
+    ],
+    "image": "/assets/catalog/cat-d860a1be2e.webp",
+    "tags": [
+      "LS일렉트릭",
+      "대용량전자접촉기",
+      "MC130a",
+      "MC150a",
+      "MC185a",
+      "MC225a"
+    ]
+  },
+  {
+    "code": "LS-MC-32A100A",
+    "brand": "LS일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "LS일렉트릭 전자접촉기 Metasol MC-32a~100a AC220V 2a2b",
+    "model": "Metasol MC-32a~100a",
+    "summary": "LS일렉트릭 전자접촉기·계전기 · 선택 규격 7종 (MC-32a 32A 15kW ~ MC-100a 105A 55kW)",
+    "options": [
+      "MC-32a 32A 15kW",
+      "MC-40a 40A 18.5kW",
+      "MC-50a 50A 22kW",
+      "MC-65a 65A 30kW",
+      "MC-75a 75A 37kW",
+      "MC-85a 85A 45kW",
+      "MC-100a 105A 55kW"
+    ],
+    "image": "/assets/catalog/cat-6dc9e752c2.webp",
+    "tags": [
+      "LS일렉트릭",
+      "전자접촉기",
+      "MC32a",
+      "MC40a",
+      "MC50a",
+      "MC65a"
+    ]
+  },
+  {
+    "code": "LS-MC-9B22B",
+    "brand": "LS일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "LS일렉트릭 전자접촉기 Metasol MC-9b 12b 18b 22b AC220V",
+    "model": "Metasol MC-9b~22b",
+    "summary": "LS일렉트릭 전자접촉기·계전기 · 선택 규격 4종 (MC-9b 9A 4kW ~ MC-22b 22A 11kW)",
+    "options": [
+      "MC-9b 9A 4kW",
+      "MC-12b 12A 5.5kW",
+      "MC-18b 18A 7.5kW",
+      "MC-22b 22A 11kW"
+    ],
+    "image": "/assets/catalog/cat-85348d405b.webp",
+    "tags": [
+      "LS일렉트릭",
+      "전자접촉기",
+      "마그네트스위치",
+      "Metasol",
+      "MC9b",
+      "MC12b"
+    ]
+  },
+  {
+    "code": "LS-ABL804C",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 한류형 배선용차단기 MCCB ABL 804c 4P 700A~800A",
+    "model": "ABL 804c 4P",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 2종 (700A ~ 800A)",
+    "options": [
+      "700A",
+      "800A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "한류형차단기",
+      "ABL804c",
+      "85kA차단기",
+      "MCCB800A",
+      "4P차단기"
+    ]
+  },
+  {
+    "code": "LS-ABS1204B",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 초대용량 배선용차단기 MCCB ABS 1204b 4P 1200A",
+    "model": "ABS 1204b 4P 1200A",
+    "summary": "LS일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "ABS1204b",
+      "1200A차단기",
+      "MCCB1200A",
+      "4P차단기"
+    ]
+  },
+  {
+    "code": "LS-ABS1004B",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 초대용량 배선용차단기 MCCB ABS 1004b 4P 1000A",
+    "model": "ABS 1004b 4P 1000A",
+    "summary": "LS일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "ABS1004b",
+      "1000A차단기",
+      "MCCB1000A",
+      "4P차단기"
+    ]
+  },
+  {
+    "code": "LS-ABS804C",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 배선용차단기 MCCB ABS 804c 4P 700A~800A",
+    "model": "ABS 804c 4P",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 2종 (700A ~ 800A)",
+    "options": [
+      "700A",
+      "800A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "ABS804c",
+      "MCCB800A",
+      "4P차단기",
+      "800A차단기"
+    ]
+  },
+  {
+    "code": "LS-ABS803C",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 배선용차단기 MCCB ABS 803c 3P 700A~800A",
+    "model": "ABS 803c 3P",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 2종 (700A ~ 800A)",
+    "options": [
+      "700A",
+      "800A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "ABS803c",
+      "MCCB800A",
+      "800A차단기",
+      "고차단차단기"
+    ]
+  },
+  {
+    "code": "LS-ABS603C",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 배선용차단기 MCCB ABS 603c 3P 500A~630A",
+    "model": "ABS 603c 3P",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 3종 (500A ~ 630A)",
+    "options": [
+      "500A",
+      "600A",
+      "630A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "ABS603c",
+      "MCCB600A",
+      "630A차단기",
+      "고차단차단기"
+    ]
+  },
+  {
+    "code": "HD-HGM800L-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 한류형 배선용차단기 MCCB HGM800L 4P 700A~800A",
+    "model": "HGM800L 4P",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (700A ~ 800A)",
+    "options": [
+      "700A",
+      "800A"
+    ],
+    "image": "/assets/catalog/cat-2bf7ea9810.webp",
+    "tags": [
+      "HD현대일렉트릭",
+      "한류형차단기",
+      "HGM800L",
+      "MCCB800A",
+      "85kA차단기",
+      "4P차단기"
+    ]
+  },
+  {
+    "code": "HD-HGM800H-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 고차단 배선용차단기 MCCB HGM800H 4P 700A~800A",
+    "model": "HGM800H 4P",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (700A ~ 800A)",
+    "options": [
+      "700A",
+      "800A"
+    ],
+    "image": "/assets/catalog/cat-2bf7ea9810.webp",
+    "tags": [
+      "HD현대일렉트릭",
+      "배선용차단기",
+      "HGM800H",
+      "MCCB800A",
+      "4P차단기",
+      "고차단MCCB"
+    ]
+  },
+  {
+    "code": "HD-HGE800H-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 고차단 누전차단기 ELB HGE800H 3P 700A~800A",
+    "model": "HGE800H 3P",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (700A ~ 800A)",
+    "options": [
+      "700A",
+      "800A"
+    ],
+    "image": "/assets/catalog/cat-dbd2a62057.webp",
+    "tags": [
+      "HD현대일렉트릭",
+      "누전차단기",
+      "HGE800H",
+      "800A차단기",
+      "고차단차단기",
+      "70kA차단기"
+    ]
+  },
+  {
+    "code": "HD-HGC800",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC800 22NS F220 800A 마그네트 MC",
+    "model": "HGC800 22NS F220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-24db12936d.webp",
+    "tags": [
+      "HD현대일렉트릭",
+      "전자접촉기",
+      "HGC800",
+      "마그네트",
+      "800A전자접촉기",
+      "플랜트전기"
+    ]
+  },
+  {
+    "code": "HD-HGC500",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC500 22NS A220 500A 마그네트 MC",
+    "model": "HGC500 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-24db12936d.webp",
+    "tags": [
+      "HD현대일렉트릭",
+      "전자접촉기",
+      "HGC500",
+      "마그네트",
+      "500A전자접촉기",
+      "동력반자재"
+    ]
+  },
+  {
+    "code": "WISE-A6010",
+    "brand": "WISE",
+    "category": "압력·온도계장",
+    "name": "WISE 와이즈 봉재 써모웰 A6010 304SS 3/4PT 테이퍼 300U 주문제작",
+    "model": "A6010",
+    "summary": "WISE 압력·온도계장 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-828b66e2bd.webp",
+    "tags": [
+      "와이즈써모웰",
+      "A6010",
+      "바스톡써모웰",
+      "테이퍼써모웰",
+      "고압보호관",
+      "온도센서보호관"
+    ]
+  },
+  {
+    "code": "WISE-A5000",
+    "brand": "WISE",
+    "category": "압력·온도계장",
+    "name": "WISE 와이즈 파이프형 써모웰 A5000 304SS 1/2PT 300U 주문제작",
+    "model": "A5000",
+    "summary": "WISE 압력·온도계장 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-14f7e38303.webp",
+    "tags": [
+      "와이즈써모웰",
+      "A5000",
+      "온도계보호관",
+      "온도센서보호관",
+      "써모웰304SS",
+      "배관보호관"
+    ]
+  },
+  {
+    "code": "WISE-R221",
+    "brand": "WISE",
+    "category": "압력·온도계장",
+    "name": "WISE 와이즈 RTD 온도센서 R221 Pt100 4선식 A급 300L 주문제작",
+    "model": "R221",
+    "summary": "WISE 압력·온도계장 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-fd57389619.webp",
+    "tags": [
+      "와이즈RTD",
+      "R221",
+      "PT100온도센서",
+      "측온저항체",
+      "4선식RTD",
+      "A클래스온도센서"
+    ]
+  },
+  {
+    "code": "WISE-R121",
+    "brand": "WISE",
+    "category": "압력·온도계장",
+    "name": "WISE 와이즈 열전대 온도센서 R121 K타입 6.4파이 300L 주문제작",
+    "model": "R121",
+    "summary": "WISE 압력·온도계장 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-e8e39de834.webp",
+    "tags": [
+      "와이즈온도센서",
+      "R121",
+      "열전대",
+      "써모커플",
+      "K타입온도센서",
+      "시스열전대"
+    ]
+  },
+  {
+    "code": "WISE-T190-4Y",
+    "brand": "WISE",
+    "category": "압력·온도계장",
+    "name": "WISE 와이즈 각도조절 온도계 T190 100mm IP67 200L 주문제작",
+    "model": "T190-4Y",
+    "summary": "WISE 압력·온도계장 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-413b3b9f9e.webp",
+    "tags": [
+      "와이즈온도계",
+      "T190",
+      "각도조절온도계",
+      "에브리앵글온도계",
+      "바이메탈온도계",
+      "IP67온도계"
+    ]
+  },
+  {
+    "code": "WISE-T110-4X",
+    "brand": "WISE",
+    "category": "압력·온도계장",
+    "name": "WISE 와이즈 바이메탈 온도계 T110 100mm 1/2PT 200L 주문제작",
+    "model": "T110-4X",
+    "summary": "WISE 압력·온도계장 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-826fb06d86.webp",
+    "tags": [
+      "와이즈온도계",
+      "T110",
+      "바이메탈온도계",
+      "배관온도계",
+      "100mm온도계",
+      "산업용온도계"
+    ]
+  },
+  {
+    "code": "WISE-P421-4A",
+    "brand": "WISE",
+    "category": "압력·온도계장",
+    "name": "WISE 와이즈 올스텐 미압계 P421 100mm 1/2PT 저압압력계 주문제작",
+    "model": "P421-4A",
+    "summary": "WISE 압력·온도계장 · 선택 규격 3종 (0~5 kPa (316L · Tag+성적서) ~ 0~2 kPa (초저압 · Tag+성적서))",
+    "options": [
+      "0~5 kPa (316L · Tag+성적서)",
+      "0~10 kPa (316L · Tag+성적서)",
+      "0~2 kPa (초저압 · Tag+성적서)"
+    ],
+    "image": "/assets/catalog/cat-bcc9e5fb77.webp",
+    "tags": [
+      "와이즈미압계",
+      "P421",
+      "저압압력계",
+      "미압게이지",
+      "kPa압력계",
+      "덕트압력계"
+    ]
+  },
+  {
+    "code": "WISE-P252-4A",
+    "brand": "WISE",
+    "category": "압력·온도계장",
+    "name": "WISE 와이즈 올스텐 압력계 P252 100mm 1/2PT 316SS 주문제작",
+    "model": "P252-4A",
+    "summary": "WISE 압력·온도계장 · 선택 규격 3종 (0~4 Bar (316SS · 성적서포함) ~ 0~1 Bar (316SS · 성적서포함))",
+    "options": [
+      "0~4 Bar (316SS · 성적서포함)",
+      "0~10 Bar (316SS · 성적서포함)",
+      "0~1 Bar (316SS · 성적서포함)"
+    ],
+    "image": "/assets/catalog/cat-e016778c2d.webp",
+    "tags": [
+      "와이즈압력계",
+      "P252",
+      "스텐압력계",
+      "SUS압력계",
+      "316SS압력계",
+      "100mm압력게이지"
+    ]
+  },
+  {
+    "code": "WISE-P110-4A",
+    "brand": "WISE",
+    "category": "압력·온도계장",
+    "name": "WISE 와이즈 일반압력계 P110 100mm 1/2PT 성적서포함 주문제작",
+    "model": "P110-4A",
+    "summary": "WISE 압력·온도계장 · 선택 규격 3종 (0~4 Bar (표준사양 · 성적서포함) ~ 0~1 Bar (저압범위 · 성적서포함))",
+    "options": [
+      "0~4 Bar (표준사양 · 성적서포함)",
+      "0~10 Bar (표준사양 · 성적서포함)",
+      "0~1 Bar (저압범위 · 성적서포함)"
+    ],
+    "image": "/assets/catalog/cat-7bba0fdf07.webp",
+    "tags": [
+      "와이즈압력계",
+      "WISE압력계",
+      "P110",
+      "100mm압력계",
+      "배관압력계",
+      "부르동관압력계"
+    ]
+  },
+  {
+    "code": "LS-ITEM-30",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 서지보호기 SPD BK20S-T2 4P 385V 40kA",
+    "model": "BK20S-T2 4P 385V 40kA",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 1종 (4P 385V 40kA UL/S ~ 4P 385V 40kA UL/S)",
+    "options": [
+      "4P 385V 40kA UL/S"
+    ],
+    "image": "/assets/catalog/cat-3a298c0d85.webp",
+    "tags": [
+      "LS일렉트릭",
+      "서지보호기",
+      "SPD",
+      "BK20S",
+      "4P서지보호기",
+      "낙뢰보호기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-29",
+    "brand": "LS일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "LS일렉트릭 전자식모터보호계전기 EMPR DMP06i/65i-TB",
+    "model": "DMP06i/65i-TB",
+    "summary": "LS일렉트릭 전자접촉기·계전기 · 선택 규격 2종 (DMP06i-TB (0.5~6A) ~ DMP65i-TB (5~65A))",
+    "options": [
+      "DMP06i-TB (0.5~6A)",
+      "DMP65i-TB (5~65A)"
+    ],
+    "image": "/assets/catalog/cat-949dbae3af.webp",
+    "tags": [
+      "LS일렉트릭",
+      "EMPR",
+      "전자식모터보호계전기",
+      "DMPi",
+      "DMP06iTB",
+      "DMP65iTB"
+    ]
+  },
+  {
+    "code": "LS-ITEM-28",
+    "brand": "LS일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "LS일렉트릭 전자식모터보호계전기 EMPR DMP06i/65i-T",
+    "model": "DMP06i/65i-T",
+    "summary": "LS일렉트릭 전자접촉기·계전기 · 선택 규격 2종 (DMP06i-T (0.5~6A) ~ DMP65i-T (5~65A))",
+    "options": [
+      "DMP06i-T (0.5~6A)",
+      "DMP65i-T (5~65A)"
+    ],
+    "image": "/assets/catalog/cat-949dbae3af.webp",
+    "tags": [
+      "LS일렉트릭",
+      "EMPR",
+      "전자식모터보호계전기",
+      "DMPi",
+      "DMP06i",
+      "DMP65i"
+    ]
+  },
+  {
+    "code": "LS-ITEM-27",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 모터보호용차단기 MMS-32H 13A~40A",
+    "model": "MMS-32H",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 6종 (MMS-32H 13A ~ MMS-32H 40A)",
+    "options": [
+      "MMS-32H 13A",
+      "MMS-32H 17A",
+      "MMS-32H 22A",
+      "MMS-32H 26A",
+      "MMS-32H 32A",
+      "MMS-32H 40A"
+    ],
+    "image": "/assets/catalog/cat-6b0c59af02.webp",
+    "tags": [
+      "LS일렉트릭",
+      "모터보호용차단기",
+      "MMS",
+      "MMS32H",
+      "고차단MMS",
+      "모터차단기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-26",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 모터보호용차단기 MMS-32S 13A~40A",
+    "model": "MMS-32S",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 6종 (MMS-32S 13A ~ MMS-32S 40A)",
+    "options": [
+      "MMS-32S 13A",
+      "MMS-32S 17A",
+      "MMS-32S 22A",
+      "MMS-32S 26A",
+      "MMS-32S 32A",
+      "MMS-32S 40A"
+    ],
+    "image": "/assets/catalog/cat-6b0c59af02.webp",
+    "tags": [
+      "LS일렉트릭",
+      "모터보호용차단기",
+      "MMS",
+      "MMS32S",
+      "모터차단기",
+      "메타솔"
+    ]
+  },
+  {
+    "code": "LS-ITEM-25",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 모터보호용차단기 MMS-32S 0.16A~10A",
+    "model": "MMS-32S",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 11종 (MMS-32S 0.16A ~ MMS-32S 10A)",
+    "options": [
+      "MMS-32S 0.16A",
+      "MMS-32S 0.25A",
+      "MMS-32S 0.4A",
+      "MMS-32S 0.63A",
+      "MMS-32S 1A",
+      "MMS-32S 1.6A",
+      "MMS-32S 2.5A",
+      "MMS-32S 4A",
+      "MMS-32S 6A",
+      "MMS-32S 8A",
+      "MMS-32S 10A"
+    ],
+    "image": "/assets/catalog/cat-6b0c59af02.webp",
+    "tags": [
+      "LS일렉트릭",
+      "모터보호용차단기",
+      "MMS",
+      "MMS32S",
+      "모터차단기",
+      "메타솔"
+    ]
+  },
+  {
+    "code": "LS-ITEM-24",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 누전차단기 ELCB EBS 203c 3P 100A~250A",
+    "model": "EBS 203c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 7종 (EBS 203c 100A ~ EBS 203c 250A)",
+    "options": [
+      "EBS 203c 100A",
+      "EBS 203c 125A",
+      "EBS 203c 150A",
+      "EBS 203c 175A",
+      "EBS 203c 200A",
+      "EBS 203c 225A",
+      "EBS 203c 250A"
+    ],
+    "image": "/assets/catalog/cat-b29d0a5b42.webp",
+    "tags": [
+      "LS일렉트릭",
+      "고차단누전차단기",
+      "누전차단기",
+      "ELCB",
+      "EBS203c",
+      "3P누전차단기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-23",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 누전차단기 ELCB EBS 103c 3P 15A~100A",
+    "model": "EBS 103c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 8종 (EBS 103c 15A ~ EBS 103c 100A)",
+    "options": [
+      "EBS 103c 15A",
+      "EBS 103c 20A",
+      "EBS 103c 30A",
+      "EBS 103c 40A",
+      "EBS 103c 50A",
+      "EBS 103c 60A",
+      "EBS 103c 75A",
+      "EBS 103c 100A"
+    ],
+    "image": "/assets/catalog/cat-b29d0a5b42.webp",
+    "tags": [
+      "LS일렉트릭",
+      "고차단누전차단기",
+      "누전차단기",
+      "ELCB",
+      "EBS103c",
+      "3P누전차단기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-22",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 누전차단기 ELCB EBS 53c 3P 15A~50A",
+    "model": "EBS 53c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 5종 (EBS 53c 15A ~ EBS 53c 50A)",
+    "options": [
+      "EBS 53c 15A",
+      "EBS 53c 20A",
+      "EBS 53c 30A",
+      "EBS 53c 40A",
+      "EBS 53c 50A"
+    ],
+    "image": "/assets/catalog/cat-b29d0a5b42.webp",
+    "tags": [
+      "LS일렉트릭",
+      "고차단누전차단기",
+      "누전차단기",
+      "ELCB",
+      "EBS53c",
+      "3P누전차단기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-21",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 누전차단기 ELCB EBS 33c 3P 15A~30A",
+    "model": "EBS 33c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 3종 (EBS 33c 15A ~ EBS 33c 30A)",
+    "options": [
+      "EBS 33c 15A",
+      "EBS 33c 20A",
+      "EBS 33c 30A"
+    ],
+    "image": "/assets/catalog/cat-b29d0a5b42.webp",
+    "tags": [
+      "LS일렉트릭",
+      "고차단누전차단기",
+      "누전차단기",
+      "ELCB",
+      "EBS33c",
+      "3P누전차단기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-20",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 산업용 누전차단기 ELCB EBN 203c 3P 100A~250A",
+    "model": "EBN 203c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 7종 (EBN 203c 100A ~ EBN 203c 250A)",
+    "options": [
+      "EBN 203c 100A",
+      "EBN 203c 125A",
+      "EBN 203c 150A",
+      "EBN 203c 175A",
+      "EBN 203c 200A",
+      "EBN 203c 225A",
+      "EBN 203c 250A"
+    ],
+    "image": "/assets/catalog/cat-b29d0a5b42.webp",
+    "tags": [
+      "LS일렉트릭",
+      "누전차단기",
+      "ELCB",
+      "EBN203c",
+      "3P누전차단기",
+      "250AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-19",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 산업용 누전차단기 ELCB EBN 104c 4P 15A~100A",
+    "model": "EBN 104c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 8종 (EBN 104c 15A ~ EBN 104c 100A)",
+    "options": [
+      "EBN 104c 15A",
+      "EBN 104c 20A",
+      "EBN 104c 30A",
+      "EBN 104c 40A",
+      "EBN 104c 50A",
+      "EBN 104c 60A",
+      "EBN 104c 75A",
+      "EBN 104c 100A"
+    ],
+    "image": "/assets/catalog/cat-b29d0a5b42.webp",
+    "tags": [
+      "LS일렉트릭",
+      "누전차단기",
+      "ELCB",
+      "EBN104c",
+      "4P누전차단기",
+      "100AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-18",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 산업용 누전차단기 ELCB EBN 103c 3P 15A~100A",
+    "model": "EBN 103c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 8종 (EBN 103c 15A ~ EBN 103c 100A)",
+    "options": [
+      "EBN 103c 15A",
+      "EBN 103c 20A",
+      "EBN 103c 30A",
+      "EBN 103c 40A",
+      "EBN 103c 50A",
+      "EBN 103c 60A",
+      "EBN 103c 75A",
+      "EBN 103c 100A"
+    ],
+    "image": "/assets/catalog/cat-b29d0a5b42.webp",
+    "tags": [
+      "LS일렉트릭",
+      "누전차단기",
+      "ELCB",
+      "EBN103c",
+      "3P누전차단기",
+      "100AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-17",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 산업용 누전차단기 ELCB EBN 53c 3P 15A~50A",
+    "model": "EBN 53c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 5종 (EBN 53c 15A ~ EBN 53c 50A)",
+    "options": [
+      "EBN 53c 15A",
+      "EBN 53c 20A",
+      "EBN 53c 30A",
+      "EBN 53c 40A",
+      "EBN 53c 50A"
+    ],
+    "image": "/assets/catalog/cat-b29d0a5b42.webp",
+    "tags": [
+      "LS일렉트릭",
+      "누전차단기",
+      "ELCB",
+      "EBN53c",
+      "3P누전차단기",
+      "50AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-16",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 산업용 누전차단기 ELCB EBN 52c 2P 15A~50A",
+    "model": "EBN 52c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 5종 (EBN 52c 15A ~ EBN 52c 50A)",
+    "options": [
+      "EBN 52c 15A",
+      "EBN 52c 20A",
+      "EBN 52c 30A",
+      "EBN 52c 40A",
+      "EBN 52c 50A"
+    ],
+    "image": "/assets/catalog/cat-b29d0a5b42.webp",
+    "tags": [
+      "LS일렉트릭",
+      "누전차단기",
+      "ELCB",
+      "EBN52c",
+      "2P누전차단기",
+      "50AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-15",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 배선용차단기 MCCB ABS 403c 3P 250A~400A",
+    "model": "ABS 403c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 4종 (ABS 403c 250A ~ ABS 403c 400A)",
+    "options": [
+      "ABS 403c 250A",
+      "ABS 403c 300A",
+      "ABS 403c 350A",
+      "ABS 403c 400A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "고차단차단기",
+      "배선용차단기",
+      "MCCB",
+      "ABS403c",
+      "3P차단기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-14",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 배선용차단기 MCCB ABS 203c 3P 100A~250A",
+    "model": "ABS 203c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 7종 (ABS 203c 100A ~ ABS 203c 250A)",
+    "options": [
+      "ABS 203c 100A",
+      "ABS 203c 125A",
+      "ABS 203c 150A",
+      "ABS 203c 175A",
+      "ABS 203c 200A",
+      "ABS 203c 225A",
+      "ABS 203c 250A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "고차단차단기",
+      "배선용차단기",
+      "MCCB",
+      "ABS203c",
+      "3P차단기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-13",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 배선용차단기 MCCB ABS 104c 4P 15A~100A",
+    "model": "ABS 104c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 8종 (ABS 104c 15A ~ ABS 104c 100A)",
+    "options": [
+      "ABS 104c 15A",
+      "ABS 104c 20A",
+      "ABS 104c 30A",
+      "ABS 104c 40A",
+      "ABS 104c 50A",
+      "ABS 104c 60A",
+      "ABS 104c 75A",
+      "ABS 104c 100A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "고차단차단기",
+      "배선용차단기",
+      "MCCB",
+      "ABS104c",
+      "4P차단기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-12",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 배선용차단기 MCCB ABS 103c 3P 15A~100A",
+    "model": "ABS 103c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 8종 (ABS 103c 15A ~ ABS 103c 100A)",
+    "options": [
+      "ABS 103c 15A",
+      "ABS 103c 20A",
+      "ABS 103c 30A",
+      "ABS 103c 40A",
+      "ABS 103c 50A",
+      "ABS 103c 60A",
+      "ABS 103c 75A",
+      "ABS 103c 100A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "고차단차단기",
+      "배선용차단기",
+      "MCCB",
+      "ABS103c",
+      "3P차단기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-11",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 배선용차단기 MCCB ABS 53c 3P 15A~50A",
+    "model": "ABS 53c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 5종 (ABS 53c 15A ~ ABS 53c 50A)",
+    "options": [
+      "ABS 53c 15A",
+      "ABS 53c 20A",
+      "ABS 53c 30A",
+      "ABS 53c 40A",
+      "ABS 53c 50A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "고차단차단기",
+      "배선용차단기",
+      "MCCB",
+      "ABS53c",
+      "3P차단기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-10",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 고차단 배선용차단기 MCCB ABS 33c 3P 15A~30A",
+    "model": "ABS 33c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 3종 (ABS 33c 15A ~ ABS 33c 30A)",
+    "options": [
+      "ABS 33c 15A",
+      "ABS 33c 20A",
+      "ABS 33c 30A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "고차단차단기",
+      "배선용차단기",
+      "MCCB",
+      "ABS33c",
+      "3P차단기"
+    ]
+  },
+  {
+    "code": "LS-ITEM-09",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 배선용차단기 MCCB ABN 403c 3P 250A~400A",
+    "model": "ABN 403c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 4종 (ABN 403c 250A ~ ABN 403c 400A)",
+    "options": [
+      "ABN 403c 250A",
+      "ABN 403c 300A",
+      "ABN 403c 350A",
+      "ABN 403c 400A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "MCCB",
+      "ABN403c",
+      "3P차단기",
+      "400AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-08",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 배선용차단기 MCCB ABN 204c 4P 100A~250A",
+    "model": "ABN 204c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 7종 (ABN 204c 100A ~ ABN 204c 250A)",
+    "options": [
+      "ABN 204c 100A",
+      "ABN 204c 125A",
+      "ABN 204c 150A",
+      "ABN 204c 175A",
+      "ABN 204c 200A",
+      "ABN 204c 225A",
+      "ABN 204c 250A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "MCCB",
+      "ABN204c",
+      "4P차단기",
+      "250AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-07",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 배선용차단기 MCCB ABN 203c 3P 100A~250A",
+    "model": "ABN 203c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 7종 (ABN 203c 100A ~ ABN 203c 250A)",
+    "options": [
+      "ABN 203c 100A",
+      "ABN 203c 125A",
+      "ABN 203c 150A",
+      "ABN 203c 175A",
+      "ABN 203c 200A",
+      "ABN 203c 225A",
+      "ABN 203c 250A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "MCCB",
+      "ABN203c",
+      "3P차단기",
+      "250AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-06",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 배선용차단기 MCCB ABN 104c 4P 15A~100A",
+    "model": "ABN 104c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 8종 (ABN 104c 15A ~ ABN 104c 100A)",
+    "options": [
+      "ABN 104c 15A",
+      "ABN 104c 20A",
+      "ABN 104c 30A",
+      "ABN 104c 40A",
+      "ABN 104c 50A",
+      "ABN 104c 60A",
+      "ABN 104c 75A",
+      "ABN 104c 100A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "MCCB",
+      "ABN104c",
+      "4P차단기",
+      "100AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-05",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 배선용차단기 MCCB ABN 103c 3P 15A~100A",
+    "model": "ABN 103c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 8종 (ABN 103c 15A ~ ABN 103c 100A)",
+    "options": [
+      "ABN 103c 15A",
+      "ABN 103c 20A",
+      "ABN 103c 30A",
+      "ABN 103c 40A",
+      "ABN 103c 50A",
+      "ABN 103c 60A",
+      "ABN 103c 75A",
+      "ABN 103c 100A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "MCCB",
+      "ABN103c",
+      "3P차단기",
+      "100AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-04",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 배선용차단기 MCCB ABN 102c 2P 15A~100A",
+    "model": "ABN 102c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 8종 (ABN 102c 15A ~ ABN 102c 100A)",
+    "options": [
+      "ABN 102c 15A",
+      "ABN 102c 20A",
+      "ABN 102c 30A",
+      "ABN 102c 40A",
+      "ABN 102c 50A",
+      "ABN 102c 60A",
+      "ABN 102c 75A",
+      "ABN 102c 100A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "MCCB",
+      "ABN102c",
+      "2P차단기",
+      "100AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-03",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 배선용차단기 MCCB ABN 54c 4P 15A~50A",
+    "model": "ABN 54c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 5종 (ABN 54c 15A ~ ABN 54c 50A)",
+    "options": [
+      "ABN 54c 15A",
+      "ABN 54c 20A",
+      "ABN 54c 30A",
+      "ABN 54c 40A",
+      "ABN 54c 50A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "MCCB",
+      "ABN54c",
+      "4P차단기",
+      "50AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-02",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 배선용차단기 MCCB ABN 53c 3P 15A~50A",
+    "model": "ABN 53c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 5종 (ABN 53c 15A ~ ABN 53c 50A)",
+    "options": [
+      "ABN 53c 15A",
+      "ABN 53c 20A",
+      "ABN 53c 30A",
+      "ABN 53c 40A",
+      "ABN 53c 50A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "MCCB",
+      "ABN53c",
+      "3P차단기",
+      "50AF"
+    ]
+  },
+  {
+    "code": "LS-ITEM-01",
+    "brand": "LS일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "LS일렉트릭 배선용차단기 MCCB ABN 52c 2P 15A~50A",
+    "model": "ABN 52c",
+    "summary": "LS일렉트릭 차단기·보호기기 · 선택 규격 5종 (ABN 52c 15A ~ ABN 52c 50A)",
+    "options": [
+      "ABN 52c 15A",
+      "ABN 52c 20A",
+      "ABN 52c 30A",
+      "ABN 52c 40A",
+      "ABN 52c 50A"
+    ],
+    "image": "/assets/catalog/cat-30e991ddd0.webp",
+    "tags": [
+      "LS일렉트릭",
+      "배선용차단기",
+      "MCCB",
+      "ABN52c",
+      "2P차단기",
+      "50AF"
+    ]
+  },
+  {
+    "code": "HD-HGP800S-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 고차단 배선용차단기 MCCB HGP800S 4P 700A~800A",
+    "model": "HGP800S 4P 700A~800A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 8종 (700A (152806) ~ 800A (152827))",
+    "options": [
+      "700A (152806)",
+      "700A (152808)",
+      "700A (152824)",
+      "700A (152826)",
+      "800A (152807)",
+      "800A (152809)",
+      "800A (152825)",
+      "800A (152827)"
+    ],
+    "image": "/assets/catalog/cat-5e3d4966f8.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGP800S-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 고차단 배선용차단기 MCCB HGP800S 3P 700A~800A",
+    "model": "HGP800S 3P 700A~800A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 4종 (700A (152804) ~ 800A (152823))",
+    "options": [
+      "700A (152804)",
+      "700A (152822)",
+      "800A (152805)",
+      "800A (152823)"
+    ],
+    "image": "/assets/catalog/cat-e444f440c9.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGP630S-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 고차단 배선용차단기 MCCB HGP630S 4P 500A~630A",
+    "model": "HGP630S 4P 500A~630A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 8종 (500A (152770) ~ 630A (152791))",
+    "options": [
+      "500A (152770)",
+      "500A (152772)",
+      "500A (152788)",
+      "500A (152790)",
+      "630A (152771)",
+      "630A (152773)",
+      "630A (152789)",
+      "630A (152791)"
+    ],
+    "image": "/assets/catalog/cat-5e3d4966f8.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGP630S-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 고차단 배선용차단기 MCCB HGP630S 3P 500A~630A",
+    "model": "HGP630S 3P 500A~630A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 4종 (500A (152768) ~ 630A (152787))",
+    "options": [
+      "500A (152768)",
+      "500A (152786)",
+      "630A (152769)",
+      "630A (152787)"
+    ],
+    "image": "/assets/catalog/cat-e444f440c9.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGP400S-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 고차단 배선용차단기 MCCB HGP400S 4P 300A~400A",
+    "model": "HGP400S 4P 300A~400A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 12종 (300A (152717) ~ 400A (152749))",
+    "options": [
+      "300A (152717)",
+      "300A (152720)",
+      "300A (152744)",
+      "300A (152747)",
+      "350A (152718)",
+      "350A (152721)",
+      "350A (152745)",
+      "350A (152748)",
+      "400A (152719)",
+      "400A (152722)",
+      "400A (152746)",
+      "400A (152749)"
+    ],
+    "image": "/assets/catalog/cat-5e3d4966f8.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGP400S-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 고차단 배선용차단기 MCCB HGP400S 3P 300A~400A",
+    "model": "HGP400S 3P 300A~400A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 6종 (300A (152714) ~ 400A (152743))",
+    "options": [
+      "300A (152714)",
+      "300A (152741)",
+      "350A (152715)",
+      "350A (152742)",
+      "400A (152716)",
+      "400A (152743)"
+    ],
+    "image": "/assets/catalog/cat-e444f440c9.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE800S-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE800S 3P 700A~800A",
+    "model": "HGE800S 3P 700A~800A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (700A ~ 800A)",
+    "options": [
+      "700A",
+      "800A"
+    ],
+    "image": "/assets/catalog/cat-dbd2a62057.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE630E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE630E 3P 500A~630A",
+    "model": "HGE630E 3P 500A~630A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (500A ~ 630A)",
+    "options": [
+      "500A",
+      "630A"
+    ],
+    "image": "/assets/catalog/cat-dbd2a62057.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE630E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE630E 2P 500A~630A",
+    "model": "HGE630E 2P 500A~630A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (500A ~ 630A)",
+    "options": [
+      "500A",
+      "630A"
+    ],
+    "image": "/assets/catalog/cat-0c9e6851ff.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE400S-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE400S 4P 250A~400A",
+    "model": "HGE400S 4P 250A~400A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 4종 (250A ~ 400A)",
+    "options": [
+      "250A",
+      "300A",
+      "350A",
+      "400A"
+    ],
+    "image": "/assets/catalog/cat-2e4fedee22.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE400S-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE400S 3P 250A~400A",
+    "model": "HGE400S 3P 250A~400A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 4종 (250A ~ 400A)",
+    "options": [
+      "250A",
+      "300A",
+      "350A",
+      "400A"
+    ],
+    "image": "/assets/catalog/cat-dbd2a62057.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE400S-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE400S 2P 250A~400A",
+    "model": "HGE400S 2P 250A~400A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 4종 (250A ~ 400A)",
+    "options": [
+      "250A",
+      "300A",
+      "350A",
+      "400A"
+    ],
+    "image": "/assets/catalog/cat-0c9e6851ff.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE400E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE400E 4P 250A~400A",
+    "model": "HGE400E 4P 250A~400A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 4종 (250A ~ 400A)",
+    "options": [
+      "250A",
+      "300A",
+      "350A",
+      "400A"
+    ],
+    "image": "/assets/catalog/cat-2e4fedee22.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE400E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE400E 3P 250A~400A",
+    "model": "HGE400E 3P 250A~400A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 4종 (250A ~ 400A)",
+    "options": [
+      "250A",
+      "300A",
+      "350A",
+      "400A"
+    ],
+    "image": "/assets/catalog/cat-dbd2a62057.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE400E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE400E 2P 250A~400A",
+    "model": "HGE400E 2P 250A~400A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 4종 (250A ~ 400A)",
+    "options": [
+      "250A",
+      "300A",
+      "350A",
+      "400A"
+    ],
+    "image": "/assets/catalog/cat-0c9e6851ff.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM800S-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM800S 4P 700A~800A",
+    "model": "HGM800S 4P 700A~800A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (700A ~ 800A)",
+    "options": [
+      "700A",
+      "800A"
+    ],
+    "image": "/assets/catalog/cat-2bf7ea9810.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM800S-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM800S 3P 700A~800A",
+    "model": "HGM800S 3P 700A~800A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (700A ~ 800A)",
+    "options": [
+      "700A",
+      "800A"
+    ],
+    "image": "/assets/catalog/cat-d413764228.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM800S-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM800S 2P 700A~800A",
+    "model": "HGM800S 2P 700A~800A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (700A ~ 800A)",
+    "options": [
+      "700A",
+      "800A"
+    ],
+    "image": "/assets/catalog/cat-e5895f8a33.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM630S-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM630S 4P 500A~630A",
+    "model": "HGM630S 4P 500A~630A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (500A ~ 630A)",
+    "options": [
+      "500A",
+      "630A"
+    ],
+    "image": "/assets/catalog/cat-2bf7ea9810.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM630S-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM630S 3P 500A~630A",
+    "model": "HGM630S 3P 500A~630A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (500A ~ 630A)",
+    "options": [
+      "500A",
+      "630A"
+    ],
+    "image": "/assets/catalog/cat-d413764228.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM630S-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM630S 2P 500A~630A",
+    "model": "HGM630S 2P 500A~630A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (500A ~ 630A)",
+    "options": [
+      "500A",
+      "630A"
+    ],
+    "image": "/assets/catalog/cat-e5895f8a33.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM630E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM630E 4P 500A~630A",
+    "model": "HGM630E 4P 500A~630A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (500A ~ 630A)",
+    "options": [
+      "500A",
+      "630A"
+    ],
+    "image": "/assets/catalog/cat-2bf7ea9810.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM630E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM630E 3P 500A~630A",
+    "model": "HGM630E 3P 500A~630A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (500A ~ 630A)",
+    "options": [
+      "500A",
+      "630A"
+    ],
+    "image": "/assets/catalog/cat-d413764228.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM630E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM630E 2P 500A~630A",
+    "model": "HGM630E 2P 500A~630A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 2종 (500A ~ 630A)",
+    "options": [
+      "500A",
+      "630A"
+    ],
+    "image": "/assets/catalog/cat-e5895f8a33.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGC40-8919",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC40 22NS A120 마그네트 MC",
+    "model": "HGC40 22NS A120",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC40-2843",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC40 22NS A110 마그네트 MC",
+    "model": "HGC40 22NS A110",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC40-3866",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC40 11NS A110 마그네트 MC",
+    "model": "HGC40 11NS A110",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC32-4601",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC32 22NS A24 마그네트 MC",
+    "model": "HGC32 22NS A24",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC25-0186",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC25 22NS A220 마그네트 MC",
+    "model": "HGC25 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC25-0039",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC25 11NS X220 마그네트 MC",
+    "model": "HGC25 11NS X220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC18-4613",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC18 22NS A120 마그네트 MC",
+    "model": "HGC18 22NS A120",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC100-0038",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC100 22NS X220 마그네트 MC",
+    "model": "HGC100 22NS X220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-54f3b04e9f.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC100-2844",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC100 22NS A110 마그네트 MC",
+    "model": "HGC100 22NS A110",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-54f3b04e9f.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "DH-DLF-503-6660",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 플로트식 수위 레벨센서 DLF-503",
+    "model": "DLF-503",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-41bfdf85e2.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DLF503",
+      "대한센서",
+      "레벨센서"
+    ]
+  },
+  {
+    "code": "DH-ITEM-6656",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 플로트식 수위 레벨센서 DLF P 시리즈",
+    "model": "DLF P 시리즈",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-11c60e5e04.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "대한센서",
+      "레벨센서",
+      "수위조절기"
+    ]
+  },
+  {
+    "code": "DH-DFS-4S-6546",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 플로우식 수위 레벨센서 DFS-4S",
+    "model": "DFS-4S",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-d9d89a0542.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DFS4S",
+      "대한센서",
+      "레벨센서"
+    ]
+  },
+  {
+    "code": "DH-DFS-4B-6543",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 플로우식 수위 레벨센서 DFS-4B",
+    "model": "DFS-4B",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-ea5acf345d.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DFS4B",
+      "대한센서",
+      "레벨센서"
+    ]
+  },
+  {
+    "code": "DH-DFS-3S-6545",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 플로우식 수위 레벨센서 DFS-3S",
+    "model": "DFS-3S",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-c57f186a45.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DFS3S",
+      "대한센서",
+      "레벨센서"
+    ]
+  },
+  {
+    "code": "DH-DFS-2S-6544",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 플로우식 수위 레벨센서 DFS-2S",
+    "model": "DFS-2S",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-e479fc308d.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DFS2S",
+      "대한센서",
+      "레벨센서"
+    ]
+  },
+  {
+    "code": "DH-DFS-1B-6542",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 플로우식 수위 레벨센서 DFS-1B",
+    "model": "DFS-1B",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-c11d736a02.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DFS1B",
+      "대한센서",
+      "레벨센서"
+    ]
+  },
+  {
+    "code": "DH-DC-103-6583",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 정전용량식 수위 레벨센서 DC-103",
+    "model": "DC-103",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-4597e3ec71.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DC103",
+      "대한센서",
+      "레벨센서"
+    ]
+  },
+  {
+    "code": "DH-DE-5H-6652",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 전극봉 홀더(접점식) 5극 DE-5H 수위 레벨센서",
+    "model": "5극 DE-5H",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-5e16262b73.webp",
+    "tags": [
+      "전극봉",
+      "수위조절기",
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DE5H"
+    ]
+  },
+  {
+    "code": "HD-HGM60E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM60E 4P 16A~63A",
+    "model": "HGM60E 4P 16A~63A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 7종 (16A ~ 63A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A"
+    ],
+    "image": "/assets/catalog/cat-e0f214870b.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM60E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM60E 3P 16A~63A",
+    "model": "HGM60E 3P 16A~63A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 7종 (16A ~ 63A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A"
+    ],
+    "image": "/assets/catalog/cat-b1cb07a4f7.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM60E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM60E 2P 16A~63A",
+    "model": "HGM60E 2P 16A~63A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 7종 (16A ~ 63A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A"
+    ],
+    "image": "/assets/catalog/cat-e71851b309.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM50E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM50E 4P 16A~50A",
+    "model": "HGM50E 4P 16A~50A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 6종 (16A ~ 50A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A"
+    ],
+    "image": "/assets/catalog/cat-e0f214870b.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM50E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM50E 3P 16A~50A",
+    "model": "HGM50E 3P 16A~50A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 6종 (16A ~ 50A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A"
+    ],
+    "image": "/assets/catalog/cat-b1cb07a4f7.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM50E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM50E 2P 16A~50A",
+    "model": "HGM50E 2P 16A~50A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 6종 (16A ~ 50A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A"
+    ],
+    "image": "/assets/catalog/cat-e71851b309.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM400E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM400E 4P 300A~400A",
+    "model": "HGM400E 4P 300A~400A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 3종 (300A ~ 400A)",
+    "options": [
+      "300A",
+      "350A",
+      "400A"
+    ],
+    "image": "/assets/catalog/cat-2bf7ea9810.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM400E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM400E 3P 300A~400A",
+    "model": "HGM400E 3P 300A~400A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 3종 (300A ~ 400A)",
+    "options": [
+      "300A",
+      "350A",
+      "400A"
+    ],
+    "image": "/assets/catalog/cat-d413764228.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM400E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM400E 2P 300A~400A",
+    "model": "HGM400E 2P 300A~400A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 3종 (300A ~ 400A)",
+    "options": [
+      "300A",
+      "350A",
+      "400A"
+    ],
+    "image": "/assets/catalog/cat-e5895f8a33.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM250E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM250E 4P 100A~250A",
+    "model": "HGM250E 4P 100A~250A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 8종 (100A ~ 250A)",
+    "options": [
+      "100A",
+      "125A",
+      "150A",
+      "160A",
+      "175A",
+      "200A",
+      "225A",
+      "250A"
+    ],
+    "image": "/assets/catalog/cat-e0f214870b.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM250E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM250E 3P 100A~250A",
+    "model": "HGM250E 3P 100A~250A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 8종 (100A ~ 250A)",
+    "options": [
+      "100A",
+      "125A",
+      "150A",
+      "160A",
+      "175A",
+      "200A",
+      "225A",
+      "250A"
+    ],
+    "image": "/assets/catalog/cat-b1cb07a4f7.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM250E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM250E 2P 100A~250A",
+    "model": "HGM250E 2P 100A~250A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 8종 (100A ~ 250A)",
+    "options": [
+      "100A",
+      "125A",
+      "150A",
+      "160A",
+      "175A",
+      "200A",
+      "225A",
+      "250A"
+    ],
+    "image": "/assets/catalog/cat-e71851b309.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM125E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM125E 4P 16A~125A",
+    "model": "HGM125E 4P 16A~125A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 11종 (16A ~ 125A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A",
+      "125A"
+    ],
+    "image": "/assets/catalog/cat-e0f214870b.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM125E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM125E 3P 16A~125A",
+    "model": "HGM125E 3P 16A~125A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 11종 (16A ~ 125A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A",
+      "125A"
+    ],
+    "image": "/assets/catalog/cat-b1cb07a4f7.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM125E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM125E 2P 16A~125A",
+    "model": "HGM125E 2P 16A~125A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 11종 (16A ~ 125A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A",
+      "125A"
+    ],
+    "image": "/assets/catalog/cat-e71851b309.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM100E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM100E 4P 16A~100A",
+    "model": "HGM100E 4P 16A~100A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 10종 (16A ~ 100A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A"
+    ],
+    "image": "/assets/catalog/cat-e0f214870b.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM100E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM100E 3P 16A~100A",
+    "model": "HGM100E 3P 16A~100A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 10종 (16A ~ 100A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A"
+    ],
+    "image": "/assets/catalog/cat-b1cb07a4f7.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM100E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM100E 2P 16A~100A",
+    "model": "HGM100E 2P 16A~100A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 10종 (16A ~ 100A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A"
+    ],
+    "image": "/assets/catalog/cat-e71851b309.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE60E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE60E 4P 16A~63A",
+    "model": "HGE60E 4P 16A~63A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 7종 (16A ~ 63A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A"
+    ],
+    "image": "/assets/catalog/cat-2e4fedee22.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE60E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE60E 3P 16A~63A",
+    "model": "HGE60E 3P 16A~63A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 7종 (16A ~ 63A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A"
+    ],
+    "image": "/assets/catalog/cat-dbd2a62057.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE60E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE60E 2P 16A~63A",
+    "model": "HGE60E 2P 16A~63A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 7종 (16A ~ 63A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A"
+    ],
+    "image": "/assets/catalog/cat-0c9e6851ff.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE50E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE50E 4P 16A~50A",
+    "model": "HGE50E 4P 16A~50A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 6종 (16A ~ 50A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A"
+    ],
+    "image": "/assets/catalog/cat-2e4fedee22.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE50E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE50E 3P 16A~50A",
+    "model": "HGE50E 3P 16A~50A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 6종 (16A ~ 50A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A"
+    ],
+    "image": "/assets/catalog/cat-dbd2a62057.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE50E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE50E 2P 16A~50A",
+    "model": "HGE50E 2P 16A~50A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 6종 (16A ~ 50A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A"
+    ],
+    "image": "/assets/catalog/cat-0c9e6851ff.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE250E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE250E 4P 100A~250A",
+    "model": "HGE250E 4P 100A~250A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 8종 (100A ~ 250A)",
+    "options": [
+      "100A",
+      "125A",
+      "150A",
+      "160A",
+      "175A",
+      "200A",
+      "225A",
+      "250A"
+    ],
+    "image": "/assets/catalog/cat-2e4fedee22.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE250E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE250E 3P 100A~250A",
+    "model": "HGE250E 3P 100A~250A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 8종 (100A ~ 250A)",
+    "options": [
+      "100A",
+      "125A",
+      "150A",
+      "160A",
+      "175A",
+      "200A",
+      "225A",
+      "250A"
+    ],
+    "image": "/assets/catalog/cat-dbd2a62057.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE250E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE250E 2P 100A~250A",
+    "model": "HGE250E 2P 100A~250A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 8종 (100A ~ 250A)",
+    "options": [
+      "100A",
+      "125A",
+      "150A",
+      "160A",
+      "175A",
+      "200A",
+      "225A",
+      "250A"
+    ],
+    "image": "/assets/catalog/cat-0c9e6851ff.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE125E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE125E 4P 16A~125A",
+    "model": "HGE125E 4P 16A~125A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 11종 (16A ~ 125A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A",
+      "125A"
+    ],
+    "image": "/assets/catalog/cat-2e4fedee22.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE125E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE125E 3P 16A~125A",
+    "model": "HGE125E 3P 16A~125A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 11종 (16A ~ 125A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A",
+      "125A"
+    ],
+    "image": "/assets/catalog/cat-dbd2a62057.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE125E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE125E 2P 16A~125A",
+    "model": "HGE125E 2P 16A~125A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 11종 (16A ~ 125A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A",
+      "125A"
+    ],
+    "image": "/assets/catalog/cat-0c9e6851ff.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE100E-4P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE100E 4P 16A~100A",
+    "model": "HGE100E 4P 16A~100A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 10종 (16A ~ 100A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A"
+    ],
+    "image": "/assets/catalog/cat-2e4fedee22.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE100E-3P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE100E 3P 16A~100A",
+    "model": "HGE100E 3P 16A~100A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 10종 (16A ~ 100A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A"
+    ],
+    "image": "/assets/catalog/cat-dbd2a62057.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE100E-2P",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE100E 2P 16A~100A",
+    "model": "HGE100E 2P 16A~100A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 선택 규격 10종 (16A ~ 100A)",
+    "options": [
+      "16A",
+      "20A",
+      "25A",
+      "32A",
+      "40A",
+      "50A",
+      "63A",
+      "75A",
+      "80A",
+      "100A"
+    ],
+    "image": "/assets/catalog/cat-0c9e6851ff.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-ITEM-5494",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 보조접점블럭 HGC SB40 11NS",
+    "model": "HGC SB40 11NS",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-03063873a2.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-ITEM-5495",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 보조접점블럭 HGC SB100 11NS",
+    "model": "HGC SB100 11NS",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-03063873a2.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC500-2156",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC500 22NS A220 마그네트 MC",
+    "model": "HGC500 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-24db12936d.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC400-2155",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC400 22NS F220 마그네트 MC",
+    "model": "HGC400 22NS F220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-24db12936d.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC300-2152",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC300 22NS F220 마그네트 MC",
+    "model": "HGC300 22NS F220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-24db12936d.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC150-2147",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC150 22NS F220 마그네트 MC",
+    "model": "HGC150 22NS F220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-6743d5a466.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC50-0230",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC50 22NS A220 마그네트 MC",
+    "model": "HGC50 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-54f3b04e9f.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HMG30RP-9274",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 HMG30Rp 2P G4 15A",
+    "model": "누전차단기 HMG30Rp 2P G4 15A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-e27bf44975.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "DH-DH06",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 2선식 전극봉 홀더 5극 DQ-5H-2W DLC-4U-2W 수위조절기 세트",
+    "model": "DQ-5H-2W + DLC-4U-2W",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-2ed3950823.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "전극봉",
+      "DQ5H2W"
+    ]
+  },
+  {
+    "code": "DH-DH05",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 전극봉 홀더 3극 DE-3H DLC-2U 레벨컨트롤러 수위조절기 세트",
+    "model": "DE-3H + DLC-2U",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-3bfee96e33.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "전극봉",
+      "DE3H"
+    ]
+  },
+  {
+    "code": "DH-DH04",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 오뚜기볼 DQL-AB 4개 DQ-4H 홀더 DLC-4U-MC 2펌프 교번 세트",
+    "model": "DQL-AB + DQ-4H + DLC-4U-MC",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-d815b80494.webp",
+    "tags": [
+      "수위센서",
+      "수위조절기",
+      "수위조절",
+      "물탱크",
+      "DQ4H",
+      "DLC4UMC"
+    ]
+  },
+  {
+    "code": "DH-DH03",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 2선식 오뚜기볼 DQL-AB 4개 DQ-4S-2W 홀더 DLC-4U-2W 풀세트",
+    "model": "DQL-AB + DQ-4S-2W + DLC-4U-2W",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-c9a3eddb1d.webp",
+    "tags": [
+      "수위센서",
+      "수위조절기",
+      "수위조절",
+      "물탱크",
+      "DQ4S2W",
+      "DLC4U2W"
+    ]
+  },
+  {
+    "code": "DH-DH02",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 오뚜기볼 DQL-AB 4개 DQ-4H 홀더 DLC-4U 수위조절기 풀세트",
+    "model": "DQL-AB + DQ-4H + DLC-4U",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-d94f22f031.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DQ4H",
+      "DLC4U"
+    ]
+  },
+  {
+    "code": "DH-DH01",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 오뚜기볼 DQL-AB 4개 DQ-4H 홀더 수위조절기 기본 세트",
+    "model": "DQL-AB + DQ-4H",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-ec241a080f.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DQ4H",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "HD-MC06",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 HGC32 마그네트 LS일렉트릭 GMP60-T-60A 과부하계전기 세트",
+    "model": "HGC32 + GMP60-T-60A",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-d169f278b2.webp",
+    "tags": [
+      "마그네트",
+      "과부하차단",
+      "과부하방지",
+      "전기자재",
+      "전기부품",
+      "배전반"
+    ]
+  },
+  {
+    "code": "HD-MC05",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 HGC18 마그네트 LS일렉트릭 GMP60-T-6A 과부하계전기 세트",
+    "model": "HGC18 + GMP60-T-6A",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-fb82de61f4.webp",
+    "tags": [
+      "마그네트",
+      "과부하차단",
+      "과부하방지",
+      "전기자재",
+      "전기부품",
+      "배전반"
+    ]
+  },
+  {
+    "code": "DH-DLC-4U-2W-5663",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DLC-4U-2W 수위조절기",
+    "model": "DLC-4U-2W",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-4f1bf84576.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DLC4U2W",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DFIC-4D-7846",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DFIC-4D 수위조절기",
+    "model": "DFIC-4D",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-c2df479552.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DFIC4D",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DLC-2U-5680",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DLC-2U 수위조절기",
+    "model": "DLC-2U",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-3530fddb1c.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DLC2U",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DLC-4U-7278",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DLC-4U 수위조절기",
+    "model": "DLC-4U",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-9bff6f1f7c.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DLC4U",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DQL-1A-6630",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 오뚜기볼 DQL-1A 수위조절기 레벨센서",
+    "model": "DQL-1A",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-b62f84f38c.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DQL1A",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DQL-1B-6631",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 오뚜기볼 DQL-1B 수위조절기 레벨센서",
+    "model": "DQL-1B",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-4a9a3e318c.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DQL1B",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DQS-1A-6632",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 오뚜기볼 DQS-1A 수위조절기 레벨센서",
+    "model": "DQS-1A",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-686210abe3.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DQS1A",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DQS-1B-6633",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 오뚜기볼 DQS-1B 수위조절기 레벨센서",
+    "model": "DQS-1B",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-be0d4daf9a.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DQS1B",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DQL-AB-6634",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 오뚜기볼 DQL-AB 수위조절기 레벨센서",
+    "model": "DQL-AB",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-c1356506b3.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "대한센서",
+      "레벨센서"
+    ]
+  },
+  {
+    "code": "DH-DLC-4U-MC-6646",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DLC-4U-MC 수위조절기",
+    "model": "DLC-4U-MC",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-e7a6689705.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DLC4UMC",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DLC-4U-M-2W-6647",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DLC-4U-M-2W 수위조절기",
+    "model": "DLC-4U-M-2W",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-3d46fe406d.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DLC4UM2W",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DLF-S-6655",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 플로트식 수위센서 DLF-S",
+    "model": "DLF-S",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-149141b83f.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "대한센서",
+      "레벨센서",
+      "수위조절기"
+    ]
+  },
+  {
+    "code": "DH-DLF-BS-6657",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 플로트식 수위센서 DLF-BS",
+    "model": "DLF-BS",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-23d979b6b6.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "대한센서",
+      "레벨센서",
+      "수위조절기"
+    ]
+  },
+  {
+    "code": "DH-DLF-103-6658",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 플로트식 수위센서 DLF-103",
+    "model": "DLF-103",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-52055fbc64.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DLF103",
+      "대한센서",
+      "레벨센서"
+    ]
+  },
+  {
+    "code": "DH-DLF-303-6659",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 플로트식 수위센서 DLF-303",
+    "model": "DLF-303",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-0d03ee584c.webp",
+    "tags": [
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DLF303",
+      "대한센서",
+      "레벨센서"
+    ]
+  },
+  {
+    "code": "DH-DFIC-4P-6484",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DFIC-4P 수위조절기",
+    "model": "DFIC-4P",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-bbcd36e337.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DFIC4P",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DFIC-4U-6485",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DFIC-4U 수위조절기",
+    "model": "DFIC-4U",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-21a0c33ce0.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DFIC4U",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DFIC-4DN-6486",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DFIC-4DN 수위조절기",
+    "model": "DFIC-4DN",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-0bbbc14836.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DFIC4DN",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DFIC-4U-M-6487",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DFIC-4U-M 수위조절기",
+    "model": "DFIC-4U-M",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-713dc89bc7.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DFIC4UM",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DFC-2U-6493",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DFC-2U 수위조절기",
+    "model": "DFC-2U",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-a98c745356.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DFC2U",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DFC-4U-6494",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DFC-4U 수위조절기",
+    "model": "DFC-4U",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-36c974dba8.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DFC4U",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DFC-4U-2W-6495",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DFC-4U-2W 수위조절기",
+    "model": "DFC-4U-2W",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-fe120b71b5.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DFC4U2W",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DLC-3M-6508",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DLC-3M 수위조절기",
+    "model": "DLC-3M",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-cb5d61a1c3.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DLC3M",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DQC-4U-MC-2W-2161",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 레벨컨트롤러 DQC-4U-MC-2W 수위조절기",
+    "model": "DQC-4U-MC-2W",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-4a0b3b2ee3.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DQC4UMC2W",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DE-3H-1586",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 전극봉 홀더(접점식) 3극 DE-3H 수위센서",
+    "model": "3극 DE-3H",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-4d2b5cc683.webp",
+    "tags": [
+      "전극봉",
+      "수위조절기",
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DE3H"
+    ]
+  },
+  {
+    "code": "DH-DQ-4H-6635",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 오뚜기볼 홀더(접점식) DQ-4H 수위조절기 레벨센서",
+    "model": "홀더(접점식) DQ-4H",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-a0b4993cad.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DQ4H",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DQ-4S-2W-6636",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 오뚜기볼 홀더(4~20mA) DQ헤드 DQ-4S-2W 수위조절기 레벨센서",
+    "model": "홀더(4~20mA) DQ헤드, DQ-4S-2W",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-08063d514b.webp",
+    "tags": [
+      "수위조절기",
+      "수위조절",
+      "수위센서",
+      "물탱크",
+      "DQ4S2W",
+      "대한센서"
+    ]
+  },
+  {
+    "code": "DH-DQ-4H-2W-6653",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 전극봉 홀더(4~20mA) 4극 DQ-4H-2W 수위센서",
+    "model": "전극봉 홀더(4~20mA) 4극 DQ-4H-2W",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-9573f92f72.webp",
+    "tags": [
+      "전극봉",
+      "수위조절기",
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DQ4H2W"
+    ]
+  },
+  {
+    "code": "HD-ITEM-3479",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 보조접점블럭 HGC TB22NS",
+    "model": "HGC TB22NS",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-906d5eaae9.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-ITEM-4748",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 보조접점블럭 HGC TB11NS",
+    "model": "HGC TB11NS",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-906d5eaae9.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC40-9963",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC40 11NS A220 마그네트 MC 220V",
+    "model": "HGC40 11NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC18-5102",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC18 22NS A220 마그네트 MC 220V",
+    "model": "HGC18 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC32-4116",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC32 11NS A220 마그네트 MC 220V",
+    "model": "HGC32 11NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC18-6652",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC18 11NS A220 마그네트 MC 220V",
+    "model": "HGC18 11NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC9-2161",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC9 11NS A220 마그네트 MC 220V",
+    "model": "HGC9 11NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC85-2160",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC85 22NS A220 마그네트 MC 220V",
+    "model": "HGC85 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-54f3b04e9f.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC65-2158",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC65 22NS A220 마그네트 MC 220V",
+    "model": "HGC65 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-54f3b04e9f.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC40-2154",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC40 22NS A220 마그네트 MC 220V",
+    "model": "HGC40 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC32-2153",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC32 22NS A220 마그네트 MC 220V",
+    "model": "HGC32 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC265-2151",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC265 22NS F220 마그네트 MC 220V",
+    "model": "HGC265 22NS F220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-6743d5a466.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC225-2150",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC225 22NS F220 마그네트 MC 220V",
+    "model": "HGC225 22NS F220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-6743d5a466.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC185-2149",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC185 22NS F220 마그네트 MC 220V",
+    "model": "HGC185 22NS F220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-6743d5a466.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC130-2146",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC130 22NS F220 마그네트 MC 220V",
+    "model": "HGC130 22NS F220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-6743d5a466.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC115-2145",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC115 22NS F220 마그네트 MC 220V",
+    "model": "HGC115 22NS F220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-6743d5a466.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC100-2144",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC100 22NS A220 마그네트 MC 220V",
+    "model": "HGC100 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-54f3b04e9f.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC12-1903",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC12 11NS A220 마그네트 MC 220V",
+    "model": "HGC12 11NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC25-0231",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC25 11NS A220 마그네트 MC 220V",
+    "model": "HGC25 11NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC75-0229",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC75 22NS A220 마그네트 MC 220V",
+    "model": "HGC75 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-54f3b04e9f.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HGC12-9964",
+    "brand": "HD현대일렉트릭",
+    "category": "전자접촉기·계전기",
+    "name": "HD현대일렉트릭 전자접촉기 HGC12 22NS A220 마그네트 MC 220V",
+    "model": "HGC12 22NS A220",
+    "summary": "HD현대일렉트릭 전자접촉기·계전기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-616eef7495.webp",
+    "tags": [
+      "마그네트",
+      "전기자재",
+      "전기부품",
+      "배전반",
+      "분전반",
+      "분전함"
+    ]
+  },
+  {
+    "code": "HD-HMG30S-9926",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 HMG30S 2P G4 20A",
+    "model": "누전차단기 HMG30S 2P G4 20A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-6f143cea0e.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HMG30S-9957",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 HMG30S 2P G4 30A",
+    "model": "누전차단기 HMG30S 2P G4 30A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-6f143cea0e.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HMG30RP-9273",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 HMG30Rp 2P G4 20A",
+    "model": "누전차단기 HMG30Rp 2P G4 20A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-e27bf44975.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HMG30RP-9275",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 HMG30Rp 2P G4 30A",
+    "model": "누전차단기 HMG30Rp 2P G4 30A",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-e27bf44975.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM60E-0528",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM60E 3P 40A T4",
+    "model": "HGM60E 3P T4 S 00 00 C 00040 F",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-b1cb07a4f7.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM50E-0460",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM50E 4P 32A T4",
+    "model": "HGM50E 4P T4 S 00 00 C 00032 F",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-e0f214870b.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM50E-0456",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM50E 3P 50A T4",
+    "model": "HGM50E 3P T4 S 00 00 C 00050 F",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-b1cb07a4f7.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM50E-0450",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM50E 2P 50A T4",
+    "model": "HGM50E 2P T4 S 00 00 C 00050 F",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-e71851b309.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM50E-0448",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM50E 2P 32A T4",
+    "model": "HGM50E 2P T4 S 00 00 C 00032 F",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-e71851b309.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM400E-0406",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM400E 4P 300A T4",
+    "model": "HGM400E 4P T4 S 00 00 C 00300 F",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-2bf7ea9810.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM125L-0178",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM125L 3P 40A T4",
+    "model": "HGM125L 3P T4 S 00 00 C 00040 F",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-b1cb07a4f7.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGM100E-0004",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 배선용차단기 MCCB HGM100E 4P 75A T4",
+    "model": "HGM100E 4P T4 S 00 00 C 00075 F",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-e0f214870b.webp",
+    "tags": [
+      "배선용차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE60E-1732",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE60E 2P 63A G5",
+    "model": "HGE60E 2P G5 S 00 00 C 00063",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-0c9e6851ff.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE50E-1673",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE50E 4P 50A G5",
+    "model": "HGE50E 4P G5 S 00 00 C 00050",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-2e4fedee22.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE50E-1671",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE50E 4P 32A G5",
+    "model": "HGE50E 4P G5 S 00 00 C 00032",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-2e4fedee22.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "HD-HGE50E-1669",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE50E 4P 20A G5",
+    "model": "HGE50E 4P G5 S 00 00 C 00020",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-2e4fedee22.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  },
+  {
+    "code": "DH-DQ-5H-2W-6654",
+    "brand": "대한센서",
+    "category": "수위·레벨센서",
+    "name": "대한센서 전극봉 홀더(4~20mA) 5극 DQ-5H-2W 수위센서",
+    "model": "전극봉 홀더(4~20mA) 5극 DQ-5H-2W",
+    "summary": "대한센서 수위·레벨센서 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-9e3e665d1a.webp",
+    "tags": [
+      "전극봉",
+      "수위조절기",
+      "수위센서",
+      "수위조절",
+      "물탱크",
+      "DQ5H2W"
+    ]
+  },
+  {
+    "code": "HD-HGE50E-1661",
+    "brand": "HD현대일렉트릭",
+    "category": "차단기·보호기기",
+    "name": "HD현대일렉트릭 누전차단기 ELB HGE50E 2P 50A G5",
+    "model": "HGE50E 2P G5 S 00 00 C 00050",
+    "summary": "HD현대일렉트릭 차단기·보호기기 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "options": [],
+    "image": "/assets/catalog/cat-0c9e6851ff.webp",
+    "tags": [
+      "누전차단기",
+      "차단기",
+      "전기차단기",
+      "분전반",
+      "분전함",
+      "전기자재"
+    ]
+  }
+]
