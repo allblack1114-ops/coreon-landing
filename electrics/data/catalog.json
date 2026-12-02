@@ -1,11 +1,553 @@
 [
   {
+    "code": "LS-SPD-BK20DC",
+    "brand": "LS일렉트릭",
+    "category": "DC 전력·태양광·ESS",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13919008461",
+    "name": "LS일렉트릭 DC 서지보호기 SPD BK20S-T2 DC110V~1500V KS",
+    "model": "BK20S-T2 (DC110V/600V/1000V/1500V)",
+    "summary": "LS일렉트릭 DC 전력·태양광·ESS · KS 인증 Type 2 40kA · 선택 규격 4종 (DC110V ~ DC1500V)",
+    "options": [
+      "BK20S-T2 DC600V 3P 40kA",
+      "BK20S-T2 DC110V 2P 40kA",
+      "BK20S-T2 DC1000V 3P 40kA",
+      "BK20S-T2 DC1500V 3P 40kA"
+    ],
+    "image": "/assets/catalog/cat-ls-spd-bk20dc.webp",
+    "tags": [
+      "LS일렉트릭",
+      "DC서지보호기",
+      "SPD",
+      "BK20ST2",
+      "태양광SPD",
+      "DC1500V",
+      "ESS"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-DCRELAY-GPRM",
+    "brand": "LS일렉트릭",
+    "category": "DC 전력·태양광·ESS",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13919006990",
+    "name": "LS일렉트릭 고전압 DC 릴레이 GPR-M DC1000V 100A~400A",
+    "model": "GPR-M100/150/250/400",
+    "summary": "LS일렉트릭 DC 전력·태양광·ESS · 전기차 급속충전기·ESS 고전압 개폐 · 선택 규격 5종 (100A ~ 400A)",
+    "options": [
+      "GPR-M100 100A 보조무",
+      "GPR-M150 150A 보조무",
+      "GPR-M250 250A 보조무",
+      "GPR-M400 400A 보조무",
+      "GPR-M400-A 400A 보조유"
+    ],
+    "image": "/assets/catalog/cat-ls-dcrelay-gprm.webp",
+    "tags": [
+      "LS일렉트릭",
+      "DC릴레이",
+      "고전압릴레이",
+      "GPRM",
+      "ESS릴레이",
+      "전기차충전기"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-DCRELAY-GPRH",
+    "brand": "LS일렉트릭",
+    "category": "DC 전력·태양광·ESS",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13919007016",
+    "name": "LS일렉트릭 초고압 DC 릴레이 GPR-H DC1500V 500A~600A",
+    "model": "GPR-H500-A / GPR-H600-A",
+    "summary": "LS일렉트릭 DC 전력·태양광·ESS · DC1500V 대용량 ESS·초급속충전기용 · 선택 규격 2종 (500A / 600A)",
+    "options": [
+      "GPR-H500-A 500A 보조유",
+      "GPR-H600-A 600A 보조유"
+    ],
+    "image": "/assets/catalog/cat-ls-dcrelay-gprh.webp",
+    "tags": [
+      "LS일렉트릭",
+      "초고압DC릴레이",
+      "GPRH",
+      "DC1500V",
+      "대용량ESS",
+      "DC릴레이"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-MCCB-TSD",
+    "brand": "LS일렉트릭",
+    "category": "DC 전력·태양광·ESS",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13919006002",
+    "name": "LS일렉트릭 Susol DC 배선용차단기 TSD250 TSD320 DC1500V",
+    "model": "TSD250N / TSD320N (3P/4P)",
+    "summary": "LS일렉트릭 DC 전력·태양광·ESS · IEC 60947-2 DC1500V 태양광·ESS 차단기 · 선택 규격 5종",
+    "options": [
+      "TSD250N 3P 125~250A DC1000V",
+      "TSD250N 4P 125~250A DC1500V",
+      "TSD320N 3P 250~320A DC1000V",
+      "TSD320N 4P 250~320A DC1500V",
+      "TSD250H 4P 250A DC1500V"
+    ],
+    "image": "/assets/catalog/cat-ls-mccb-tsd.webp",
+    "tags": [
+      "LS일렉트릭",
+      "Susol",
+      "DC차단기",
+      "TSD250",
+      "TSD320",
+      "DC1500V",
+      "태양광차단기"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-MCCB-UTD",
+    "brand": "LS일렉트릭",
+    "category": "DC 전력·태양광·ESS",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13919006032",
+    "name": "LS일렉트릭 Susol UL DC1500V 차단기 UTD250 UTD400 FTU",
+    "model": "UTD250 / UTD400 UL489B",
+    "summary": "LS일렉트릭 DC 전력·태양광·ESS · 북미·수출형 UL489B DC1500V 인증 MCCB · 선택 규격 6종",
+    "options": [
+      "UTD250N 3P 150A FTU",
+      "UTD250N 3P 200A FTU",
+      "UTD250N 3P 250A FTU",
+      "UTD400N 3P 300A FTU",
+      "UTD400N 3P 350A FTU",
+      "UTD400N 3P 400A FTU"
+    ],
+    "image": "/assets/catalog/cat-ls-mccb-utd.webp",
+    "tags": [
+      "LS일렉트릭",
+      "Susol",
+      "UL489B",
+      "UTD250",
+      "UTD400",
+      "DC1500V",
+      "수출형ESS"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-GIMAC1000",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13919006060",
+    "name": "LS일렉트릭 디지털 전력 계측장치 GIMAC-1000 5A RS485",
+    "model": "GIMAC-1000 (5A/RS485/Ethernet)",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 배전반 종합 전력 계측·고조파 분석 · 선택 규격 3종",
+    "options": [
+      "GIMAC-1000 5A RS485 기본",
+      "GIMAC-1000 5A RS485+DO",
+      "GIMAC-1000 5A Ethernet+RS485"
+    ],
+    "image": "/assets/catalog/cat-ls-gimac1000.webp",
+    "tags": [
+      "LS일렉트릭",
+      "GIMAC1000",
+      "디지털전력계측기",
+      "배전반계측기",
+      "RS485",
+      "Modbus"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-GIMAC-DC",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13919007046",
+    "name": "LS일렉트릭 직류 DC 전력 계측장치 GIMAC-DC AC/DC88~264V",
+    "model": "GIMAC-DC (표준/M485)",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · DC1500V 태양광·ESS 직류 전력 계측 · 선택 규격 2종",
+    "options": [
+      "GIMAC-DC 기본형",
+      "GIMAC-DC M485 RS485통신"
+    ],
+    "image": "/assets/catalog/cat-ls-gimac-dc.webp",
+    "tags": [
+      "LS일렉트릭",
+      "GIMACDC",
+      "DC전력계측기",
+      "직류계측장치",
+      "태양광계측",
+      "ESS"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-GIPAM10",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13919006142",
+    "name": "LS일렉트릭 디지털 보호계전기 GIPAM-10 과전류 지락 전압",
+    "model": "GIPAM-10 (OCR/OCGR/OVGR/UVR)",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 고압 배전반 콤팩트 보호계전기 · 선택 규격 4종",
+    "options": [
+      "GIPAM-10 OCR/OCGR 과전류지락",
+      "GIPAM-10 OVR/UVR 과부족전압",
+      "GIPAM-10 OVGR 지락과전압",
+      "GIPAM-10 F/S 통합형"
+    ],
+    "image": "/assets/catalog/cat-ls-gipam10.webp",
+    "tags": [
+      "LS일렉트릭",
+      "GIPAM10",
+      "디지털보호계전기",
+      "OCR",
+      "OCGR",
+      "OVGR",
+      "수배전반"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-DPR1000",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13919006183",
+    "name": "LS일렉트릭 디지털 보호계전기 DPR-1000 FN FZ AC/DC110V",
+    "model": "DPR-1000 (FN/FZ/MN/TN)",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 피더·변압기·전동기 전용 보호계전기 · 선택 규격 6종",
+    "options": [
+      "DPR-1000 FN 피더용 기본",
+      "DPR-1000 FZ 피더+지락",
+      "DPR-1000 FN RS485 통신",
+      "DPR-1000 FZ RS485 통신",
+      "DPR-1000 MN 전동기보호",
+      "DPR-1000 TN 변압기보호"
+    ],
+    "image": "/assets/catalog/cat-ls-dpr1000.webp",
+    "tags": [
+      "LS일렉트릭",
+      "DPR1000",
+      "디지털보호계전기",
+      "수배전반",
+      "피더보호",
+      "변압기보호"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-IMD1000",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13919006226",
+    "name": "LS일렉트릭 절연감시장치 IMD-1000 비접지 태양광 ESS",
+    "model": "IMD1000,M485",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 비접지 IT 계통 실시간 절연저항 감시 (RS485 표준)",
+    "options": [],
+    "image": "/assets/catalog/cat-ls-imd1000.webp",
+    "tags": [
+      "LS일렉트릭",
+      "IMD1000",
+      "절연감시장치",
+      "비접지계통",
+      "ESS안전",
+      "태양광"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-DC-ACB",
+    "brand": "LS일렉트릭",
+    "category": "DC 전력·태양광·ESS",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 Susol DC 기중차단기 ACB ADH/ADV DC1500V",
+    "model": "ADH / ADV (800A ~ 4000A DC)",
+    "summary": "LS일렉트릭 DC 전력·태양광·ESS · 대용량 태양광·ESS·철도 DC1500V 기중차단기 (사양협의·별도견적)",
+    "options": [
+      "ADH-1600A DC1500V",
+      "ADH-2500A DC1500V",
+      "ADV-3200A DC1500V",
+      "ADV-4000A DC1500V"
+    ],
+    "image": "/assets/catalog/cat-ls-dc-acb.webp",
+    "tags": [
+      "LS일렉트릭",
+      "Susol",
+      "DC기중차단기",
+      "DCACB",
+      "ADH",
+      "ADV",
+      "DC1500V",
+      "ESS"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-DC-DSU",
+    "brand": "LS일렉트릭",
+    "category": "DC 전력·태양광·ESS",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 Susol DC Compact 개폐기 DSU DC1500V",
+    "model": "DSU1000 / DSU1600 / DSU2000",
+    "summary": "LS일렉트릭 DC 전력·태양광·ESS · 태양광 접속반·ESS 대용량 직류 단로기/부하개폐기 (사양협의·별도견적)",
+    "options": [
+      "DSU1000 DC1500V",
+      "DSU1600 DC1500V",
+      "DSU2000 DC1500V"
+    ],
+    "image": "/assets/catalog/cat-ls-dc-dsu.webp",
+    "tags": [
+      "LS일렉트릭",
+      "Susol",
+      "DC개폐기",
+      "DSU",
+      "DC1500V",
+      "태양광접속반"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-DC-MC",
+    "brand": "LS일렉트릭",
+    "category": "DC 전력·태양광·ESS",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 Metasol DC 전자접촉기 MD 시리즈 DC1000V",
+    "model": "MD-30a / MD-60a / MD-100a / MD-400a",
+    "summary": "LS일렉트릭 DC 전력·태양광·ESS · 직류 부하 빈번 개폐용 DC 전자접촉기 (사양협의·별도견적)",
+    "options": [
+      "MD-30a DC",
+      "MD-60a DC",
+      "MD-100a DC",
+      "MD-400a DC"
+    ],
+    "image": "/assets/catalog/cat-ls-dc-mc.webp",
+    "tags": [
+      "LS일렉트릭",
+      "Metasol",
+      "DC접촉기",
+      "DCMC",
+      "MD시리즈",
+      "직류접촉기"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-DC-MCB",
+    "brand": "LS일렉트릭",
+    "category": "DC 전력·태양광·ESS",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 DC 초소형차단기 MCB BK63H-DC / BKN-b DC",
+    "model": "BK63H-DC / BKN-b DC (1P~4P)",
+    "summary": "LS일렉트릭 DC 전력·태양광·ESS · 태양광 스트링·제어반 DIN 레일 직류 차단기 (사양협의·별도견적)",
+    "options": [
+      "BK63H-DC 2P DC500V",
+      "BK63H-DC 4P DC1000V",
+      "BKN-b DC 2P",
+      "BKN-b DC 4P"
+    ],
+    "image": "/assets/catalog/cat-ls-dc-mcb.webp",
+    "tags": [
+      "LS일렉트릭",
+      "DCMCB",
+      "DC초소형차단기",
+      "BK63HDC",
+      "태양광스트링"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-DC-MCCB1600",
+    "brand": "LS일렉트릭",
+    "category": "DC 전력·태양광·ESS",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 Susol DC 750V 1600AF 배선용차단기 TS1000N~TS1600N",
+    "model": "TS1000N / TS1250N / TS1600N TM DC",
+    "summary": "LS일렉트릭 DC 전력·태양광·ESS · DC750V 1000A~1600A 대용량 3P 직류 MCCB (사양협의·별도견적)",
+    "options": [
+      "TS1000N TM DC 3P 1000A",
+      "TS1250N TM DC 3P 1250A",
+      "TS1600N TM DC 3P 1600A"
+    ],
+    "image": "/assets/catalog/cat-ls-dc-mccb1600.webp",
+    "tags": [
+      "LS일렉트릭",
+      "Susol",
+      "DC1600AF",
+      "TS1600N",
+      "DC750V",
+      "대용량DC차단기"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-XGIPAM",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 디지털 보호계전기 XGIPAM (IEC 61850 지원)",
+    "model": "XGIPAM-F / XGIPAM-T / XGIPAM-M",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 특고압 변전소·플랜트 IEC 61850 고급 보호계전기 (사양협의·별도견적)",
+    "options": [
+      "XGIPAM-F 피더보호",
+      "XGIPAM-T 변압기보호",
+      "XGIPAM-M 전동기보호"
+    ],
+    "image": "/assets/catalog/cat-ls-xgipam.webp",
+    "tags": [
+      "LS일렉트릭",
+      "XGIPAM",
+      "IEC61850",
+      "특고압보호계전기",
+      "변전소계전기"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-GIPAM3000",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 다기능 디지털 전력보호감시장치 GIPAM3000",
+    "model": "GIPAM3000-FI / TI / MI",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 컬러 LCD·IEC 61850·파형기록 통합 보호감시장치 (사양협의·별도견적)",
+    "options": [
+      "GIPAM3000-FI 피더형",
+      "GIPAM3000-TI 변압기형",
+      "GIPAM3000-MI 전동기형"
+    ],
+    "image": "/assets/catalog/cat-ls-gipam3000.webp",
+    "tags": [
+      "LS일렉트릭",
+      "GIPAM3000",
+      "디지털보호계전기",
+      "전력보호감시장치",
+      "IEC61850"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-GIPAM115FI",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 디지털 보호계전기 GIPAM115FI",
+    "model": "GIPAM115FI",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 배전반 피더 보호·계측·제어 표준형 계전기 (사양협의·별도견적)",
+    "options": [
+      "GIPAM115FI 기본형",
+      "GIPAM115FI 통신형"
+    ],
+    "image": "/assets/catalog/cat-ls-gipam115fi.webp",
+    "tags": [
+      "LS일렉트릭",
+      "GIPAM115FI",
+      "디지털보호계전기",
+      "수배전반"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-GIMAC-V",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 디지털 집중표시·자동역률제어장치 GIMAC-V",
+    "model": "GIMAC-V (APFC 자동역률제어)",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 배전반 집중 계측 및 콘덴서 뱅크 자동역률제어 (사양협의·별도견적)",
+    "options": [
+      "GIMAC-V 기본 계측형",
+      "GIMAC-V 자동역률제어형"
+    ],
+    "image": "/assets/catalog/cat-ls-gimac-v.webp",
+    "tags": [
+      "LS일렉트릭",
+      "GIMACV",
+      "자동역률제어장치",
+      "APFC",
+      "집중표시장치"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-GIMAC-PQ",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 디지털 전력품질분석장치 GIMAC-PQ",
+    "model": "GIMAC-PQ (IEC 61000-4-30)",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 고조파·순간전압강하(Sag/Swell) 정밀 전력품질 분석 (사양협의·별도견적)",
+    "options": [
+      "GIMAC-PQ 표준형",
+      "GIMAC-PQ Ethernet 통신형"
+    ],
+    "image": "/assets/catalog/cat-ls-gimac-pq.webp",
+    "tags": [
+      "LS일렉트릭",
+      "GIMACPQ",
+      "전력품질분석기",
+      "고조파분석",
+      "수배전반"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-TWS",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 전력감시 터치웹서버 TWS (Touch Web Server)",
+    "model": "TWS (배전반 HMI 웹감시)",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · GIPAM·GIMAC 다중 연동 배전반 통합 터치 감시서버 (사양협의·별도견적)",
+    "options": [
+      "TWS 10인치급 표준",
+      "TWS 15인치급 확장"
+    ],
+    "image": "/assets/catalog/cat-ls-tws.webp",
+    "tags": [
+      "LS일렉트릭",
+      "TWS",
+      "터치웹서버",
+      "전력감시HMI",
+      "배전반모니터링"
+    ],
+    "stage2": true
+  },
+  {
+    "code": "LS-DC-METER",
+    "brand": "LS일렉트릭",
+    "category": "디지털 보호계전·전력계측",
+    "orderTrack": "사양협의·별도견적",
+    "name": "LS일렉트릭 직류 DC 전력량계 DC Energy Meter LSDM1352",
+    "model": "LSDM1352 (DC 10~1000V, RS485)",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · DIN-Rail 1CH/2CH DC1000V 직류 전력량계 (사양협의·별도견적)",
+    "options": [
+      "LSDM1352-RN 1CH DC24V",
+      "LSDM1352-RN/D 1CH AC220V",
+      "LSDM1352-RN F 2CH DC24V",
+      "LSDM1352-RN/D F 2CH AC220V"
+    ],
+    "image": "/assets/catalog/cat-ls-dc-meter.webp",
+    "tags": [
+      "LS일렉트릭",
+      "DCMeter",
+      "LSDM1352",
+      "직류전력량계",
+      "태양광전력량계",
+      "ESS"
+    ],
+    "stage2": true
+  },
+  {
     "code": "LS-GIMACB-MAIN",
     "brand": "LS일렉트릭",
-    "category": "전력계측·전력량계",
+    "category": "디지털 보호계전·전력계측",
     "name": "LS일렉트릭 디지털 전력계측기 GIMAC-B MAIN TE M 5A 60Hz",
     "model": "GIMAC-B,TE,M,5A,60Hz",
-    "summary": "LS일렉트릭 전력계측·전력량계 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 표준 단일 규격 (현장 사양별 별도 견적 가능)",
     "options": [],
     "image": "/assets/catalog/cat-2cbfee090b.webp",
     "tags": [
@@ -15,15 +557,16 @@
       "에너지미터",
       "분전반계측기",
       "전력감시"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-LD3410DM",
     "brand": "LS일렉트릭",
-    "category": "전력계측·전력량계",
+    "category": "디지털 보호계전·전력계측",
     "name": "LS일렉트릭 전자식 전력량계 3상4선 3P4W 380V LD3410DM",
     "model": "LD3410DM-040S/080S/120S",
-    "summary": "LS일렉트릭 전력계측·전력량계 · 선택 규격 3종 (3상4선 40(10)A 일반형 ~ 3상4선 120(30)A 일반형)",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 선택 규격 3종 (3상4선 40(10)A 일반형 ~ 3상4선 120(30)A 일반형)",
     "options": [
       "3상4선 40(10)A 일반형",
       "3상4선 80(20)A 일반형",
@@ -37,15 +580,16 @@
       "3상4선계량기",
       "LD3410DM",
       "전기계량기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-LD1210DM",
     "brand": "LS일렉트릭",
-    "category": "전력계측·전력량계",
+    "category": "디지털 보호계전·전력계측",
     "name": "LS일렉트릭 전자식 전력량계 단상 1P2W 220V LD1210DM 회전형",
     "model": "LD1210DM-040S/080S/120S",
-    "summary": "LS일렉트릭 전력계측·전력량계 · 선택 규격 3종 (단상 40(10)A 일반형 ~ 단상 120(30)A 일반형)",
+    "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 선택 규격 3종 (단상 40(10)A 일반형 ~ 단상 120(30)A 일반형)",
     "options": [
       "단상 40(10)A 일반형",
       "단상 80(20)A 일반형",
@@ -59,7 +603,8 @@
       "단상계량기",
       "LD1210DM",
       "적산전력계"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-TOR-MT6395",
@@ -86,7 +631,8 @@
       "MT63",
       "MT95",
       "열동계전기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-TOR-MT32",
@@ -114,7 +660,8 @@
       "과전류계전기",
       "MT32",
       "모터보호"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-MC-130A225A",
@@ -137,7 +684,8 @@
       "MC150a",
       "MC185a",
       "MC225a"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-MC-32A100A",
@@ -163,7 +711,8 @@
       "MC40a",
       "MC50a",
       "MC65a"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-MC-9B22B",
@@ -186,7 +735,8 @@
       "Metasol",
       "MC9b",
       "MC12b"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ABL804C",
@@ -207,7 +757,8 @@
       "85kA차단기",
       "MCCB800A",
       "4P차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ABS1204B",
@@ -225,7 +776,8 @@
       "1200A차단기",
       "MCCB1200A",
       "4P차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ABS1004B",
@@ -243,7 +795,8 @@
       "1000A차단기",
       "MCCB1000A",
       "4P차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ABS804C",
@@ -264,7 +817,8 @@
       "MCCB800A",
       "4P차단기",
       "800A차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ABS803C",
@@ -285,7 +839,8 @@
       "MCCB800A",
       "800A차단기",
       "고차단차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ABS603C",
@@ -307,7 +862,8 @@
       "MCCB600A",
       "630A차단기",
       "고차단차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM800L-4P",
@@ -328,7 +884,8 @@
       "MCCB800A",
       "85kA차단기",
       "4P차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM800H-4P",
@@ -349,7 +906,8 @@
       "MCCB800A",
       "4P차단기",
       "고차단MCCB"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE800H-3P",
@@ -370,7 +928,8 @@
       "800A차단기",
       "고차단차단기",
       "70kA차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC800",
@@ -388,7 +947,8 @@
       "마그네트",
       "800A전자접촉기",
       "플랜트전기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC500",
@@ -406,7 +966,8 @@
       "마그네트",
       "500A전자접촉기",
       "동력반자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "WISE-A6010",
@@ -424,7 +985,8 @@
       "테이퍼써모웰",
       "고압보호관",
       "온도센서보호관"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "WISE-A5000",
@@ -442,7 +1004,8 @@
       "온도센서보호관",
       "써모웰304SS",
       "배관보호관"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "WISE-R221",
@@ -460,7 +1023,8 @@
       "측온저항체",
       "4선식RTD",
       "A클래스온도센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "WISE-R121",
@@ -478,7 +1042,8 @@
       "써모커플",
       "K타입온도센서",
       "시스열전대"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "WISE-T190-4Y",
@@ -496,7 +1061,8 @@
       "에브리앵글온도계",
       "바이메탈온도계",
       "IP67온도계"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "WISE-T110-4X",
@@ -514,7 +1080,8 @@
       "배관온도계",
       "100mm온도계",
       "산업용온도계"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "WISE-P421-4A",
@@ -536,7 +1103,8 @@
       "미압게이지",
       "kPa압력계",
       "덕트압력계"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "WISE-P252-4A",
@@ -558,7 +1126,8 @@
       "SUS압력계",
       "316SS압력계",
       "100mm압력게이지"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "WISE-P110-4A",
@@ -580,7 +1149,8 @@
       "100mm압력계",
       "배관압력계",
       "부르동관압력계"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-30",
@@ -600,7 +1170,8 @@
       "BK20S",
       "4P서지보호기",
       "낙뢰보호기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-29",
@@ -621,7 +1192,8 @@
       "DMPi",
       "DMP06iTB",
       "DMP65iTB"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-28",
@@ -642,7 +1214,8 @@
       "DMPi",
       "DMP06i",
       "DMP65i"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-27",
@@ -667,7 +1240,8 @@
       "MMS32H",
       "고차단MMS",
       "모터차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-26",
@@ -692,7 +1266,8 @@
       "MMS32S",
       "모터차단기",
       "메타솔"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-25",
@@ -722,7 +1297,8 @@
       "MMS32S",
       "모터차단기",
       "메타솔"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-24",
@@ -748,7 +1324,8 @@
       "ELCB",
       "EBS203c",
       "3P누전차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-23",
@@ -775,7 +1352,8 @@
       "ELCB",
       "EBS103c",
       "3P누전차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-22",
@@ -799,7 +1377,8 @@
       "ELCB",
       "EBS53c",
       "3P누전차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-21",
@@ -821,7 +1400,8 @@
       "ELCB",
       "EBS33c",
       "3P누전차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-20",
@@ -847,7 +1427,8 @@
       "EBN203c",
       "3P누전차단기",
       "250AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-19",
@@ -874,7 +1455,8 @@
       "EBN104c",
       "4P누전차단기",
       "100AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-18",
@@ -901,7 +1483,8 @@
       "EBN103c",
       "3P누전차단기",
       "100AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-17",
@@ -925,7 +1508,8 @@
       "EBN53c",
       "3P누전차단기",
       "50AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-16",
@@ -949,7 +1533,8 @@
       "EBN52c",
       "2P누전차단기",
       "50AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-15",
@@ -972,7 +1557,8 @@
       "MCCB",
       "ABS403c",
       "3P차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-14",
@@ -998,7 +1584,8 @@
       "MCCB",
       "ABS203c",
       "3P차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-13",
@@ -1025,7 +1612,8 @@
       "MCCB",
       "ABS104c",
       "4P차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-12",
@@ -1052,7 +1640,8 @@
       "MCCB",
       "ABS103c",
       "3P차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-11",
@@ -1076,7 +1665,8 @@
       "MCCB",
       "ABS53c",
       "3P차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-10",
@@ -1098,7 +1688,8 @@
       "MCCB",
       "ABS33c",
       "3P차단기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-09",
@@ -1121,7 +1712,8 @@
       "ABN403c",
       "3P차단기",
       "400AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-08",
@@ -1147,7 +1739,8 @@
       "ABN204c",
       "4P차단기",
       "250AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-07",
@@ -1173,7 +1766,8 @@
       "ABN203c",
       "3P차단기",
       "250AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-06",
@@ -1200,7 +1794,8 @@
       "ABN104c",
       "4P차단기",
       "100AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-05",
@@ -1227,7 +1822,8 @@
       "ABN103c",
       "3P차단기",
       "100AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-04",
@@ -1254,7 +1850,8 @@
       "ABN102c",
       "2P차단기",
       "100AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-03",
@@ -1278,7 +1875,8 @@
       "ABN54c",
       "4P차단기",
       "50AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-02",
@@ -1302,7 +1900,8 @@
       "ABN53c",
       "3P차단기",
       "50AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "LS-ITEM-01",
@@ -1326,7 +1925,8 @@
       "ABN52c",
       "2P차단기",
       "50AF"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGP800S-4P",
@@ -1353,7 +1953,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGP800S-3P",
@@ -1376,7 +1977,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGP630S-4P",
@@ -1403,7 +2005,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGP630S-3P",
@@ -1426,7 +2029,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGP400S-4P",
@@ -1457,7 +2061,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGP400S-3P",
@@ -1482,7 +2087,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE800S-3P",
@@ -1503,7 +2109,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE630E-3P",
@@ -1524,7 +2131,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE630E-2P",
@@ -1545,7 +2153,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE400S-4P",
@@ -1568,7 +2177,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE400S-3P",
@@ -1591,7 +2201,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE400S-2P",
@@ -1614,7 +2225,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE400E-4P",
@@ -1637,7 +2249,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE400E-3P",
@@ -1660,7 +2273,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE400E-2P",
@@ -1683,7 +2297,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM800S-4P",
@@ -1704,7 +2319,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM800S-3P",
@@ -1725,7 +2341,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM800S-2P",
@@ -1746,7 +2363,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM630S-4P",
@@ -1767,7 +2385,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM630S-3P",
@@ -1788,7 +2407,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM630S-2P",
@@ -1809,7 +2429,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM630E-4P",
@@ -1830,7 +2451,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM630E-3P",
@@ -1851,7 +2473,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM630E-2P",
@@ -1872,7 +2495,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC40-8919",
@@ -1890,7 +2514,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC40-2843",
@@ -1908,7 +2533,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC40-3866",
@@ -1926,7 +2552,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC32-4601",
@@ -1944,7 +2571,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC25-0186",
@@ -1962,7 +2590,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC25-0039",
@@ -1980,7 +2609,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC18-4613",
@@ -1998,7 +2628,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC100-0038",
@@ -2016,7 +2647,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC100-2844",
@@ -2034,7 +2666,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DLF-503-6660",
@@ -2052,7 +2685,8 @@
       "DLF503",
       "대한센서",
       "레벨센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-ITEM-6656",
@@ -2070,7 +2704,8 @@
       "대한센서",
       "레벨센서",
       "수위조절기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFS-4S-6546",
@@ -2088,7 +2723,8 @@
       "DFS4S",
       "대한센서",
       "레벨센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFS-4B-6543",
@@ -2106,7 +2742,8 @@
       "DFS4B",
       "대한센서",
       "레벨센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFS-3S-6545",
@@ -2124,7 +2761,8 @@
       "DFS3S",
       "대한센서",
       "레벨센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFS-2S-6544",
@@ -2142,7 +2780,8 @@
       "DFS2S",
       "대한센서",
       "레벨센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFS-1B-6542",
@@ -2160,7 +2799,8 @@
       "DFS1B",
       "대한센서",
       "레벨센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DC-103-6583",
@@ -2178,7 +2818,8 @@
       "DC103",
       "대한센서",
       "레벨센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DE-5H-6652",
@@ -2196,7 +2837,8 @@
       "수위조절",
       "물탱크",
       "DE5H"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM60E-4P",
@@ -2222,7 +2864,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM60E-3P",
@@ -2248,7 +2891,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM60E-2P",
@@ -2274,7 +2918,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM50E-4P",
@@ -2299,7 +2944,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM50E-3P",
@@ -2324,7 +2970,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM50E-2P",
@@ -2349,7 +2996,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM400E-4P",
@@ -2371,7 +3019,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM400E-3P",
@@ -2393,7 +3042,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM400E-2P",
@@ -2415,7 +3065,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM250E-4P",
@@ -2442,7 +3093,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM250E-3P",
@@ -2469,7 +3121,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM250E-2P",
@@ -2496,7 +3149,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM125E-4P",
@@ -2526,7 +3180,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM125E-3P",
@@ -2556,7 +3211,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM125E-2P",
@@ -2586,7 +3242,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM100E-4P",
@@ -2615,7 +3272,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM100E-3P",
@@ -2644,7 +3302,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM100E-2P",
@@ -2673,7 +3332,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE60E-4P",
@@ -2699,7 +3359,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE60E-3P",
@@ -2725,7 +3386,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE60E-2P",
@@ -2751,7 +3413,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE50E-4P",
@@ -2776,7 +3439,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE50E-3P",
@@ -2801,7 +3465,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE50E-2P",
@@ -2826,7 +3491,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE250E-4P",
@@ -2853,7 +3519,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE250E-3P",
@@ -2880,7 +3547,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE250E-2P",
@@ -2907,7 +3575,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE125E-4P",
@@ -2937,7 +3606,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE125E-3P",
@@ -2967,7 +3637,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE125E-2P",
@@ -2997,7 +3668,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE100E-4P",
@@ -3026,7 +3698,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE100E-3P",
@@ -3055,7 +3728,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE100E-2P",
@@ -3084,7 +3758,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-ITEM-5494",
@@ -3102,7 +3777,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-ITEM-5495",
@@ -3120,7 +3796,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC500-2156",
@@ -3138,7 +3815,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC400-2155",
@@ -3156,7 +3834,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC300-2152",
@@ -3174,7 +3853,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC150-2147",
@@ -3192,7 +3872,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC50-0230",
@@ -3210,7 +3891,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HMG30RP-9274",
@@ -3228,7 +3910,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DH06",
@@ -3246,7 +3929,8 @@
       "물탱크",
       "전극봉",
       "DQ5H2W"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DH05",
@@ -3264,7 +3948,8 @@
       "물탱크",
       "전극봉",
       "DE3H"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DH04",
@@ -3282,7 +3967,8 @@
       "물탱크",
       "DQ4H",
       "DLC4UMC"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DH03",
@@ -3300,7 +3986,8 @@
       "물탱크",
       "DQ4S2W",
       "DLC4U2W"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DH02",
@@ -3318,7 +4005,8 @@
       "물탱크",
       "DQ4H",
       "DLC4U"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DH01",
@@ -3336,7 +4024,8 @@
       "물탱크",
       "DQ4H",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-MC06",
@@ -3354,7 +4043,8 @@
       "전기자재",
       "전기부품",
       "배전반"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-MC05",
@@ -3372,7 +4062,8 @@
       "전기자재",
       "전기부품",
       "배전반"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DLC-4U-2W-5663",
@@ -3390,7 +4081,8 @@
       "물탱크",
       "DLC4U2W",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFIC-4D-7846",
@@ -3408,7 +4100,8 @@
       "물탱크",
       "DFIC4D",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DLC-2U-5680",
@@ -3426,7 +4119,8 @@
       "물탱크",
       "DLC2U",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DLC-4U-7278",
@@ -3444,7 +4138,8 @@
       "물탱크",
       "DLC4U",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DQL-1A-6630",
@@ -3462,7 +4157,8 @@
       "물탱크",
       "DQL1A",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DQL-1B-6631",
@@ -3480,7 +4176,8 @@
       "물탱크",
       "DQL1B",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DQS-1A-6632",
@@ -3498,7 +4195,8 @@
       "물탱크",
       "DQS1A",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DQS-1B-6633",
@@ -3516,7 +4214,8 @@
       "물탱크",
       "DQS1B",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DQL-AB-6634",
@@ -3534,7 +4233,8 @@
       "물탱크",
       "대한센서",
       "레벨센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DLC-4U-MC-6646",
@@ -3552,7 +4252,8 @@
       "물탱크",
       "DLC4UMC",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DLC-4U-M-2W-6647",
@@ -3570,7 +4271,8 @@
       "물탱크",
       "DLC4UM2W",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DLF-S-6655",
@@ -3588,7 +4290,8 @@
       "대한센서",
       "레벨센서",
       "수위조절기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DLF-BS-6657",
@@ -3606,7 +4309,8 @@
       "대한센서",
       "레벨센서",
       "수위조절기"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DLF-103-6658",
@@ -3624,7 +4328,8 @@
       "DLF103",
       "대한센서",
       "레벨센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DLF-303-6659",
@@ -3642,7 +4347,8 @@
       "DLF303",
       "대한센서",
       "레벨센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFIC-4P-6484",
@@ -3660,7 +4366,8 @@
       "물탱크",
       "DFIC4P",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFIC-4U-6485",
@@ -3678,7 +4385,8 @@
       "물탱크",
       "DFIC4U",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFIC-4DN-6486",
@@ -3696,7 +4404,8 @@
       "물탱크",
       "DFIC4DN",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFIC-4U-M-6487",
@@ -3714,7 +4423,8 @@
       "물탱크",
       "DFIC4UM",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFC-2U-6493",
@@ -3732,7 +4442,8 @@
       "물탱크",
       "DFC2U",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFC-4U-6494",
@@ -3750,7 +4461,8 @@
       "물탱크",
       "DFC4U",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DFC-4U-2W-6495",
@@ -3768,7 +4480,8 @@
       "물탱크",
       "DFC4U2W",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DLC-3M-6508",
@@ -3786,7 +4499,8 @@
       "물탱크",
       "DLC3M",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DQC-4U-MC-2W-2161",
@@ -3804,7 +4518,8 @@
       "물탱크",
       "DQC4UMC2W",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DE-3H-1586",
@@ -3822,7 +4537,8 @@
       "수위조절",
       "물탱크",
       "DE3H"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DQ-4H-6635",
@@ -3840,7 +4556,8 @@
       "물탱크",
       "DQ4H",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DQ-4S-2W-6636",
@@ -3858,7 +4575,8 @@
       "물탱크",
       "DQ4S2W",
       "대한센서"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DQ-4H-2W-6653",
@@ -3876,7 +4594,8 @@
       "수위조절",
       "물탱크",
       "DQ4H2W"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-ITEM-3479",
@@ -3894,7 +4613,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-ITEM-4748",
@@ -3912,7 +4632,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC40-9963",
@@ -3930,7 +4651,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC18-5102",
@@ -3948,7 +4670,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC32-4116",
@@ -3966,7 +4689,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC18-6652",
@@ -3984,7 +4708,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC9-2161",
@@ -4002,7 +4727,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC85-2160",
@@ -4020,7 +4746,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC65-2158",
@@ -4038,7 +4765,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC40-2154",
@@ -4056,7 +4784,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC32-2153",
@@ -4074,7 +4803,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC265-2151",
@@ -4092,7 +4822,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC225-2150",
@@ -4110,7 +4841,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC185-2149",
@@ -4128,7 +4860,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC130-2146",
@@ -4146,7 +4879,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC115-2145",
@@ -4164,7 +4898,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC100-2144",
@@ -4182,7 +4917,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC12-1903",
@@ -4200,7 +4936,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC25-0231",
@@ -4218,7 +4955,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC75-0229",
@@ -4236,7 +4974,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGC12-9964",
@@ -4254,7 +4993,8 @@
       "배전반",
       "분전반",
       "분전함"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HMG30S-9926",
@@ -4272,7 +5012,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HMG30S-9957",
@@ -4290,7 +5031,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HMG30RP-9273",
@@ -4308,7 +5050,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HMG30RP-9275",
@@ -4326,7 +5069,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM60E-0528",
@@ -4344,7 +5088,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM50E-0460",
@@ -4362,7 +5107,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM50E-0456",
@@ -4380,7 +5126,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM50E-0450",
@@ -4398,7 +5145,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM50E-0448",
@@ -4416,7 +5164,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM400E-0406",
@@ -4434,7 +5183,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM125L-0178",
@@ -4452,7 +5202,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGM100E-0004",
@@ -4470,7 +5221,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE60E-1732",
@@ -4488,7 +5240,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE50E-1673",
@@ -4506,7 +5259,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE50E-1671",
@@ -4524,7 +5278,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE50E-1669",
@@ -4542,7 +5297,8 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "DH-DQ-5H-2W-6654",
@@ -4560,7 +5316,8 @@
       "수위조절",
       "물탱크",
       "DQ5H2W"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   },
   {
     "code": "HD-HGE50E-1661",
@@ -4578,6 +5335,7 @@
       "분전반",
       "분전함",
       "전기자재"
-    ]
+    ],
+    "orderTrack": "즉시구매·견적"
   }
 ]
