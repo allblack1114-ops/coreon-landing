@@ -631,6 +631,7 @@ def build_product_pages():
 
     for it in CATALOG:
         code = it["code"]
+        store_btn = (f'        <a class="btn store" href="{html.escape(it["smartstoreUrl"])}" target="_blank" rel="noopener" style="min-height:44px">코레온몰 단품 구매 ↗</a>\n' if it.get("smartstoreUrl") else "")
         brand = it["brand"]
         cat = it["category"]
         name = it["name"]
@@ -729,6 +730,7 @@ def build_product_pages():
 .ochips{{display:flex;flex-wrap:wrap;gap:6px;max-height:170px;overflow:auto}}
 .ochip{{padding:6px 11px;border-radius:8px;border:1px solid #CBD5E1;background:#fff;font-size:13px;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit}}
 .ochip.on{{background:var(--navy);color:#fff;border-color:var(--navy)}}
+.btn.store{{background:#03C75A;color:#fff}}.btn.store:hover{{background:#02A94C}}
 .buy-bar{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-top:10px}}
 .qty-wrap{{display:flex;align-items:center;gap:8px;background:#F8FAFC;border:1px solid #CBD5E1;border-radius:10px;padding:4px 10px;min-height:44px}}
 .qty-wrap label{{font-size:13px;font-weight:700;color:var(--muted)}}
@@ -779,7 +781,7 @@ def build_product_pages():
         <div class="qty-wrap"><label for="qtyInput">수량</label><input type="number" id="qtyInput" min="1" max="9999" value="1"></div>
         <button type="button" class="btn p" id="addCartBtn" style="flex:1;min-height:44px">견적함 담기</button>
         <a class="btn n" href="/electrics/#quote" id="directQuoteBtn" style="min-height:44px">바로 견적 요청</a>
-      </div>
+{store_btn}      </div>
 
       <div class="b2b-note">
         <b>법인 직거래 안내</b> · 단가 및 납기는 발주 수량·현장 조건에 따라 공식 견적서로 안내드립니다. 직통 문의: <b>0507-1358-1482</b> / <b>contact@coreon-global.com</b>
