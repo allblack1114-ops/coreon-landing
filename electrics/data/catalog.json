@@ -5565,5 +5565,761 @@
     ],
     "orderTrack": "즉시구매·견적",
     "smartstoreUrl": "https://mkt.shopping.naver.com/link/6b114f00b352e30e8f5b0fa6"
+  },
+  {
+    "code": "NUX-AX4",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655043",
+    "name": "한영넉스 AX4 디지털 온도조절기 48x48 PID 멀티입력 AX4-1A",
+    "model": "AX4-1A",
+    "summary": "한영넉스 온도조절기 · 48x48mm 소형 판넬용 PID 멀티입력 디지털 온도컨트롤러 · 선택 규격 4종",
+    "options": [
+      "AX4-1A SSR+릴레이2",
+      "AX4-2A SSR+릴레이3",
+      "AX4-3A 4-20mA+릴레이1",
+      "AX4-4A 4-20mA+릴레이2"
+    ],
+    "image": "/assets/catalog/cat-nux-ax4.webp",
+    "tags": [
+      "한영넉스",
+      "AX4",
+      "온도조절기",
+      "온도컨트롤러",
+      "PID온도조절기",
+      "48x48",
+      "AX41A",
+      "멀티입력"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-AX7",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655178",
+    "name": "한영넉스 AX7 디지털 온도조절기 72x72 PID 멀티입력 AX7-1A",
+    "model": "AX7-1A",
+    "summary": "한영넉스 온도조절기 · 72x72mm 판넬용 PID 멀티입력 디지털 온도컨트롤러 · 선택 규격 5종",
+    "options": [
+      "AX7-1A SSR+릴레이2",
+      "AX7-2A SSR+릴레이3",
+      "AX7-3A 4-20mA+릴레이1",
+      "AX7-4A 4-20mA+릴레이2",
+      "AX7-1BA SSR+FormC 릴레이"
+    ],
+    "image": "/assets/catalog/cat-nux-ax7.webp",
+    "tags": [
+      "한영넉스",
+      "AX7",
+      "온도조절기",
+      "72x72",
+      "AX71A",
+      "PID",
+      "온도컨트롤러",
+      "멀티입력"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-AX9",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655228",
+    "name": "한영넉스 AX9 디지털 온도조절기 96x96 PID 멀티입력 AX9-1A",
+    "model": "AX9-1A",
+    "summary": "한영넉스 온도조절기 · 96x96mm 대형 표시 PID 멀티입력 디지털 온도컨트롤러 · 선택 규격 5종",
+    "options": [
+      "AX9-1A SSR+릴레이2",
+      "AX9-2A SSR+릴레이3",
+      "AX9-3A 4-20mA+릴레이1",
+      "AX9-4A 4-20mA+릴레이2",
+      "AX9-1BA SSR+FormC 릴레이"
+    ],
+    "image": "/assets/catalog/cat-nux-ax9.webp",
+    "tags": [
+      "한영넉스",
+      "AX9",
+      "온도조절기",
+      "96x96",
+      "AX91A",
+      "PID",
+      "온도컨트롤러",
+      "멀티입력"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-AX9-2BA",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655269",
+    "name": "한영넉스 AX9-2BA 디지털 온도조절기 96x96 PID Form C 릴레이3",
+    "model": "AX9-2BA",
+    "summary": "한영넉스 온도조절기 · 96x96mm PID 온도컨트롤러 · SSR + 릴레이1(Form C) + 릴레이2 + 릴레이3 · 선택 규격 1종",
+    "options": [
+      "AX9-2BA SSR+FormC+릴레이3"
+    ],
+    "image": "/assets/catalog/cat-nux-ax9-2ba.webp",
+    "tags": [
+      "한영넉스",
+      "AX9",
+      "AX92BA",
+      "온도조절기",
+      "96x96",
+      "FormC",
+      "PID",
+      "온도컨트롤러"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-AX2",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655313",
+    "name": "한영넉스 AX2 디지털 온도조절기 48x96 세로형 PID AX2-1A",
+    "model": "AX2-1A",
+    "summary": "한영넉스 온도조절기 · 48x96mm 세로형 PID 멀티입력 디지털 온도컨트롤러 · 선택 규격 4종",
+    "options": [
+      "AX2-1A SSR+릴레이2",
+      "AX2-2A SSR+릴레이3",
+      "AX2-3A 4-20mA+릴레이1",
+      "AX2-4A 4-20mA+릴레이2"
+    ],
+    "image": "/assets/catalog/cat-nux-ax2.webp",
+    "tags": [
+      "한영넉스",
+      "AX2",
+      "온도조절기",
+      "48x96",
+      "세로형",
+      "AX21A",
+      "PID",
+      "온도컨트롤러"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-AX3",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655343",
+    "name": "한영넉스 AX3 디지털 온도조절기 96x48 가로형 PID AX3-2A",
+    "model": "AX3-2A",
+    "summary": "한영넉스 온도조절기 · 96x48mm 가로형 PID 멀티입력 디지털 온도컨트롤러 · 선택 규격 4종",
+    "options": [
+      "AX3-1A SSR+릴레이2",
+      "AX3-2A SSR+릴레이3",
+      "AX3-3A 4-20mA+릴레이1",
+      "AX3-4A 4-20mA+릴레이2"
+    ],
+    "image": "/assets/catalog/cat-nux-ax3.webp",
+    "tags": [
+      "한영넉스",
+      "AX3",
+      "온도조절기",
+      "96x48",
+      "가로형",
+      "AX31A",
+      "PID",
+      "온도컨트롤러"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-BR6",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655380",
+    "name": "한영넉스 BR6 디지털 온도조절기 냉동·저온 ON/OFF BR6-FNMP4",
+    "model": "BR6-FNMP4",
+    "summary": "한영넉스 온도조절기 · 써미스터(NTC) 전용센서 입력 · 제상타이머·알람 내장 냉동·저온용 디지털 온도컨트롤러 · 선택 규격 4종",
+    "options": [
+      "BR6-FNMP4 릴레이 AC전원",
+      "BR6-FNSP4 SSR AC전원",
+      "BR6-FNCP4 4-20mA AC전원",
+      "BR6-FNMP3 릴레이 DC전원"
+    ],
+    "image": "/assets/catalog/cat-nux-br6.webp",
+    "tags": [
+      "한영넉스",
+      "BR6",
+      "냉동기온도조절기",
+      "BR6FNMP4",
+      "ONOFF온도조절기",
+      "써미스터",
+      "저온창고",
+      "냉장고온도조절기"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-BR6A",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655424",
+    "name": "한영넉스 BR6A 냉동기용 디지털 온도조절기 RS485 BR6A-NM1P4",
+    "model": "BR6A-NM1P4-W",
+    "summary": "한영넉스 온도조절기 · 써미스터 전용센서 입력 · 가열/냉각 겸용 · 제상타이머 내장 냉동기용 디지털 온도컨트롤러 · 선택 규격 2종",
+    "options": [
+      "BR6A-NM1P4-W RS485 통신형",
+      "BR6A-NM0P4-W 기본형"
+    ],
+    "image": "/assets/catalog/cat-nux-br6a.webp",
+    "tags": [
+      "한영넉스",
+      "BR6A",
+      "냉동기온도조절기",
+      "BR6ANM0P4",
+      "냉동창고",
+      "쇼케이스온도조절기",
+      "RS485",
+      "온도컨트롤러"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-DPS24-S",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655481",
+    "name": "한영넉스 DPS SMPS 파워서플라이 DIN레일 DC24V 15W 30W 50W",
+    "model": "DPS-15S-24",
+    "summary": "한영넉스 SMPS · DIN 레일 설치형 스위칭 전원공급장치 · DC24V 출력 · 선택 규격 3종",
+    "options": [
+      "DPS-15S-24 15W DC24V",
+      "DPS-30S-24 30W DC24V",
+      "DPS-50S-24 50W DC24V"
+    ],
+    "image": "/assets/catalog/cat-nux-dps24-s.webp",
+    "tags": [
+      "한영넉스",
+      "DPS",
+      "SMPS",
+      "파워서플라이",
+      "DC24V",
+      "DIN레일",
+      "전원공급장치",
+      "DPS50S24"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-DPS24-M",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655522",
+    "name": "한영넉스 DPS SMPS 파워서플라이 DIN레일 DC24V 75W 100W",
+    "model": "DPS-75S-24",
+    "summary": "한영넉스 SMPS · DIN 레일 설치형 스위칭 전원공급장치 · DC24V 출력 · 선택 규격 2종",
+    "options": [
+      "DPS-75S-24 75W DC24V",
+      "DPS-100S-24 100W DC24V"
+    ],
+    "image": "/assets/catalog/cat-nux-dps24-m.webp",
+    "tags": [
+      "한영넉스",
+      "DPS",
+      "SMPS",
+      "파워서플라이",
+      "DC24V",
+      "DIN레일",
+      "전원공급장치",
+      "DPS50S24"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-DPS24-L",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655584",
+    "name": "한영넉스 DPS SMPS 파워서플라이 DIN레일 DC24V 120W 180W",
+    "model": "DPS-120S-24",
+    "summary": "한영넉스 SMPS · DIN 레일 설치형 스위칭 전원공급장치 · DC24V 출력 · 선택 규격 2종",
+    "options": [
+      "DPS-120S-24 120W DC24V",
+      "DPS-180S-24 180W DC24V"
+    ],
+    "image": "/assets/catalog/cat-nux-dps24-l.webp",
+    "tags": [
+      "한영넉스",
+      "DPS",
+      "SMPS",
+      "파워서플라이",
+      "DC24V",
+      "DIN레일",
+      "전원공급장치",
+      "DPS50S24"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-DPS24-240",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655625",
+    "name": "한영넉스 DPS-240S-24 SMPS 파워서플라이 DIN레일 DC24V 240W",
+    "model": "DPS-240S-24",
+    "summary": "한영넉스 SMPS · DIN 레일 설치형 스위칭 전원공급장치 · DC24V 출력 · 선택 규격 1종",
+    "options": [
+      "DPS-240S-24 240W DC24V"
+    ],
+    "image": "/assets/catalog/cat-nux-dps24-240.webp",
+    "tags": [
+      "한영넉스",
+      "DPS",
+      "SMPS",
+      "파워서플라이",
+      "DC24V",
+      "DIN레일",
+      "전원공급장치",
+      "DPS50S24"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-DPS12-S",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655655",
+    "name": "한영넉스 DPS SMPS 파워서플라이 DIN레일 DC12V 15W 30W 50W",
+    "model": "DPS-15S-12",
+    "summary": "한영넉스 SMPS · DIN 레일 설치형 스위칭 전원공급장치 · DC12V 출력 · 선택 규격 3종",
+    "options": [
+      "DPS-15S-12 15W DC12V",
+      "DPS-30S-12 30W DC12V",
+      "DPS-50S-12 50W DC12V"
+    ],
+    "image": "/assets/catalog/cat-nux-dps12-s.webp",
+    "tags": [
+      "한영넉스",
+      "DPS",
+      "SMPS",
+      "파워서플라이",
+      "DC12V",
+      "DIN레일",
+      "전원공급장치",
+      "DPS50S12"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-DPS12-L",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922655698",
+    "name": "한영넉스 DPS SMPS 파워서플라이 DIN레일 DC12V 100W 120W 240W",
+    "model": "DPS-100S-12",
+    "summary": "한영넉스 SMPS · DIN 레일 설치형 스위칭 전원공급장치 · DC12V 출력 · 선택 규격 3종",
+    "options": [
+      "DPS-100S-12 100W DC12V",
+      "DPS-120S-12 120W DC12V",
+      "DPS-240S-12 216W DC12V"
+    ],
+    "image": "/assets/catalog/cat-nux-dps12-l.webp",
+    "tags": [
+      "한영넉스",
+      "DPS",
+      "SMPS",
+      "파워서플라이",
+      "DC12V",
+      "DIN레일",
+      "전원공급장치",
+      "DPS50S12"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-BE",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922669943",
+    "name": "한영넉스 동력용 푸시버튼 스위치 BE-230 BEW 방우형 3P 15A 30A",
+    "model": "BE-230",
+    "summary": "한영넉스 스위치 · 모터·동력 부하 직접 개폐용 3P 동력 푸시버튼 스위치 (일반형·방우형 IP66) · 선택 규격 4종",
+    "options": [
+      "BE-230 일반형 30A",
+      "BEW-215 방우형 15A",
+      "BEW-230 방우형 30A",
+      "BEWT-215 방우형 정역 15A"
+    ],
+    "image": "/assets/catalog/cat-nux-be.webp",
+    "tags": [
+      "한영넉스",
+      "동력스위치",
+      "BE230",
+      "BEW215",
+      "BEWT315",
+      "방우형스위치",
+      "모터스위치",
+      "정역스위치"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-BEWT-315",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922669976",
+    "name": "한영넉스 방우형 동력 푸시버튼 스위치 BEWT-315 정역 3P 15A IP66",
+    "model": "BEWT-315",
+    "summary": "한영넉스 스위치 · FOR·STOP·REV 정역 운전 방우형 동력 푸시버튼 스위치 (IP66) · 선택 규격 1종",
+    "options": [
+      "BEWT-315"
+    ],
+    "image": "/assets/catalog/cat-nux-bewt-315.webp",
+    "tags": [
+      "한영넉스",
+      "BEWT315",
+      "동력스위치",
+      "방우형스위치",
+      "정역스위치",
+      "모터스위치",
+      "3P스위치",
+      "IP66"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-BK3",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670035",
+    "name": "한영넉스 BK3 디지털 온도지시계 96x48 K·J·Pt100 BK3-K",
+    "model": "BK3-K",
+    "summary": "한영넉스 온도계 · 96x48mm 지시전용 디지털 온도지시계 · 열전대 K·J / 측온저항체 Pt100 · 선택 규격 5종",
+    "options": [
+      "BK3-K K열전대 0~1300℃",
+      "BK3-K1 K열전대 0.0~199.9℃",
+      "BK3-J J열전대 0~400℃",
+      "BK3-P1 Pt100 -199~600℃",
+      "BK3-P2 Pt100 ±199.9℃"
+    ],
+    "image": "/assets/catalog/cat-nux-bk3.webp",
+    "tags": [
+      "한영넉스",
+      "BK3",
+      "온도지시계",
+      "디지털온도계",
+      "BK3K",
+      "열전대",
+      "Pt100",
+      "판넬온도계"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-BK6M",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670069",
+    "name": "한영넉스 BK6-M 멀티입력 디지털 온도지시계 72x36 BK6-M0",
+    "model": "BK6-M0",
+    "summary": "한영넉스 온도계 · 72x36mm 멀티입력 디지털 온도지시계 · 4-20mA 전송출력 선택 · 선택 규격 2종",
+    "options": [
+      "BK6-M0 기본형",
+      "BK6-M1 4-20mA 전송출력"
+    ],
+    "image": "/assets/catalog/cat-nux-bk6m.webp",
+    "tags": [
+      "한영넉스",
+      "BK6M",
+      "온도지시계",
+      "멀티입력",
+      "72x36",
+      "BK6M0",
+      "420mA",
+      "디지털온도계"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-BS-A20",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670098",
+    "name": "한영넉스 BS 디지털 판넬미터 교류전류계 CT형 BS6-NA20 100A 300A",
+    "model": "BS6-NA20-7",
+    "summary": "한영넉스 판넬미터 · CT(변류기) 입력 교류전류계 · 배전반·MCC반 전류 감시용 디지털 판넬미터 · 선택 규격 4종",
+    "options": [
+      "BS6-NA20-7 100.0A",
+      "BS6-NA20-9 199.9A",
+      "BS6-NA20-10 300A",
+      "BS1-NA20-7 100.0A"
+    ],
+    "image": "/assets/catalog/cat-nux-bs-a20.webp",
+    "tags": [
+      "한영넉스",
+      "판넬미터",
+      "패널미터",
+      "교류전류계",
+      "BS6",
+      "BS1",
+      "디지털전류계",
+      "CT전류계"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-BS1-NA20-9",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670133",
+    "name": "한영넉스 BS1-NA20-9 디지털 판넬미터 교류전류계 199.9A CT형",
+    "model": "BS1-NA20-9",
+    "summary": "한영넉스 판넬미터 · CT(변류기) 입력 교류전류계 199.9A · 배전반 전류 감시용 디지털 판넬미터 · 선택 규격 1종",
+    "options": [
+      "BS1-NA20-9"
+    ],
+    "image": "/assets/catalog/cat-nux-bs1-na20-9.webp",
+    "tags": [
+      "한영넉스",
+      "BS1NA209",
+      "판넬미터",
+      "패널미터",
+      "교류전류계",
+      "디지털전류계",
+      "CT전류계",
+      "배전반계기"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-BS-A10",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670165",
+    "name": "한영넉스 BS 디지털 판넬미터 교류전압계 500V BS1-NA10-5 BS6",
+    "model": "BS1-NA10-5",
+    "summary": "한영넉스 판넬미터 · 배전반·제어반 교류전압 감시용 디지털 판넬미터 · 선택 규격 2종",
+    "options": [
+      "BS1-NA10-5 500V",
+      "BS6-NA10-4 199.9V"
+    ],
+    "image": "/assets/catalog/cat-nux-bs-a10.webp",
+    "tags": [
+      "한영넉스",
+      "판넬미터",
+      "교류전압계",
+      "BS6NA10",
+      "BS1NA10",
+      "디지털전압계",
+      "배전반계기",
+      "500V전압계"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-BS-D10",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670223",
+    "name": "한영넉스 BS 디지털 판넬미터 직류전압계 BS6-ND10 BS1-ND10",
+    "model": "BS1-ND10-3",
+    "summary": "한영넉스 판넬미터 · 배터리·DC 전원 감시용 직류전압 디지털 판넬미터 · 선택 규격 4종",
+    "options": [
+      "BS1-ND10-3 19.99V",
+      "BS1-ND10-5 500V",
+      "BS6-ND10-3 19.99V",
+      "BS6-ND10-5 500V"
+    ],
+    "image": "/assets/catalog/cat-nux-bs-d10.webp",
+    "tags": [
+      "한영넉스",
+      "판넬미터",
+      "직류전압계",
+      "BS6ND10",
+      "BS1ND10",
+      "DC전압계",
+      "디지털전압계",
+      "배터리전압계"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-BA1",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670280",
+    "name": "한영넉스 BA1 소형 디지털 판넬미터 직류전압 전류 48x24 BA1-ND10",
+    "model": "BA1-ND10-4-A",
+    "summary": "한영넉스 판넬미터 · 48x24mm 초소형 직류 전압·전류 디지털 판넬미터 · 선택 규격 2종",
+    "options": [
+      "BA1-ND10-4-A 직류 199.9V",
+      "BA1-ND20-6-A 직류 19.99A"
+    ],
+    "image": "/assets/catalog/cat-nux-ba1.webp",
+    "tags": [
+      "한영넉스",
+      "BA1",
+      "판넬미터",
+      "소형패널미터",
+      "디지털전압계",
+      "디지털전류계",
+      "BA1ND20",
+      "BA1ND10"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-CUP18",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670326",
+    "name": "한영넉스 CUP18 정전용량형 근접센서 M18 8mm NPN PNP 레벨감지",
+    "model": "CUP18R-8NA",
+    "summary": "한영넉스 근접센서 · M18 원주형 정전용량형 근접센서 · 비금속·레벨 감지 · 선택 규격 5종",
+    "options": [
+      "CUP18R-8NA NPN 황동",
+      "CUP18R-8PA PNP 황동",
+      "CUP18RP-8NA NPN 플라스틱",
+      "CUP18RP-8PA PNP 플라스틱",
+      "CUP18R-8FA AC/DC 2선식"
+    ],
+    "image": "/assets/catalog/cat-nux-cup18.webp",
+    "tags": [
+      "한영넉스",
+      "근접센서",
+      "정전용량센서",
+      "CUP18",
+      "M18센서",
+      "레벨감지센서",
+      "비금속감지",
+      "NPN센서"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-CUP30",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670469",
+    "name": "한영넉스 CUP30 정전용량형 근접센서 M30 15mm NPN PNP 레벨감지",
+    "model": "CUP30R-15NA",
+    "summary": "한영넉스 근접센서 · M30 원주형 정전용량형 근접센서 · 사일로·호퍼 레벨 감지 · 선택 규격 4종",
+    "options": [
+      "CUP30R-15NA NPN 황동",
+      "CUP30R-15PA PNP 황동",
+      "CUP30R-15FA AC/DC 2선식",
+      "CUP30RP-15PA PNP 플라스틱"
+    ],
+    "image": "/assets/catalog/cat-nux-cup30.webp",
+    "tags": [
+      "한영넉스",
+      "근접센서",
+      "정전용량센서",
+      "CUP30",
+      "M30센서",
+      "레벨감지센서",
+      "사일로센서",
+      "NPN센서"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-CV",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670521",
+    "name": "한영넉스 통신컨버터 RS232 RS485 RS422 변환 CV310 CV300",
+    "model": "CV310",
+    "summary": "한영넉스 컨버터 · PC·PLC와 온도조절기·계측기 RS485/422 통신망을 연결하는 시리얼 통신 변환기 · 선택 규격 2종",
+    "options": [
+      "CV310 소형 절연형",
+      "CV300 어댑터 포함형"
+    ],
+    "image": "/assets/catalog/cat-nux-cv.webp",
+    "tags": [
+      "한영넉스",
+      "통신컨버터",
+      "RS485컨버터",
+      "RS232",
+      "RS422",
+      "CV310",
+      "CV300",
+      "시리얼변환기"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-DF4",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670588",
+    "name": "한영넉스 DF4 디지털 온도조절기 48x48 소켓형 K Pt100 DF4-PKMR06",
+    "model": "DF4-PKMR06",
+    "summary": "한영넉스 온도조절기 · 48x48mm 소켓타입(8핀) 경제형 비례제어 디지털 온도컨트롤러 · 선택 규격 2종",
+    "options": [
+      "DF4-PKMR06 K열전대",
+      "DF4-PPMR06 Pt100"
+    ],
+    "image": "/assets/catalog/cat-nux-df4.webp",
+    "tags": [
+      "한영넉스",
+      "DF4",
+      "온도조절기",
+      "DF4PKMR06",
+      "48x48",
+      "K열전대",
+      "Pt100",
+      "비례제어"
+    ],
+    "stage3": true
+  },
+  {
+    "code": "NUX-DF2",
+    "brand": "한영넉스",
+    "category": "온도제어·계측·전원",
+    "orderTrack": "즉시구매·견적",
+    "smartstoreUrl": "https://smartstore.naver.com/coreonmall/products/13922670627",
+    "name": "한영넉스 DF2 디지털 온도조절기 48x96 K Pt100 비례제어 DF2-KMNRA04",
+    "model": "DF2-KMNRA04",
+    "summary": "한영넉스 온도조절기 · 48x96mm 경제형 디지털 온도컨트롤러 · ON/OFF·비례제어 DIP 스위치 전환 · 선택 규격 3종",
+    "options": [
+      "DF2-KMNRA04 K 0~399℃",
+      "DF2-PMNRA04 Pt100 0~399℃",
+      "DF2-KMNRA12 K 0~1199℃"
+    ],
+    "image": "/assets/catalog/cat-nux-df2.webp",
+    "tags": [
+      "한영넉스",
+      "DF2",
+      "온도조절기",
+      "DF2KMNRA04",
+      "48x96",
+      "K열전대",
+      "Pt100",
+      "릴레이출력"
+    ],
+    "stage3": true
   }
 ]
