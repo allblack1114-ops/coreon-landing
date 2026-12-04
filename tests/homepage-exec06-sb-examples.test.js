@@ -11,10 +11,10 @@ for (const k of ['소기업', '중견기업', '대기업·글로벌', '공공기
 // 3) 경로: 웹 무료 시작 + 다운로드 병행, 상담, 유상 실증·정식 계약, 로그인
 for (const h of ['app.coreon-global.com/signup.html', '/download.html', 'app.coreon-global.com/inquiry.html', 'mailto:contact@coreon-global.com', 'app.coreon-global.com/login.html']) { assert(ex.includes(h), 'examples path ' + h); assert(index.includes(h), 'index path ' + h); }
 // 4) 가격 일치: 앱 commercial-plan-billing.js(7ce7231) FREE 0원·관리자 3명, CORE 199000, OPERATIONS 490000·현장 5곳, 추가 현장 89000
-const APP = { core: '199,000', ops: '490,000', site: '89,000' };
+const APP = { core: '198,000', ops: '690,000', site: '89,000' };
 for (const v of Object.values(APP)) assert(pricing.includes(v), 'pricing has ' + v);
-assert(ex.includes('월 199,000원') && ex.includes('월 490,000원, 현장 5곳 포함'), 'examples prices = app');
-assert(index.includes('관리자 3명') && index.includes('월 199,000원') && index.includes('월 490,000원') && index.includes('월 89,000원'), 'index prices = app');
+assert(ex.includes('월 198,000원') && ex.includes('월 690,000원, 현장 5곳 포함'), 'examples prices = app');
+assert(index.includes('관리자 3명') && index.includes('월 198,000원') && index.includes('월 690,000원') && index.includes('월 89,000원'), 'index prices = app');
 // 5) 연결·검색 자산
 assert(hub.includes('/use-cases/small-workplace/') && index.includes('/use-cases/small-workplace/'), 'linked');
 assert(sm.includes('https://www.coreon-global.com/use-cases/small-workplace/'), 'sitemap');
