@@ -19,7 +19,7 @@ for(const [name,html,canon,lang] of [['Korean',ko,'https://www.coreon-global.com
   const prices=(html.replace(/<style[\s\S]*?<\/style>/,'').match(/(?:KRW\s*[0-9][0-9,]*|[0-9][0-9,]*원)/g)||[]);
   for(const p of prices) assert(allowed[lang].some(a=>a.endsWith(p)||a===p||p.endsWith(a.replace(/^월 /,''))),`${name} unexpected public price: ${p}`);
   assert(/별도 견적|Custom quote/.test(html),`${name} enterprise must note custom quote`);
-  assert(!/(?:0원|KRW 0|1,980,000|2개월 무료|2 months free|18,000,000|15,000,000|11,000,000|USD|달러)/.test(html),`${name} must not expose deprecated free tier, unapproved discounts, or legacy prices`);
+  assert(!/(?:(?:^|[^0-9,])0원|KRW 0|1,980,000|2개월 무료|2 months free|18,000,000|15,000,000|11,000,000|USD|달러)/.test(html),`${name} must not expose deprecated free tier, unapproved discounts, or legacy prices`);
   assert(/VAT 별도|VAT excluded/.test(html),`${name} VAT notice`);
   assert(/면제를 보장하지 않|does not guarantee exemption/.test(html),`${name} liability boundary`);
 }
