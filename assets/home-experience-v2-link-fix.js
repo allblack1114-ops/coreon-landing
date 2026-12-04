@@ -5,7 +5,7 @@
   const ko=document.documentElement.lang.toLowerCase().startsWith('ko');
   const download=ko?'/download.html?source=homepage-free-start':'/en/download.html?source=en-homepage-free-start';
   const login=ko?'https://app.coreon-global.com/login.html?source=coreon-home-login&next=%2Fsafety-workspace.html':'https://app.coreon-global.com/en/login.html?source=coreon-en-home-login&next=%2Fen%2Fsafety-workspace.html';
-  const freeLabel=ko?'무료로 시작하기':'Start Free';
+  const freeLabel=ko?'유료 시작 안내':'Get Started';
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot',"'":'&#39;'}[c]));
   const addAtlasCard=(grid,item)=>{
     if([...grid.querySelectorAll('a')].some(a=>a.getAttribute('href')===item.href)) return;
@@ -15,7 +15,7 @@
   const normalizeEntry=(root=document)=>{
     root.querySelectorAll('a').forEach(a=>{
       const label=(a.textContent||'').trim();
-      if((ko&&label==='무료로 시작하기')||(!ko&&/^(start free|free start|get started free)$/i.test(label))){
+      if((ko&&label==='유료 시작 안내')||(!ko&&/^(start free|free start|get started free)$/i.test(label))){
         a.href=download;
         a.dataset.coreonEntry='install-center';
       }

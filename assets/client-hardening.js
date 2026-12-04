@@ -87,10 +87,10 @@
 
     document.querySelectorAll('a').forEach((a) => {
       const label = (a.textContent || '').trim();
-      if (ko && label === '무료로 시작하기') {
+      if (ko && label === '시작하기') {
         a.href = `${app}/signup.html?source=coreon-home-free&next=%2Fsafety-workspace.html`;
       }
-      if (!ko && /start free|free start|get started free/i.test(label)) {
+      if (!ko && /get started|paid plans/i.test(label)) {
         a.href = `${app}/en/signup.html?source=coreon-en-home-free&next=%2Fen%2Fsafety-workspace.html`;
       }
     });
@@ -104,11 +104,11 @@
           : `${app}/en/login.html?source=coreon-en-home-top-login&next=%2Fen%2Fsafety-workspace.html`;
       }
 
-      const combined = Array.from(actions.querySelectorAll('a')).find(a => /설치·무료 시작|install.*free|free.*install/i.test((a.textContent || '').trim()));
+      const combined = Array.from(actions.querySelectorAll('a')).find(a => /설치·시작 안내|install.*start|get started/i.test((a.textContent || '').trim()));
       if (combined) {
         const free = document.createElement('a');
         free.className = 'pill dark';
-        free.textContent = ko ? '무료로 시작하기' : 'Start Free';
+        free.textContent = ko ? '유료 시작 안내' : 'Get Started';
         free.href = ko
           ? `${app}/signup.html?source=coreon-home-top-free&next=%2Fsafety-workspace.html`
           : `${app}/en/signup.html?source=coreon-en-home-top-free&next=%2Fen%2Fsafety-workspace.html`;
