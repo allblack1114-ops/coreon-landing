@@ -34,11 +34,12 @@ a{color:var(--teal-d)}a:focus-visible,.btn:focus-visible,summary:focus-visible{o
 .w{width:min(1180px,calc(100% - 40px));margin:0 auto}
 /* header — 메인 홈페이지와 같은 체계 */
 .header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid #E4EBF2}
-.header .nav{display:flex;align-items:center;gap:22px;min-height:72px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:19px;letter-spacing:-.02em}.brand img{width:38px;height:38px;object-fit:contain}.brand small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);letter-spacing:0}
-.links{display:flex;gap:20px;font-size:15px;font-weight:600}.links a{color:#24384F;text-decoration:none}.links a[aria-current]{color:var(--teal-d)}
-.actions{margin-left:auto;display:flex;gap:8px}.pill{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid #D5DFE8;border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap}.pill.dark{background:var(--ink);border-color:var(--ink);color:#fff}
-@media(max-width:1020px){.links{display:none}}
+.header .w{width:min(1320px,calc(100% - 32px))}
+.header .nav{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:19px;letter-spacing:-.02em;flex-shrink:0;white-space:nowrap}.brand img{width:38px;height:38px;object-fit:contain;flex-shrink:0}.brand small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);letter-spacing:0;white-space:nowrap}
+.links{display:flex;align-items:center;gap:14px;font-size:13.5px;font-weight:700;white-space:nowrap;flex-wrap:nowrap}.links a{color:#24384F;text-decoration:none;white-space:nowrap}.links a[aria-current]{color:var(--teal-d)}
+.actions{margin-left:auto;display:flex;gap:8px;flex-shrink:0}.pill{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid #D5DFE8;border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:13.5px;white-space:nowrap}.pill.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+@media(max-width:1120px){.links{display:none}}
 @media(max-width:560px){.header .nav{min-height:62px;gap:10px}.brand{font-size:16px}.brand img{width:32px;height:32px}.actions .pill{padding:7px 10px;font-size:13px}.actions .hide-s{display:none}}
 /* hero — 남색 배경·민트 강조 */
 .hero{background:linear-gradient(160deg,#081629 0%,#0C2440 55%,#0F3354 100%);color:#fff;padding:72px 0 84px;overflow:hidden}
@@ -107,7 +108,7 @@ footer{background:#081629;color:#9FB3C8;font-size:13px;padding:34px 0 44px;margi
 </head>
 <body>
 <header class="header"><div class="w nav"><a class="brand" href="/"><img src="/assets/coreon-logo.png" alt="COREON 로고"><span>COREON<small>주식회사 코레온홀딩스</small></span></a>
-<nav class="links" aria-label="COREON 제품군"><a href="/safety-ax/">Safety AX Agent</a><a href="/estima-ax.html" aria-current="page">ESTIMA AX</a><a href="/coreon-integrated.html">통합 구매</a><a href="/estima-pro-services.html" data-path="nav-pro">견적·적산 실무 지원</a><a href="#takeoff">도면 물량산출</a><a href="/construction-material-expediting.html" data-path="nav-materials">자재·납기관리</a><a href="#new">새 기능</a><a href="#plans">요금제</a><a href="#status">제공 상태</a></nav>
+<nav class="links" aria-label="COREON 제품군"><a href="/safety-ax/">Safety AX</a><a href="/estima-ax.html" aria-current="page">ESTIMA AX</a><a href="/coreon-integrated.html">통합 구매</a><a href="/estima-pro-services.html" data-path="nav-pro">실무 지원</a><a href="#takeoff">도면 물량산출</a><a href="/construction-material-expediting.html" data-path="nav-materials">자재·납기</a><a href="#new">새 기능</a><a href="#plans">요금제</a><a href="#status">제공 상태</a></nav>
 <div class="actions"><a class="pill" href="https://estima.coreon-global.com/account" rel="noopener" data-path="service-top">고객 로그인</a><a class="pill dark hide-s" href="mailto:contact@coreon-global.com?subject=COREON%20ESTIMA%20AX%20%EC%83%81%EB%8B%B4%20%EC%8B%A0%EC%B2%AD&body=source%3Destima-consult-top">상담·시연</a></div></div></header>
 <main>
 <section class="hero" id="top"><div class="w hg">
@@ -384,7 +385,7 @@ footer{background:#081629;color:#9FB3C8;font-size:13px;padding:34px 0 44px;margi
 <tr><td>계약·변경계약·실행예산</td><td><span class="tag t-ok">현재 제공</span></td><td>미승인 변경계약은 확정 계약금액에서 제외합니다.</td></tr>
 <tr><td>발생원가·잔여 예상원가·EAC</td><td><span class="tag t-ok">현재 제공</span></td><td>확정된 원가만 누적합니다.</td></tr>
 <tr><td>변경공사 관리</td><td><span class="tag t-ok">현재 제공</span></td><td>현장 변경 지시 접수, 서면 증빙, 변경 전후 물량·금액 산출, 선시공 승인, 원가 연결, 합의금액 기록, 대표 승인 후 계약금액 반영까지 한 흐름으로 관리합니다. 승인 전 금액은 확정 계약금액에 넣지 않고, 같은 원가를 두 변경공사에 중복 연결하지 않습니다. 변경공사 산출서·서면확인 요청서 PDF, 자재 발주·기성 회차 연결을 제공합니다. 선시공 승인은 회사 내부 승인이며 발주처 승인을 대신하지 않습니다.</td></tr>
-<tr><td>기성 관리·작업일보</td><td><span class="tag t-ok">현재 제공</span></td><td>기성 기준표·회차 작성·전회 기성 대조 및 누계 정합 검증·검토·확정, 기성청구서 Excel·PDF, 청구·승인·수금, 작업일보·출역·현장 사진. 근로자 성명 입력은 기본 꺼짐입니다. 운영 서비스에서 경영자·공무·관리·현장·협력사 역할별 흐름으로 확인했습니다.</td></tr>
+<tr><td>기성 관리·작업일보</td><td><span class="tag t-ok">현재 제공</span></td><td>기성 기준표·회차 작성·전회 기성 대조 및 ERP 최하위 공종 재집계(9유형 자동 분류·재료비/노무비 배분 검증·끝전 조정 감사·Excel 수식 오류 차단)·검토·확정, 기성청구서 Excel·PDF, 청구·승인·수금, 작업일보·출역·현장 사진. 근로자 성명 입력은 기본 꺼짐입니다. 운영 서비스에서 경영자·공무·관리·현장·협력사 역할별 흐름으로 확인했습니다.</td></tr>
 <tr><td>검토·승인</td><td>역할별 권한·직무 분리·단독 승인 옵션·기록</td><td><span class="tag t-ok">현재 제공</span></td><td>현장 입력 → 공무 검토 → 권한자 확정 → 경영자 조회. 작성자 본인 검토·권한 밖 확정은 막습니다.</td></tr>
 <tr><td rowspan="3">경영관제</td><td>수주 전 실익 분석(손익분기·목표 견적금액)</td><td><span class="tag t-ok">현재 제공</span></td><td>일반관리비·이윤율·고정비는 고객이 입력합니다.</td></tr>
 <tr><td>전사 현황·공사 손익·현장 비교·위험 표시</td><td><span class="tag t-ok">현재 제공</span></td><td>근거가 부족한 공사는 HOLD로 두고 이익을 표시하지 않습니다.</td></tr>
