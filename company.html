@@ -93,6 +93,30 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
 .phero h1{font-size:clamp(28px,3.8vw,44px);line-height:1.25;letter-spacing:-.03em;margin:14px 0 12px}.phero p{color:#C9D6E4;font-size:17px;max-width:760px;margin:0}
 .crumb{font-size:13.5px;color:#BFD0E0}.crumb a{color:#DCE8F2}
 .info{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.info th,.info td{text-align:left;padding:13px 16px;border-top:1px solid var(--line);font-size:15px;vertical-align:top}.info tr:first-child th,.info tr:first-child td{border-top:0}.info th{width:30%;background:#F7FAFC;color:#2E4358}
+.ceo-wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.35fr);gap:24px;align-items:stretch}
+@media(max-width:900px){.ceo-wrap{grid-template-columns:1fr}}
+.ceo-lead{background:linear-gradient(155deg,#081629 0%,#0C2440 60%,#0F3354 100%);color:#fff;border-radius:16px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+.ceo-lead .role{font-size:12.5px;font-weight:800;letter-spacing:.06em;color:var(--mint);margin-bottom:8px}
+.ceo-lead h3{margin:0 0 12px;font-size:clamp(24px,2.4vw,30px);letter-spacing:-.025em}
+.ceo-lead p{margin:0 0 18px;color:#C9D6E4;font-size:15px;line-height:1.75}
+.ceo-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.ceo-badges span{font-size:13px;font-weight:700;color:#E6F6F4;background:rgba(94,208,196,.14);border:1px solid rgba(94,208,196,.38);border-radius:8px;padding:6px 11px}
+.ceo-detail{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:18px}
+.ceo-block h4{margin:0 0 8px;font-size:16px;color:var(--navy);letter-spacing:-.01em}
+.ceo-block ul{margin:0;padding-left:18px;color:#2E4358;font-size:14.5px;line-height:1.75}
+.ceo-block li{margin:4px 0}
+.dl-bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cert-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+@media(max-width:980px){.cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cert-grid{grid-template-columns:1fr}}
+.cert-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.cert-item b{display:block;font-size:15px;color:var(--navy);margin-bottom:4px}
+.cert-item span{font-size:13.5px;color:var(--muted);line-height:1.55}
+.timeline{border-left:2px solid var(--teal);margin:20px 0 0 8px;padding-left:22px;display:flex;flex-direction:column;gap:16px}
+.tl-row{position:relative}
+.tl-row::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--teal);border:2px solid #fff;box-shadow:0 0 0 2px rgba(11,127,122,.25)}
+.tl-date{font-size:13px;font-weight:800;color:var(--teal-d);letter-spacing:.03em}
+.tl-text{font-size:15px;color:var(--ink);margin:2px 0 0}
 </style>
 </head>
 <body>
@@ -115,6 +139,75 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
 </div>
 </div></section>
 
+<section class="s alt" id="ceo"><div class="w">
+<p class="eyebrow">LEADERSHIP · 대표자 소개</p>
+<h2>국내외 대형 산업현장 20년 실무가 만든 기술력</h2>
+<p class="sub">현장의 품질·안전·원가 구조를 직접 다뤄 온 기술자가 소프트웨어를 설계하고 운영합니다.</p>
+<div class="ceo-wrap">
+<div class="ceo-lead">
+<div>
+<div class="role">FOUNDER &amp; CEO · 창업자 · 대표이사</div>
+<h3>이호원</h3>
+<p>약 20년간 국내외 대형 건설사 및 글로벌 에너지·EPC 기업의 산업플랜트, 반도체 FAB, 해양·에너지, 건축 현장에서 전기·계장(E&amp;I) 공사관리, 품질(QA/QC), 자재 납기, 기성·원가 실무를 총괄해 왔습니다.</p>
+<p>현장에서 반복되는 안전사고 누락과 원가·기성 손실 문제를 실무 구조로 해결하기 위해 주식회사 코레온홀딩스를 설립하고 COREON Safety AX와 ESTIMA AX를 직접 개발·운영하고 있습니다.</p>
+</div>
+<div class="ceo-badges">
+<span>산업현장 실무 약 20년</span>
+<span>전기공사협회 고급 기술자</span>
+<span>국가기술자격 3종 보유</span>
+</div>
+</div>
+<div class="ceo-detail">
+<div class="ceo-block">
+<h4>보유 자격 및 기술자 등급</h4>
+<ul>
+<li>한국전기공사협회 전기공사기술자 <b>고급</b></li>
+<li>국가기술자격 3종: 전기산업기사 · 전기공사산업기사 · 전기기능사</li>
+</ul>
+</div>
+<div class="ceo-block">
+<h4>국내외 주요 프로젝트 수행 역량</h4>
+<ul>
+<li>국내 주요 대기업 및 글로벌 에너지·EPC 기업 플랜트·반도체 FAB·해양·원전·건축 현장 전기·계장(E&amp;I) 공사관리 및 QA/QC</li>
+<li>공급자 품질감사(Vendor Audit), 부적합사항(NCR) 시정·검증 및 주요 전기·계장 자재 납기·공정 관리</li>
+<li>대형 공사 공내역서·실행예산·기성 정합성 검토, 설계변경 근거 정리 및 경영손익 관리</li>
+</ul>
+</div>
+<div class="ceo-block">
+<h4>경영 철학</h4>
+<ul>
+<li><b>前事不忘 後事之師</b> — 지난 현장의 경험을 잊지 않고 더 나은 제품의 스승으로 삼습니다.</li>
+<li><b>價値創造 正當報償</b> — 현장에 실질적 가치를 창출하고, 투명하고 정당한 대가로 보답받습니다.</li>
+</ul>
+</div>
+</div>
+</div>
+</div></section>
+
+<section class="s" id="credentials"><div class="w">
+<p class="eyebrow">CREDENTIALS &amp; HISTORY · 공식 인증 및 연혁</p>
+<h2>전문기관이 검증한 기술기업 기반과 성장 발자취</h2>
+<p class="sub">기술력, 소프트웨어 직접생산 역량, 공공조달 참가 자격을 공식 평가와 등록 절차로 검증받았습니다.</p>
+<div class="cert-grid">
+<div class="cert-item"><b>혁신성장형 벤처기업</b><span>기술성과 성장 가능성을 공식 평가받은 벤처기업 확인</span></div>
+<div class="cert-item"><b>기술평가 우수기업 T5</b><span>전문기관 기술력·사업화 역량 공식 평가 등급</span></div>
+<div class="cert-item"><b>대한민국 등록특허 4건</b><span>산업안전·설비·이동장비 분야 등록특허 보유 및 추가 출원</span></div>
+<div class="cert-item"><b>조달청 입찰참가자격</b><span>국가·공공기관 공급을 위한 경쟁입찰참가자격 등록</span></div>
+<div class="cert-item"><b>SW 직접생산확인 2종</b><span>소프트웨어 자체 개발·공급 역량 공식 확인</span></div>
+<div class="cert-item"><b>소프트웨어사업자 확인</b><span>소프트웨어 개발 및 공급 공식 사업자 기반</span></div>
+<div class="cert-item"><b>중소·창업기업 확인</b><span>정부 지원사업 및 공공사업 참여 공식 확인</span></div>
+<div class="cert-item"><b>신용보증기금 보증 승인</b><span>창업 초기 기술력 기반 2억 원 규모 보증 승인 이력</span></div>
+</div>
+<div class="timeline" aria-label="주식회사 코레온홀딩스 주요 연혁">
+<div class="tl-row"><div class="tl-date">2025.09</div><div class="tl-text">코레온(COREON) 설립 — 산업안전·공사관리 SW 개발 및 산업자재 유통 개시</div></div>
+<div class="tl-row"><div class="tl-date">2026.07</div><div class="tl-text">국내 대형 건설기업 전력구공사 현장 근로자 휴게시설 공급계약 수행</div></div>
+<div class="tl-row"><div class="tl-date">2026.08</div><div class="tl-text">주식회사 코레온홀딩스(COREON HOLDINGS Co., Ltd.) 법인 전환 설립</div></div>
+<div class="tl-row"><div class="tl-date">2026.09</div><div class="tl-text">해외 산업현장(미국 텍사스) 전기공사 기술검토 및 글로벌 에너지·EPC 기술협력 추진</div></div>
+<div class="tl-row"><div class="tl-date">2026.11</div><div class="tl-text">COREON Safety AX Agent 구글플레이 앱 출시 · 대한민국 등록특허 4건 및 공식 인증 기반 확보</div></div>
+<div class="tl-row"><div class="tl-date">2026.12</div><div class="tl-text">COREON Safety AX · ESTIMA AX 정식 유료 서비스 전환 및 ESTIMA PRO 전문 기술용역 첫 유상 납품(14.78억 원 기성 ERP 정합 차이 0원 검증)</div></div>
+</div>
+</div></section>
+
 <section class="s alt" id="business"><div class="w">
 <p class="eyebrow">코레온이 하는 일</p>
 <h2>제공하는 제품과 서비스</h2>
@@ -123,6 +216,10 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
 <a href="/safety-ax/" data-path="company-safety"><b>COREON Safety AX</b><span>제품 · 중대재해 예방 안전관리</span></a>
 <a href="/estima-ax.html" data-path="company-estima"><b>COREON ESTIMA AX</b><span>제품 · 4개 공종 공사견적 프로그램</span></a>
 <a href="/estima-pro-services.html" data-path="company-pro"><b>견적·적산 실무 지원</b><span>서비스 · ESTIMA PRO SERVICES</span></a>
+</div>
+<div class="dl-bar">
+<a class="btn p" href="/downloads/COREON-AX-Official-Pricing-2026.pdf" download="COREON_AX_공식_서비스_가격표_2026.pdf" target="_blank" rel="noopener" data-path="company-dl-ax-pricing">COREON AX 공식 가격표 PDF 다운로드</a>
+<a class="btn g" href="/downloads/COREON-ESTIMA-PRO-Services-Pricing-2026.pdf" download="COREON_ESTIMA_PRO_전문기술용역_공식_가격표_2026.pdf" target="_blank" rel="noopener" data-path="company-dl-pro-pricing">전문 견적·적산 기술용역 가격표 PDF 다운로드</a>
 </div>
 </div></section>
 
