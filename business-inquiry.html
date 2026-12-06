@@ -103,7 +103,7 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
 .form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
 .fg{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}@media(max-width:700px){.fg{grid-template-columns:1fr}}.fg .full{grid-column:1/-1}
 label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{color:#B42318}
-.form input[type=text],.form textarea{width:100%;font:inherit;font-size:15px;padding:11px 12px;border:1px solid #CFDAE4;border-radius:10px;background:#fff;color:var(--ink)}
+.form input[type=text],.form select,.form textarea{width:100%;font:inherit;font-size:15px;padding:11px 12px;border:1px solid #CFDAE4;border-radius:10px;background:#fff;color:var(--ink)}
 .form textarea{min-height:130px;resize:vertical}
 .consent{background:#F7FAFC;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:14px;color:#2E4358;line-height:1.7}.consent label{display:flex;gap:8px;align-items:center;margin-top:8px;font-weight:700}
 .err{color:#B42318;font-weight:700;min-height:22px;margin:10px 0 0}
@@ -125,10 +125,12 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
 <section class="s" id="inquiry"><div class="w">
 <form class="form" id="bizForm" data-lang="ko" novalidate>
 <p class="eyebrow">문의 유형 <span class="req">*</span></p>
-<div class="types" role="radiogroup" aria-label="문의 유형"><label><input type="radio" name="itype" value="1" data-label="제품·서비스를 찾습니다"><span class="n">1</span><span>제품·서비스를 찾습니다</span></label><label><input type="radio" name="itype" value="2" data-label="기술 전문가가 필요합니다"><span class="n">2</span><span>기술 전문가가 필요합니다</span></label><label><input type="radio" name="itype" value="3" data-label="협력업체를 찾습니다"><span class="n">3</span><span>협력업체를 찾습니다</span></label><label><input type="radio" name="itype" value="4" data-label="우리 제품·기술을 소개하고 싶습니다"><span class="n">4</span><span>우리 제품·기술을 소개하고 싶습니다</span></label><label><input type="radio" name="itype" value="5" data-label="교육을 받거나 제공하고 싶습니다"><span class="n">5</span><span>교육을 받거나 제공하고 싶습니다</span></label><label><input type="radio" name="itype" value="6" data-label="해결하고 싶은 문제가 있습니다"><span class="n">6</span><span>해결하고 싶은 문제가 있습니다</span></label></div>
+<div class="types" role="radiogroup" aria-label="문의 유형"><label><input type="radio" name="itype" value="1" data-label="제품·서비스를 찾습니다"><span class="n">1</span><span>제품·서비스를 찾습니다</span></label><label><input type="radio" name="itype" value="2" data-label="기술 전문가가 필요합니다"><span class="n">2</span><span>기술 전문가가 필요합니다</span></label><label><input type="radio" name="itype" value="3" data-label="협력업체를 찾습니다"><span class="n">3</span><span>협력업체를 찾습니다</span></label><label><input type="radio" name="itype" value="4" data-label="우리 제품·기술을 소개하고 싶습니다"><span class="n">4</span><span>우리 제품·기술을 소개하고 싶습니다</span></label><label><input type="radio" name="itype" value="5" data-label="교육을 받거나 제공하고 싶습니다"><span class="n">5</span><span>교육을 받거나 제공하고 싶습니다</span></label><label><input type="radio" name="itype" value="6" data-label="해결하고 싶은 문제가 있습니다"><span class="n">6</span><span>해결하고 싶은 문제가 있습니다</span></label><label><input type="radio" name="itype" value="7" data-label="전문공사 발주·견적·시공업체 연결 문의"><span class="n">7</span><span>전문공사 발주·견적·시공업체 연결 문의</span></label><label><input type="radio" name="itype" value="8" data-label="전문공사업체 협력 등록 (6대 공종)"><span class="n">8</span><span>전문공사업체 협력 등록 (6대 공종)</span></label></div>
 <div class="fg">
 <div><label class="f" for="org">회사·기관명(선택)</label><input id="org" type="text" autocomplete="organization"></div>
 <div><label class="f" for="field">업종·관심 분야(선택)</label><input id="field" type="text" placeholder="예: 전기공사, 제조, 안전관리"></div>
+<div><label class="f" for="trade">전문공사 공종(공사·협력 문의 시 선택)</label><select id="trade"><option value="">선택 안 함</option><option value="전기공사">전기공사</option><option value="정보통신공사">정보통신공사</option><option value="소방시설공사">소방시설공사</option><option value="인테리어·실내건축">인테리어·실내건축</option><option value="해체·철거공사">해체·철거공사</option><option value="산업설비·계장공사">산업설비·계장공사</option><option value="복합 공종">복합 공종</option></select></div>
+<div><label class="f" for="region">현장 지역·예상 공사 규모(선택)</label><input id="region" type="text" placeholder="예: 경기 화성 · 3억 원 내외 · 2027년 1월 착공"></div>
 <div><label class="f" for="name">담당자 성함 <span class="req">*</span></label><input id="name" type="text" autocomplete="name"></div>
 <div><label class="f" for="contact">회신받을 연락처(이메일 또는 전화) <span class="req">*</span></label><input id="contact" type="text" autocomplete="email"></div>
 <div class="full"><label class="f" for="msg">문의 내용 <span class="req">*</span></label><textarea id="msg" placeholder="필요한 내용, 일정, 지역 등을 간단히 적어 주세요. 도면·계약서 등 기밀 자료는 이 단계에서 보내지 마세요."></textarea></div>
@@ -138,7 +140,7 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
 </div>
 </div>
 <div class="err" id="err" role="alert"></div>
-<div class="ctas" style="margin-top:8px"><button class="btn p" type="submit" data-path="biz-form-submit">문의 메일 작성</button><a class="btn g" href="mailto:contact@coreon-global.com?subject=%5B%EB%AC%B8%EC%9D%98%C2%B7%EC%A0%9C%EC%95%88%5D&body=source%3Dbiz-direct-mail">메일로 바로 문의</a></div>
+<div class="ctas" style="margin-top:8px"><button class="btn p" type="submit" data-path="biz-form-submit">문의 메일 작성</button><a class="btn p" style="background:#0F2744;border-color:#0F2744" href="https://pf.kakao.com/_DCnxfX/chat" target="_blank" rel="noopener" data-path="biz-kakao-cta">카카오톡 즉시 상담</a><a class="btn g" href="mailto:contact@coreon-global.com?subject=%5B%EB%AC%B8%EC%9D%98%C2%B7%EC%A0%9C%EC%95%88%5D&body=source%3Dbiz-direct-mail">메일로 바로 문의</a></div>
 <p class="sub" style="margin:12px 0 0;font-size:14px">문의 메일 작성 버튼을 누르면 입력하신 내용이 담긴 메일 작성 화면이 열립니다. 메일을 보내셔야 접수됩니다.</p>
 <div class="alt">메일 프로그램이 없으시면 <b>contact@coreon-global.com</b> <button type="button" class="mini" data-copy-addr>주소 복사</button> 으로 보내 주시거나 <a href="tel:050713581482">0507-1358-1482</a>로 연락 주세요. 카카오톡 상담은 <a href="https://pf.kakao.com/_DCnxfX/chat" target="_blank" rel="noopener" data-path="biz-kakao">코레온 카카오톡 채널</a>에서 하실 수 있습니다.</div>
 <div class="fb" id="fb" hidden><b>메일 작성 화면이 열리지 않았나요?</b><p>아래 내용을 복사해 contact@coreon-global.com으로 보내 주시면 접수됩니다. 전화 <a href="tel:050713581482">0507-1358-1482</a>도 가능합니다.</p><textarea id="fbText" readonly aria-label="문의 내용"></textarea><div class="ctas"><button type="button" class="btn p" id="fbCopy">내용 복사</button><button type="button" class="btn g" data-copy-addr>메일 주소 복사</button></div><p class="fbm" id="fbMsg" role="status"></p></div>
@@ -154,7 +156,7 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
   var ADDR='contact@coreon-global.com';
   var M=EN?{t:'Please choose an inquiry type.',n:'Please enter your name.',c:'Please enter an email or phone number for our reply.',m:'Please describe your inquiry.',a:'Please agree to the collection and use of personal information.',yes:'Yes',ok:'Copied.',ng:'Copy failed. Please select and copy the text.'}
           :{t:'문의 유형을 선택해 주세요.',n:'담당자 성함을 적어 주세요.',c:'회신받을 연락처를 적어 주세요.',m:'문의 내용을 적어 주세요.',a:'개인정보 수집·이용에 동의해 주세요.',yes:'예',ok:'복사했습니다.',ng:'복사하지 못했습니다. 내용을 직접 선택해 복사해 주세요.'};
-  try{var q=new URLSearchParams(location.search).get('type');if(q&&/^[1-6]$/.test(q)){var r=f.querySelector('input[name=itype][value="'+q+'"]');if(r)r.checked=true}}catch(e){}
+  try{var q=new URLSearchParams(location.search).get('type');if(q&&/^[1-8]$/.test(q)){var r=f.querySelector('input[name=itype][value="'+q+'"]');if(r)r.checked=true}}catch(e){}
   function copy(txt,el){var st=document.getElementById('fbMsg');
     function done(ok){st.textContent=ok?M.ok:M.ng}
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){done(true)},function(){fallback()})}else fallback();
@@ -165,7 +167,7 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
   f.addEventListener('submit',function(e){
     e.preventDefault();err.textContent='';
     var t=f.querySelector('input[name=itype]:checked');
-    var v=function(id){return (document.getElementById(id).value||'').trim()};
+    var v=function(id){var el=document.getElementById(id);return el?(el.value||'').trim():''};
     if(!t){err.textContent=M.t;return}
     if(!v('name')){err.textContent=M.n;return}
     if(!v('contact')){err.textContent=M.c;return}
@@ -173,7 +175,7 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
     if(!document.getElementById('agree').checked){err.textContent=M.a;return}
     var lab=t.getAttribute('data-label');
     var body=(EN?['[Inquiry & proposal]','Type: '+t.value+'. '+lab,'Company/organization: '+v('org'),'Name: '+v('name'),'Reply to: '+v('contact'),'Industry/field: '+v('field'),'Inquiry: '+v('msg'),'Consent to collection and use of personal information: '+M.yes]
-                :['[문의·제안]','문의 유형: '+t.value+'. '+lab,'회사·기관명: '+v('org'),'담당자: '+v('name'),'연락처: '+v('contact'),'업종·분야: '+v('field'),'문의 내용: '+v('msg'),'개인정보 수집·이용 동의: '+M.yes]);
+                :['[문의·제안]','문의 유형: '+t.value+'. '+lab,'회사·기관명: '+v('org'),'담당자: '+v('name'),'연락처: '+v('contact'),'업종·분야: '+v('field')].concat(v('trade')?['전문공사 공종: '+v('trade')]:[]).concat(v('region')?['현장 지역·예상 규모: '+v('region')]:[]).concat(['문의 내용: '+v('msg'),'개인정보 수집·이용 동의: '+M.yes]));
     body.push('source=biz-inquiry-'+(EN?'en-':'')+t.value);
     var subj=(EN?'[Inquiry & proposal] ':'[문의·제안] ')+lab;
     var u='mailto:'+ADDR+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body.join('\n'));
