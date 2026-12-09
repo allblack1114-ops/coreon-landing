@@ -152,7 +152,7 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
 </div></section>
 
 <section class="s" id="inquiry"><div class="w">
-<form class="form" id="bizForm" data-lang="en" novalidate>
+<form class="form" id="bizForm" data-lang="en" novalidate><input type="text" name="website" id="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <p class="eyebrow">INQUIRY TYPE <span class="req">*</span></p>
 <div class="types" role="radiogroup" aria-label="문의 유형"><label><input type="radio" name="itype" value="1" data-label="We are looking for a product or service"><span class="n">1</span><span>We are looking for a product or service</span></label><label><input type="radio" name="itype" value="2" data-label="We need a technical expert"><span class="n">2</span><span>We need a technical expert</span></label><label><input type="radio" name="itype" value="3" data-label="We are looking for a partner company"><span class="n">3</span><span>We are looking for a partner company</span></label><label><input type="radio" name="itype" value="4" data-label="We want to introduce our product or technology"><span class="n">4</span><span>We want to introduce our product or technology</span></label><label><input type="radio" name="itype" value="5" data-label="We want to receive or provide training"><span class="n">5</span><span>We want to receive or provide training</span></label><label><input type="radio" name="itype" value="6" data-label="We have a problem to solve"><span class="n">6</span><span>We have a problem to solve</span></label></div>
 <div class="fg">
@@ -168,7 +168,7 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
 </div>
 <div class="err" id="err" role="alert"></div>
 <div class="ctas" style="margin-top:8px"><button class="btn p" type="submit" data-path="en-biz-form-submit">Compose inquiry email</button><a class="btn g" href="mailto:contact@coreon-global.com?subject=%5BBusiness%20inquiry%5D&body=source%3Den-biz-direct-mail">Email us directly</a></div>
-<p class="sub" style="margin:12px 0 0;font-size:14px">The button opens an email draft with your details. Your inquiry is received once you send the email.</p>
+<p class="sub" id="formNote" style="margin:12px 0 0;font-size:14px">The button opens an email draft with your details. Your inquiry is received once you send the email.</p>
 <div class="alt">No email app? Send to <b>contact@coreon-global.com</b> <button type="button" class="mini" data-copy-addr>Copy address</button> or call <a href="tel:+8250713581482">+82-507-1358-1482</a>.</div>
 <div class="fb" id="fb" hidden><b>Didn't the email draft open?</b><p>Copy the text below and send it to contact@coreon-global.com. You can also call <a href="tel:+8250713581482">+82-507-1358-1482</a>.</p><textarea id="fbText" readonly aria-label="Inquiry text"></textarea><div class="ctas"><button type="button" class="btn p" id="fbCopy">Copy text</button><button type="button" class="btn g" data-copy-addr>Copy email address</button></div><p class="fbm" id="fbMsg" role="status"></p></div>
 </form>
@@ -192,8 +192,9 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
   }
   [].forEach.call(document.querySelectorAll('[data-copy-addr]'),function(b){b.addEventListener('click',function(){copy(ADDR,null)})});
   var cb=document.getElementById('fbCopy');if(cb)cb.addEventListener('click',function(){var t=document.getElementById('fbText');copy(t.value,t)});
+  try{var _q=new URLSearchParams(location.search).get('lead_beta');if(_q==='1'||(_q!=='0'&&localStorage.getItem('coreon_lead_beta')==='1')){var _b=f.querySelector('button[type=submit]');if(_b)_b.textContent='Submit inquiry';var _n=document.getElementById('formNote');if(_n)_n.textContent='Your inquiry is sent directly to the COREON team and a reference number is shown.'}}catch(_){}
   f.addEventListener('submit',function(e){
-    e.preventDefault();err.textContent='';
+    e.preventDefault();err.textContent='';err.style.color='';
     var t=f.querySelector('input[name=itype]:checked');
     var v=function(id){return (document.getElementById(id).value||'').trim()};
     if(!t){err.textContent=M.t;return}
@@ -209,7 +210,26 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
     var u='mailto:'+ADDR+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body.join('\n'));
     var fb=document.getElementById('fb');document.getElementById('fbText').value=(EN?'To: ':'받는 주소: ')+ADDR+'\n'+(EN?'Subject: ':'제목: ')+subj+'\n\n'+body.join('\n');
     fb.hidden=false;document.getElementById('fbMsg').textContent='';
-    f.setAttribute('data-last-mailto',u);window.location.href=u;
+    f.setAttribute('data-last-mailto',u);
+    var go=function(){window.location.href=u};
+    // 서버 접수(대표 전용 시범): ?lead_beta=1 로 한 번 열면 이 브라우저에서 유지, ?lead_beta=0 으로 해제. 실패하면 기존 메일 작성으로 넘어감
+    var beta=false;try{var qb=new URLSearchParams(location.search).get('lead_beta');if(qb==='1')localStorage.setItem('coreon_lead_beta','1');if(qb==='0')localStorage.removeItem('coreon_lead_beta');beta=localStorage.getItem('coreon_lead_beta')==='1'}catch(_){}
+    if(!beta||!window.fetch||!window.JSON){go();return}
+    var g=function(id){var el=document.getElementById(id);return el?(el.value||'').trim():''};
+    var btn=f.querySelector('button[type=submit]'),bt=btn?btn.textContent:'';
+    var ref='';try{ref=document.referrer?new URL(document.referrer).hostname:''}catch(_){}
+    var pl={lang:EN?'en':'ko',itype:t.value,label:lab,org:g('org'),name:g('name'),contact:g('contact'),field:g('field'),trade:g('trade'),region:g('region'),msg:g('msg'),
+      source:'biz-inquiry-'+(EN?'en-':'')+t.value+(ref?' · '+ref:'')+(location.search?' · '+location.search.slice(0,120):''),page:location.pathname,agree:true,website:g('website')};
+    if(btn){btn.disabled=true;btn.textContent=EN?'Sending…':'접수 중…'}
+    var done=false,tm=setTimeout(function(){if(!done){done=true;if(btn){btn.disabled=false;btn.textContent=bt}go()}},12000);
+    fetch('https://coreon-owner-dash-stg.onrender.com/api/public/lead',{method:'POST',mode:'cors',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify(pl)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
+      .then(function(x){if(done)return;done=true;clearTimeout(tm);if(btn){btn.disabled=false;btn.textContent=bt}
+        if(!(x.ok&&x.j&&x.j.ok)){go();return}
+        fb.hidden=true;err.style.color='#0f6e55';
+        err.textContent=EN?('Your inquiry has been received. Reference no. '+x.j.ref+'. We will reply to the contact you provided.'):('문의가 접수되었습니다. 접수번호 '+x.j.ref+' · 남겨 주신 연락처로 회신드리겠습니다.');
+        try{f.reset()}catch(_){}try{window.dispatchEvent(new CustomEvent('coreon:lead-received',{detail:{ref:x.j.ref}}))}catch(_){}})
+      .catch(function(){if(done)return;done=true;clearTimeout(tm);if(btn){btn.disabled=false;btn.textContent=bt}go()});
   });
 })();
 </script>

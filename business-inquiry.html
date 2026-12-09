@@ -124,7 +124,7 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
 </div></section>
 
 <section class="s" id="inquiry"><div class="w">
-<form class="form" id="bizForm" data-lang="ko" novalidate>
+<form class="form" id="bizForm" data-lang="ko" novalidate><input type="text" name="website" id="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <p class="eyebrow">문의 유형 <span class="req">*</span></p>
 <div class="types" role="radiogroup" aria-label="문의 유형"><label><input type="radio" name="itype" value="1" data-label="제품·서비스를 찾습니다"><span class="n">1</span><span>제품·서비스를 찾습니다</span></label><label><input type="radio" name="itype" value="2" data-label="기술 전문가가 필요합니다"><span class="n">2</span><span>기술 전문가가 필요합니다</span></label><label><input type="radio" name="itype" value="3" data-label="협력업체를 찾습니다"><span class="n">3</span><span>협력업체를 찾습니다</span></label><label><input type="radio" name="itype" value="4" data-label="우리 제품·기술을 소개하고 싶습니다"><span class="n">4</span><span>우리 제품·기술을 소개하고 싶습니다</span></label><label><input type="radio" name="itype" value="5" data-label="교육을 받거나 제공하고 싶습니다"><span class="n">5</span><span>교육을 받거나 제공하고 싶습니다</span></label><label><input type="radio" name="itype" value="6" data-label="해결하고 싶은 문제가 있습니다"><span class="n">6</span><span>해결하고 싶은 문제가 있습니다</span></label><label><input type="radio" name="itype" value="7" data-label="전문공사 발주·견적·시공업체 연결 문의"><span class="n">7</span><span>전문공사 발주·견적·시공업체 연결 문의</span></label><label><input type="radio" name="itype" value="8" data-label="전문공사업체 협력 등록 (6대 공종)"><span class="n">8</span><span>전문공사업체 협력 등록 (6대 공종)</span></label></div>
 <div class="fg">
@@ -142,7 +142,7 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
 </div>
 <div class="err" id="err" role="alert"></div>
 <div class="ctas" style="margin-top:8px"><button class="btn p" type="submit" data-path="biz-form-submit">문의 메일 작성</button><a class="btn p" style="background:#0F2744;border-color:#0F2744" href="https://pf.kakao.com/_DCnxfX/chat" target="_blank" rel="noopener" data-path="biz-kakao-cta">카카오톡 즉시 상담</a><a class="btn g" href="mailto:contact@coreon-global.com?subject=%5B%EB%AC%B8%EC%9D%98%C2%B7%EC%A0%9C%EC%95%88%5D&body=source%3Dbiz-direct-mail">메일로 바로 문의</a></div>
-<p class="sub" style="margin:12px 0 0;font-size:14px">문의 메일 작성 버튼을 누르면 입력하신 내용이 담긴 메일 작성 화면이 열립니다. 메일을 보내셔야 접수됩니다.</p>
+<p class="sub" id="formNote" style="margin:12px 0 0;font-size:14px">문의 메일 작성 버튼을 누르면 입력하신 내용이 담긴 메일 작성 화면이 열립니다. 메일을 보내셔야 접수됩니다.</p>
 <div class="alt">메일 프로그램이 없으시면 <b>contact@coreon-global.com</b> <button type="button" class="mini" data-copy-addr>주소 복사</button> 으로 보내 주시거나 <a href="tel:050713581482">0507-1358-1482</a>로 연락 주세요. 카카오톡 상담은 <a href="https://pf.kakao.com/_DCnxfX/chat" target="_blank" rel="noopener" data-path="biz-kakao">코레온 카카오톡 채널</a>에서 하실 수 있습니다.</div>
 <div class="fb" id="fb" hidden><b>메일 작성 화면이 열리지 않았나요?</b><p>아래 내용을 복사해 contact@coreon-global.com으로 보내 주시면 접수됩니다. 전화 <a href="tel:050713581482">0507-1358-1482</a>도 가능합니다.</p><textarea id="fbText" readonly aria-label="문의 내용"></textarea><div class="ctas"><button type="button" class="btn p" id="fbCopy">내용 복사</button><button type="button" class="btn g" data-copy-addr>메일 주소 복사</button></div><p class="fbm" id="fbMsg" role="status"></p></div>
 </form>
@@ -167,8 +167,9 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
   }
   [].forEach.call(document.querySelectorAll('[data-copy-addr]'),function(b){b.addEventListener('click',function(){copy(ADDR,null)})});
   var cb=document.getElementById('fbCopy');if(cb)cb.addEventListener('click',function(){var t=document.getElementById('fbText');copy(t.value,t)});
+  try{var _q=new URLSearchParams(location.search).get('lead_beta');if(_q==='1'||(_q!=='0'&&localStorage.getItem('coreon_lead_beta')==='1')){var _b=f.querySelector('button[type=submit]');if(_b)_b.textContent='문의 접수하기';var _n=document.getElementById('formNote');if(_n)_n.textContent='문의 접수하기 버튼을 누르면 입력하신 내용이 코레온 담당자에게 바로 접수되고 접수번호가 표시됩니다.'}}catch(_){}
   f.addEventListener('submit',function(e){
-    e.preventDefault();err.textContent='';
+    e.preventDefault();err.textContent='';err.style.color='';
     var t=f.querySelector('input[name=itype]:checked');
     var v=function(id){var el=document.getElementById(id);return el?(el.value||'').trim():''};
     if(!t){err.textContent=M.t;return}
@@ -184,7 +185,26 @@ label.f{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}.req{co
     var u='mailto:'+ADDR+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body.join('\n'));
     var fb=document.getElementById('fb');document.getElementById('fbText').value=(EN?'To: ':'받는 주소: ')+ADDR+'\n'+(EN?'Subject: ':'제목: ')+subj+'\n\n'+body.join('\n');
     fb.hidden=false;document.getElementById('fbMsg').textContent='';
-    f.setAttribute('data-last-mailto',u);window.location.href=u;
+    f.setAttribute('data-last-mailto',u);
+    var go=function(){window.location.href=u};
+    // 서버 접수(대표 전용 시범): ?lead_beta=1 로 한 번 열면 이 브라우저에서 유지, ?lead_beta=0 으로 해제. 실패하면 기존 메일 작성으로 넘어감
+    var beta=false;try{var qb=new URLSearchParams(location.search).get('lead_beta');if(qb==='1')localStorage.setItem('coreon_lead_beta','1');if(qb==='0')localStorage.removeItem('coreon_lead_beta');beta=localStorage.getItem('coreon_lead_beta')==='1'}catch(_){}
+    if(!beta||!window.fetch||!window.JSON){go();return}
+    var g=function(id){var el=document.getElementById(id);return el?(el.value||'').trim():''};
+    var btn=f.querySelector('button[type=submit]'),bt=btn?btn.textContent:'';
+    var ref='';try{ref=document.referrer?new URL(document.referrer).hostname:''}catch(_){}
+    var pl={lang:EN?'en':'ko',itype:t.value,label:lab,org:g('org'),name:g('name'),contact:g('contact'),field:g('field'),trade:g('trade'),region:g('region'),msg:g('msg'),
+      source:'biz-inquiry-'+(EN?'en-':'')+t.value+(ref?' · '+ref:'')+(location.search?' · '+location.search.slice(0,120):''),page:location.pathname,agree:true,website:g('website')};
+    if(btn){btn.disabled=true;btn.textContent=EN?'Sending…':'접수 중…'}
+    var done=false,tm=setTimeout(function(){if(!done){done=true;if(btn){btn.disabled=false;btn.textContent=bt}go()}},12000);
+    fetch('https://coreon-owner-dash-stg.onrender.com/api/public/lead',{method:'POST',mode:'cors',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify(pl)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
+      .then(function(x){if(done)return;done=true;clearTimeout(tm);if(btn){btn.disabled=false;btn.textContent=bt}
+        if(!(x.ok&&x.j&&x.j.ok)){go();return}
+        fb.hidden=true;err.style.color='#0f6e55';
+        err.textContent=EN?('Your inquiry has been received. Reference no. '+x.j.ref+'. We will reply to the contact you provided.'):('문의가 접수되었습니다. 접수번호 '+x.j.ref+' · 남겨 주신 연락처로 회신드리겠습니다.');
+        try{f.reset()}catch(_){}try{window.dispatchEvent(new CustomEvent('coreon:lead-received',{detail:{ref:x.j.ref}}))}catch(_){}})
+      .catch(function(){if(done)return;done=true;clearTimeout(tm);if(btn){btn.disabled=false;btn.textContent=bt}go()});
   });
 })();
 </script>
