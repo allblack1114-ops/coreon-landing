@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>COREON ESTIMA AX &amp; SHOP ENGINEERING AX | Construction Estimating · Execution Cost · Shop Engineering</title>
+<meta content="An enterprise construction and plant AX platform integrating electrical, telecom, fire protection and interior estimating, drawing take-off, shop engineering, execution cost, billing and loss control and executive oversight." name="description"/>
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<link href="https://www.coreon-global.com/en/estima-ax.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="COREON" property="og:site_name"/>
+<meta content="COREON ESTIMA AX &amp; SHOP ENGINEERING AX" property="og:title"/>
+<meta content="From drawing to completion P&amp;amp;L. A commercial platform integrating construction estimating, execution cost, shop engineering and executive oversight." property="og:description"/>
+<meta content="https://www.coreon-global.com/en/estima-ax.html" property="og:url"/>
+<style>
+    :root {
+      --navy: #071a33;
+      --navy-2: #0d2b52;
+      --blue: #1456c8;
+      --teal: #0b876a;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --soft: #f8fafc;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: #fff;
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      word-break: keep-all;
+    }
+    a { color: inherit; }
+    .w { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+    /* Clean Enterprise Header (5 Core Links) */
+    .hdr {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .hdr-in { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; color: var(--navy); white-space: nowrap; }
+    .brand img { height: 30px; width: auto; display: block; }
+    .brand small { display: block; font-size: 11px; font-weight: 600; color: var(--muted); line-height: 1.1; }
+    .nav { display: flex; align-items: center; gap: 26px; }
+    .nav a { text-decoration: none; font-size: 15px; font-weight: 600; color: #334155; transition: color .15s; }
+    .nav a:hover { color: var(--blue); }
+    .hdr-cta { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 10px 18px; border-radius: 999px; font-size: 14px; font-weight: 700;
+      text-decoration: none; border: 1px solid transparent; transition: all .15s;
+    }
+    .btn-ghost { background: #fff; color: var(--navy); border-color: #cbd5e1; }
+    .btn-ghost:hover { border-color: var(--navy); }
+    .btn-dark { background: var(--navy); color: #fff; }
+    .btn-dark:hover { background: var(--navy-2); }
+    .btn-teal { background: var(--teal); color: #fff; }
+    .btn-teal:hover { background: #09725a; }
+    .btn-white { background: #fff; color: var(--navy); }
+    .btn-outline-w { background: rgba(255,255,255,.08); color: #fff; border-color: rgba(255,255,255,.28); }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: #0B162A;
+      color: #fff;
+      padding: 84px 0 88px;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .hero-bg img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transform: scale(1.06);
+      transition: opacity 1.4s ease, transform 7s ease-out;
+    }
+    .hero-bg img.on {
+      opacity: 0.42;
+      transform: scale(1);
+    }
+    .hero-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(11, 22, 42, 0.80) 0%, rgba(19, 40, 74, 0.68) 55%, rgba(15, 31, 61, 0.82) 100%);
+    }
+    .hero > *:not(.hero-bg) {
+      position: relative;
+      z-index: 2;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      font-size: 12px; font-weight: 800; letter-spacing: .04em;
+      background: rgba(16,185,129,.16); color: #6ee7b7; border: 1px solid rgba(110,231,183,.3);
+      margin-bottom: 18px;
+    }
+    .hero h1 { margin: 0 0 18px; font-size: clamp(32px, 4.4vw, 50px); line-height: 1.18; letter-spacing: -.03em; font-weight: 800; }
+    .hero h1 span { color: #5eead4; }
+    .hero p { margin: 0 0 28px; font-size: 17px; line-height: 1.72; color: #cbd5e1; max-width: 580px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-btns .btn { padding: 13px 22px; font-size: 15px; }
+
+    .panel {
+      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.15);
+      border-radius: 20px; padding: 26px; backdrop-filter: blur(8px);
+    }
+    .panel-top {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,.12);
+      font-size: 13px; color: #94a3b8; font-weight: 700;
+    }
+    .panel-badge { padding: 4px 10px; border-radius: 999px; background: rgba(16,185,129,.18); color: #6ee7b7; font-size: 12px; }
+    .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+    .kpi { background: rgba(6,21,41,.55); border: 1px solid rgba(255,255,255,.1); border-radius: 14px; padding: 14px 16px; }
+    .kpi small { display: block; font-size: 12px; color: #94a3b8; margin-bottom: 4px; }
+    .kpi strong { font-size: 18px; color: #fff; font-weight: 800; }
+    .panel-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+    .panel-list li {
+      display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: #e2e8f0;
+      background: rgba(255,255,255,.04); padding: 10px 12px; border-radius: 10px;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #34d399; margin-top: 7px; flex: 0 0 auto; }
+
+    /* Sections */
+    .sec { padding: 76px 0; }
+    .sec.soft { background: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .sec-head { max-width: 760px; margin-bottom: 36px; }
+    .sec-tag { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .05em; color: var(--blue); text-transform: uppercase; margin-bottom: 8px; }
+    .sec-head h2 { margin: 0 0 12px; font-size: clamp(24px, 3.2vw, 36px); line-height: 1.24; letter-spacing: -.02em; color: var(--navy); }
+    .sec-head p { margin: 0; font-size: 16px; color: var(--muted); line-height: 1.7; }
+
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; }
+    .card .num { font-size: 12px; font-weight: 800; color: var(--blue); margin-bottom: 8px; }
+    .card h3 { margin: 0 0 10px; font-size: 18px; color: var(--navy); line-height: 1.35; }
+    .card p { margin: 0; font-size: 14.5px; color: var(--muted); line-height: 1.65; }
+
+    .shop-sec {
+      padding: 80px 0;
+      background: linear-gradient(180deg, #f0f6ff 0%, #ffffff 100%);
+      border-top: 1px solid #dbeafe; border-bottom: 1px solid var(--line);
+    }
+    .shop-badge { display: inline-flex; padding: 6px 14px; border-radius: 999px; background: var(--navy); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .04em; margin-bottom: 14px; }
+
+    /* Pricing Table */
+    .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 700px; }
+    th, td { padding: 15px 18px; text-align: left; border-bottom: 1px solid var(--line); }
+    thead th { background: var(--navy); color: #fff; font-weight: 700; }
+    thead th.hl { background: #1e3a8a; }
+    tbody tr:last-child td { border-bottom: 0; }
+    .price-val { font-weight: 800; color: var(--navy); font-size: 16px; }
+    .price-sub { display: block; font-size: 12px; color: #64748b; font-weight: 500; }
+
+    .cta-box {
+      background: var(--navy); color: #fff; border-radius: 22px; padding: 44px 40px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .cta-box h2 { margin: 0 0 10px; font-size: clamp(22px, 3vw, 32px); line-height: 1.25; }
+    .cta-box p { margin: 0; color: #cbd5e1; font-size: 15.5px; max-width: 620px; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .foot { padding: 40px 0; background: #061529; color: #94a3b8; font-size: 13.5px; }
+    .foot-in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: center; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .foot-links a { color: #cbd5e1; text-decoration: none; }
+    .foot-links a:hover { color: #fff; }
+
+    @media (max-width: 980px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: 1fr; }
+      .nav { display: none; }
+    }
+    @media (max-width: 600px) {
+      .grid-4, .kpi-grid { grid-template-columns: 1fr; }
+      .hero { padding: 52px 0 56px; }
+      .sec, .shop-sec { padding: 54px 0; }
+      .cta-box { padding: 28px 22px; }
+      .hdr-cta .btn-ghost { display: none; }
+    }
+  </style>
+<meta content="noai, noimageai" name="robots"/>
+<meta content="Copyright (c) 2026 COREON HOLDINGS Co., Ltd. All Rights Reserved." name="copyright"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"COREON ESTIMA AX","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://www.coreon-global.com/estima-ax.html","offers":{"@type":"Offer","price":"99000","priceCurrency":"KRW"},"provider":{"@type":"Organization","name":"COREON HOLDINGS Co., Ltd.","url":"https://www.coreon-global.com/","telephone":"0507-1358-1482","email":"contact@coreon-global.com"}}</script>
+<style id="pp-css">
+.pp-hook{margin:0 0 14px;color:#9FE3DA;font-size:15px;font-weight:600;letter-spacing:0;line-height:1.6}
+.pp{background:#fff;color:#0A1A2F;border-top:1px solid #E3E8EE}.pp.g{background:#F6F8FA}
+.pp .w2{max-width:1200px;margin:0 auto;padding:88px 32px}
+.pp .k{font-size:13px;font-weight:700;color:#0B7F7A;margin:0 0 14px;letter-spacing:.02em}
+.pp h2{font-size:clamp(24px,2.7vw,34px);line-height:1.35;letter-spacing:-.025em;font-weight:700;margin:0;color:#0A1A2F;word-break:keep-all}
+.pp .lead2{margin:18px 0 0;font-size:16px;line-height:1.75;color:#4A5768;word-break:keep-all}
+.pp .split{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+.pp ol.rows{list-style:none;margin:0;padding:0;border-top:1px solid #0A1A2F}
+.pp ol.rows li{display:grid;grid-template-columns:56px 1fr;gap:8px;padding:26px 0;border-bottom:1px solid #DCE2E8}
+.pp ol.rows .n{font-size:13px;font-weight:700;color:#8A96A3;font-variant-numeric:tabular-nums;padding-top:3px}
+.pp ol.rows h3{margin:0 0 8px;font-size:18px;line-height:1.5;font-weight:700;letter-spacing:-.015em;word-break:keep-all}
+.pp ol.rows p{margin:0;font-size:15px;line-height:1.75;color:#4A5768;word-break:keep-all}
+.pp figure{margin:0}.pp figure img{display:block;width:100%;height:auto;border:1px solid #D5DCE3;background:#fff}
+.pp figcaption{margin-top:10px;font-size:13px;color:#6B7785;line-height:1.6}
+.pp .steps{list-style:none;margin:28px 0 0;padding:0;counter-reset:st}
+.pp .steps li{counter-increment:st;position:relative;padding:0 0 18px 36px;font-size:15.5px;line-height:1.65;color:#1E2B3A;word-break:keep-all}
+.pp .steps li:before{content:counter(st);position:absolute;left:0;top:1px;width:22px;height:22px;border:1px solid #0A1A2F;border-radius:50%;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.pp .steps li:not(:last-child):after{content:"";position:absolute;left:11px;top:26px;bottom:2px;width:1px;background:#C9D1DA}
+.pp .steps b{font-weight:700}
+.pp .case{display:grid;grid-template-columns:7fr 5fr;gap:72px;align-items:end}
+.pp .case blockquote{margin:22px 0 0;font-size:clamp(18px,1.7vw,21px);line-height:1.7;font-weight:500;color:#0A1A2F;letter-spacing:-.01em;word-break:keep-all}
+.pp dl.fig{margin:0;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #0A1A2F}
+.pp dl.fig div{padding:20px 0;border-bottom:1px solid #DCE2E8}
+.pp dl.fig div:nth-child(odd){padding-right:20px;border-right:1px solid #DCE2E8}.pp dl.fig div:nth-child(even){padding-left:20px}
+.pp dl.fig dt{font-size:13px;color:#6B7785;margin:0 0 6px;line-height:1.5}
+.pp dl.fig dd{margin:0;font-size:clamp(22px,2.2vw,28px);font-weight:700;letter-spacing:-.02em;color:#0A1A2F;font-variant-numeric:tabular-nums}
+.pp .fn{margin:16px 0 0;font-size:12.5px;color:#7A8592;line-height:1.6}
+.pp .act{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.pp .act a.b{display:inline-block;background:#0A1A2F;color:#fff;font-weight:600;font-size:15px;padding:15px 28px;text-decoration:none;border-radius:2px}
+.pp .act a.b:hover{background:#0B7F7A}
+.pp .act a.l{color:#0A1A2F;font-weight:600;font-size:15px;text-decoration:none;border-bottom:1px solid #0A1A2F;padding-bottom:2px}
+.pp .act a.l:hover{color:#0B7F7A;border-color:#0B7F7A}
+.pp .paths{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border-top:1px solid #0A1A2F}
+.pp .paths a{display:flex;flex-direction:column;padding:28px 28px 30px 0;text-decoration:none;color:inherit;border-bottom:1px solid #DCE2E8}
+.pp .paths a+a{padding-left:28px;border-left:1px solid #DCE2E8}
+.pp .paths small{font-size:13px;font-weight:700;color:#0B7F7A;margin-bottom:12px}
+.pp .paths strong{font-size:19px;line-height:1.5;font-weight:700;letter-spacing:-.015em;word-break:keep-all}
+.pp .paths p{margin:10px 0 22px;font-size:15px;line-height:1.7;color:#4A5768;word-break:keep-all;flex:1}
+.pp .paths em{font-style:normal;font-size:14.5px;font-weight:600;color:#0A1A2F;border-bottom:1px solid currentColor;align-self:flex-start;padding-bottom:2px}
+.pp .paths a:hover em{color:#0B7F7A}
+.pp .strip{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px}
+.pp .strip div{padding:0 24px;border-left:1px solid #DCE2E8}.pp .strip div:first-child{padding-left:0;border-left:0}
+.pp .strip b{display:block;font-size:24px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.pp .strip span{display:block;margin-top:6px;font-size:13.5px;color:#5B6675;line-height:1.55;word-break:keep-all}
+@media(max-width:960px){.pp .w2{padding:60px 20px}.pp .split,.pp .case{grid-template-columns:1fr;gap:36px}.pp .paths{grid-template-columns:1fr}.pp .paths a,.pp .paths a+a{padding:24px 0;border-left:0}
+.pp .strip{grid-template-columns:1fr 1fr;row-gap:24px}.pp .strip div{padding:0 16px}.pp .strip div:nth-child(odd){padding-left:0;border-left:0}.pp ol.rows li{grid-template-columns:40px 1fr}}
+</style>
+<meta content="website" property="og:type"/>
+<meta content="COREON ESTIMA AX | Estimating · Execution Cost · Billing · Completion P&amp;amp;L" property="og:title"/>
+<meta content="Before each progress claim, reconcile your BOQ with the prime contractor's ERP figures to the won. Estimating and billing management for electrical, telecom, fire protection and interior work." property="og:description"/>
+<meta content="https://www.coreon-global.com/estima-ax.html" property="og:url"/>
+<meta content="https://www.coreon-global.com/assets/estima/estima-ax-dev-project-pl-r8.webp" property="og:image"/>
+<link href="https://www.coreon-global.com/estima-ax.html" hreflang="ko" rel="alternate"/><link href="https://www.coreon-global.com/en/estima-ax.html" hreflang="en" rel="alternate"/><link href="https://www.coreon-global.com/estima-ax.html" hreflang="x-default" rel="alternate"/><style id="lang-sw-css">.lang-sw{font:700 12.5px/1 system-ui,-apple-system,sans-serif;letter-spacing:.02em;display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border:1px solid rgba(15,39,68,.22);border-radius:999px;color:#0f2744;background:#fff;text-decoration:none;white-space:nowrap;flex:none}.lang-sw:hover{border-color:#0f2744}.lang-sw-in{margin:0 10px 0 auto}@media(max-width:1280px){.lang-sw{padding:6px 9px;font-size:12px}}@media(max-width:420px){.lang-sw{padding:5px 7px;font-size:11px;gap:4px}.header .brand small,.hdr .brand small{display:none}}</style><style>.hdr a{white-space:nowrap}@media(max-width:1500px){.hdr .nav{gap:18px}.hdr .nav a{font-size:14px}.hdr-cta .btn-ghost[href$=".pdf"]{display:none}}@media(max-width:1100px){.hdr .nav{display:none}}@media(max-width:420px){.hdr .btn{padding:8px 12px;font-size:13px}.hdr-in{gap:10px}}</style></head>
+<body>
+<!-- Clean Enterprise Header (5 Core Links) -->
+<header class="hdr">
+<div class="w hdr-in">
+<a class="brand" href="/en/">
+<img alt="COREON" src="/assets/coreon-logo.png"/>
+<span>COREON<small>ESTIMA AX</small></span>
+</a>
+<nav aria-label="Main menu" class="nav"><a href="#features">Features</a>
+<a href="#shop">SHOP</a>
+<a href="#plans">Pricing</a>
+<a href="/en/estima-pro-services.html">Services</a>
+<a href="/en/safety-ax/">Safety AX</a></nav>
+<div class="hdr-cta"><a aria-label="한국어 버전" class="lang-sw" data-path="lang-switch" href="/estima-ax.html" hreflang="ko"><span style="color:#64748b">KO</span><span style="color:#94a3b8">|</span><b style="color:#0f2744">EN</b></a><a class="btn btn-ghost" href="https://estima.coreon-global.com/">Customer Login</a>
+<a class="btn btn-dark" href="/en/business-inquiry.html?type=1">Contact Us</a></div>
+</div>
+</header>
+<main>
+<!-- 1. Hero -->
+<section class="hero">
+<div aria-hidden="true" class="hero-bg">
+<img alt="" class="on" src="/assets/hero/hero-b-pc.webp"/>
+<img alt="" src="/assets/hero/hero-a-pc.webp"/>
+<img alt="" src="/assets/hero/hero-c-pc.webp"/>
+</div>
+<div class="w hero-grid">
+<div>
+<div class="eyebrow">COREON ESTIMA AX &amp; SHOP ENGINEERING AX</div>
+<p class="pp-hook">A construction cost management solution that reconciles the bill of quantities with the prime contractor's ERP at the time of each progress claim.</p>
+<h1>From drawing to completion P&amp;L,<br/><span>construction cost and profitability</span><br/>under one control.</h1>
+<p>Electrical, telecom, fire protection and interior BOQ estimating, drawing take-off, shop engineering, execution budgets, progress billing, loss alerts and executive oversight connect field work and management decisions on one platform.</p>
+<div class="hero-btns"><a class="btn btn-teal" href="#plans">View Official Plans</a>
+<a class="btn btn-white" href="https://estima.coreon-global.com/">Customer Login</a>
+<a class="btn btn-outline-w" href="/en/estima-pro-services.html">Specialist Estimating &amp; Billing Services</a></div>
+</div>
+<div aria-label="ESTIMA AX key summary" class="panel">
+<div class="panel-top">
+<span>From Drawing to Profit</span>
+<span class="panel-badge">COMMERCIAL LIVE</span>
+</div>
+<div class="kpi-grid">
+<div class="kpi"><small>Core trades</small><strong>Electrical · Telecom · Fire · Interior</strong></div>
+<div class="kpi"><small>Management scope</small><strong>Estimate → Billing → Completion P&amp;L</strong></div>
+</div>
+<ul class="panel-list">
+<li><span class="dot"></span><span>Original BOQ preserved, evidence-based estimating and take-off</span></li>
+<li><span class="dot"></span><span>Drawing-based shop engineering · Web CAD · Integrated BOM</span></li>
+<li><span class="dot"></span><span>Early alerts on material and labor losses against budget, with an executive dashboard</span></li>
+</ul>
+</div>
+</div>
+</section>
+<!-- 2. Core Features (4 Cards) -->
+<section class="pp"><div class="w2"><div class="split"><div><p class="k">Frequent questions from the field</p><h2>Three root causes of<br/>progress billing mismatches</h2><p class="lead2">A variance in one billing cycle carries into the next cumulative total. Root causes must be identified first so the claim amount and execution budget are reconciled together.</p></div><ol class="rows"><li><span class="n">01</span><div><h3>Mismatch between prior cumulative and current billing after a handover</h3><p>When formulas and cumulative bases break during a handover, the confirmed ERP billing and the BOQ drift apart a little more every cycle.</p></div></li><li><span class="n">02</span><div><h3>Design changes and additional work not reflected in billing and budget</h3><p>If original and revised quantities are not organized, claimable amounts are missed and losses against the execution budget are found too late.</p></div></li><li><span class="n">03</span><div><h3>Take-off and unit rate updates delayed by estimating deadlines</h3><p>The same person often has to update BOQ unit rates, take quantities off drawings and organize unit-rate analyses in the same week.</p></div></li></ol></div></div></section>
+<section class="pp g"><div class="w2"><div class="split"><div><p class="k">How ESTIMA AX handles it</p><h2>Original data stays intact while<br/>variances and evidence come first</h2><p class="lead2">Original files are preserved and separate comparison and review copies are generated. Final approval remains with your staff.</p><ol class="steps"><li><b>Upload.</b> Upload the BOQ, ERP billing and drawings as they are. Originals are never modified.</li><li><b>Compare.</b> Variance rows between prior, current and cumulative, and between original and revised, are shown by trade and item.</li><li><b>Confirm.</b> After review, staff download and manage an Excel file with live formulas.</li></ol><div class="act"><a class="b" data-path="estima-pp-buy" href="https://estima.coreon-global.com/plans">Choose a Plan and Buy</a><a class="l" data-path="estima-pp-pro" href="/en/estima-pro-services.html#apply">Outsource a Single File</a><a class="l" data-path="estima-pp-demo" href="/en/business-inquiry.html?type=1">See the Screens First</a></div><p class="fn" style="margin-top:14px">From KRW 99,000/month (VAT excluded) · Instant access by card · No automatic renewal</p></div><figure><img alt="ESTIMA AX project P&amp;amp;L management screen" height="900" loading="lazy" src="/assets/estima/estima-ax-dev-project-pl-r8.webp" width="1440"/><figcaption>ESTIMA AX project execution cost, billing and P&amp;L screen</figcaption></figure></div></div></section>
+<section class="pp"><div class="w2"><div class="case"><div><p class="k">Case · Electrical &amp; telecom work, residential complex in the Seoul metropolitan area</p><h2>12 progress billings that drifted after a handover<br/>were reconciled to the won with the prime contractor's confirmed ERP amounts</h2><blockquote>Claims had been delayed by mismatches between the prior cumulative total and the current draft. Using the prior billing confirmed in the prime contractor's ERP as the baseline, we compared by trade and item and delivered a billing draft explaining every variance on the same day.</blockquote></div><div><dl class="fig"><div><dt>Billings remediated</dt><dd>12</dd></div><div><dt>Cumulative billing</dt><dd>KRW 1.478 bn</dd></div><div><dt>ERP variance</dt><dd>KRW 0</dd></div><div><dt>First deliverable</dt><dd>Same day</dd></div></dl><p class="fn">Client and site names are not disclosed.</p></div></div></div></section>
+<section class="sec" id="features">
+<div class="w">
+<div class="sec-head">
+<span class="sec-tag">CORE CAPABILITIES</span>
+<h2>Estimating, execution cost, billing and executive oversight in one connected flow</h2>
+<p>Built on more than 20 years of electrical and I&amp;C practice in construction and plants, it systematically stops cost leakage from pre-award review to final settlement.</p>
+</div>
+<div class="grid-4">
+<article class="card">
+<div class="num">01 · ESTIMATING</div>
+<h3>BOQ estimating for 4 trades</h3>
+<p>Links electrical, telecom, fire protection and interior BOQs with your company rate book to produce accurate, consistent estimates and cost statements.</p>
+</article>
+<article class="card">
+<div class="num">02 · QUANTITY TAKEOFF</div>
+<h3>Drawing-based take-off</h3>
+<p>When there is no BOQ or quantities need rechecking, reference dimensions are verified on the drawing and quantities are measured, approved and output as a take-off report.</p>
+</article>
+<article class="card">
+<div class="num">03 · COST &amp; PROGRESS</div>
+<h3>Execution cost · Billing · Materials</h3>
+<p>Contract, design change and billing reconciliation and material ordering and expediting are linked in real time to the execution cost ledger.</p>
+</article>
+<article class="card">
+<div class="num">04 · EXECUTIVE LOSS CONTROL</div>
+<h3>Loss detection · Oversight</h3>
+<p>Identifies estimated completion P&amp;L (EAC), material losses and labor cost deviations by site early, with executive oversight reports for the CEO.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- 3. SHOP ENGINEERING AX & INTEGRATED -->
+<section class="shop-sec" id="shop">
+<div class="w">
+<span class="shop-badge">SHOP ENGINEERING AX · INTEGRATED</span>
+<div class="sec-head">
+<h2>Integrated operation from drawing review and shop drawings to estimates and completion P&amp;L</h2>
+<p>Without relying on separate high-cost CAD software, 4-trade shop drawing editing, quantity recalculation and estimate linkage are performed in a single web workspace.</p>
+</div>
+<div class="grid-3">
+<article class="card">
+<div class="num">01 · WEB SHOP ENGINEERING</div>
+<h3>4-trade shop drawings · Web CAD</h3>
+<p>Review and edit electrical, telecom, fire protection and interior drawings directly on the web, with consistent revision history and quantities.</p>
+</article>
+<article class="card">
+<div class="num">02 · INTEGRATED BOM</div>
+<h3>Automatic drawing, quantity and estimate linkage</h3>
+<p>Quantities and the integrated BOM resulting from drawing changes flow seamlessly into the ESTIMA AX estimate and cost ledger, reducing rework time.</p>
+</article>
+<article class="card">
+<div class="num">03 · PRO SERVICES</div>
+<h3>Specialist estimating and billing services</h3>
+<p>Projects that need specialist staff, such as urgent bid estimates, billing-to-ERP remediation or shop drawing preparation, are supported promptly as per-project technical services.</p>
+</article>
+</div>
+<div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;"><a class="btn btn-dark" href="/en/coreon-integrated.html">INTEGRATED Overview →</a>
+<a class="btn btn-ghost" href="/en/estima-pro-services.html">Technical Services →</a>
+<a class="btn btn-ghost" href="/en/construction-material-expediting.html">Materials &amp; Expediting →</a></div>
+</div>
+</section>
+<!-- 4. Official Pricing Table -->
+<section class="sec soft" id="plans">
+<div class="w">
+<div class="sec-head">
+<span class="sec-tag">OFFICIAL PRICING</span>
+<h2>ESTIMA · SHOP · INTEGRATED Official Price List</h2>
+<p>All prices exclude VAT and are paid transparently by one-time credit card payment or bank transfer (no automatic recurring billing).</p>
+</div>
+<div class="tbl-wrap">
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>ESTIMA AX<br/><span style="font-weight:400;font-size:12px;color:#cbd5e1;">Estimating · Execution cost · Billing · Oversight</span></th>
+<th>SHOP ENGINEERING AX<br/><span style="font-weight:400;font-size:12px;color:#cbd5e1;">4-trade shop drawings · Web CAD · Quantities</span></th>
+<th class="hl">INTEGRATED Plan<br/><span style="font-weight:400;font-size:12px;color:#bfdbfe;">Drawing → Shop drawing → Estimate → Completion P&amp;L</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Basic</strong><span class="price-sub">1 user · 1 trade · own company use</span></td>
+<td><span class="price-val">KRW 99,000/mo</span><span class="price-sub">KRW 108,900 incl. VAT</span></td>
+<td><span class="price-val">KRW 198,000/mo</span><span class="price-sub">KRW 217,800 incl. VAT</span></td>
+<td><span class="price-val">KRW 290,000/mo</span><span class="price-sub">KRW 319,000 incl. VAT</span></td>
+</tr>
+<tr>
+<td><strong>Professional</strong><span class="price-sub">3 users · 4 trades · own company use</span></td>
+<td><span class="price-val">KRW 198,000/mo</span><span class="price-sub">KRW 217,800 incl. VAT</span></td>
+<td><span class="price-val">KRW 490,000/mo</span><span class="price-sub">KRW 539,000 incl. VAT</span></td>
+<td><span class="price-val">KRW 590,000/mo</span><span class="price-sub">KRW 649,000 incl. VAT</span></td>
+</tr>
+<tr>
+<td><strong>Project</strong><span class="price-sub">3 users · 4 trades · third-party service use included</span></td>
+<td><span class="price-val">KRW 390,000/mo</span><span class="price-sub">KRW 429,000 incl. VAT</span></td>
+<td><span class="price-val">KRW 990,000/mo</span><span class="price-sub">KRW 1,089,000 incl. VAT</span></td>
+<td><span class="price-val">KRW 1,190,000/mo</span><span class="price-sub">KRW 1,309,000 incl. VAT</span></td>
+</tr>
+<tr>
+<td><strong>Enterprise</strong><span class="price-sub">Multi-site · ERP integration · separate corporate contract</span></td>
+<td><span class="price-val">From KRW 990,000/mo</span><span class="price-sub">Dedicated tenant · tailored terms</span></td>
+<td><span class="price-val">From KRW 2,490,000/mo</span><span class="price-sub">Dedicated tenant · tailored terms</span></td>
+<td><span class="price-val">From KRW 2,990,000/mo</span><span class="price-sub">Dedicated tenant · NDA · SLA</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;"><a class="btn btn-dark" href="https://estima.coreon-global.com/">Apply for a Paid Plan · Login</a>
+<a class="btn btn-ghost" href="/downloads/COREON_ESTIMA_AX_SHOP_Manual_2026.pdf" rel="noopener" target="_blank">Official User Manual (PDF)</a>
+<a class="btn btn-ghost" href="/downloads/COREON_AX_Product_Catalog_2026.pdf" rel="noopener" target="_blank">Integrated Product Catalog (PDF)</a>
+<a class="btn btn-ghost" href="/downloads/COREON-AX-Official-Pricing-2026.pdf" rel="noopener" target="_blank">Official Price List PDF</a>
+<a class="btn btn-ghost" href="/downloads/COREON-ESTIMA-AX-Quick-Guide-2026.pdf" rel="noopener" target="_blank">ESTIMA AX Quick Guide PDF</a>
+<a class="btn btn-ghost" href="/downloads/COREON-AX-Integrated-Brochure-2026.pdf" rel="noopener" target="_blank">Integrated Brochure PDF</a></div>
+</div>
+</section>
+<!-- 5. Governance & Trust -->
+<section class="sec">
+<div class="w">
+<div class="sec-head">
+<span class="sec-tag">TRUST &amp; GOVERNANCE</span>
+<h2>Original data protection and final human approval</h2>
+<p>Every unit rate, margin and quantity is finalized only after staff review, and customers' original files and company rate books are protected in an isolated environment.</p>
+</div>
+<div class="grid-3">
+<article class="card">
+<h3>Original file integrity</h3>
+<p>Uploaded original BOQs and drawings are never altered, and calculation basis and change history are managed transparently.</p>
+</article>
+<article class="card">
+<h3>Role-based permissions and audit trail</h3>
+<p>Site, project control and executive permissions are clearly separated so approval history and cost changes can be traced.</p>
+</article>
+<article class="card">
+<h3>Enterprise security and NDA support</h3>
+<p>Enterprise deployments include a mutual non-disclosure agreement (NDA), dedicated tenant isolation and configuration aligned to your internal procedures.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- 6. CTA -->
+<section class="sec" style="padding-top:0;">
+<div class="w">
+<div class="cta-box">
+<div>
+<h2>ESTIMA AX · SHOP ENGINEERING Adoption Consultation</h2>
+<p>We propose an integrated package of the plan best suited to your trades and project scale, a 15-minute live demo and specialist estimating and billing services.</p>
+</div>
+<div class="cta-actions"><a class="btn btn-teal" href="/en/business-inquiry.html?type=1">15-min Demo · Consultation</a>
+<a class="btn btn-white" href="/en/pricing.html">Full Price List</a></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="w foot-in">
+<div>
+<strong style="color:#fff;">COREON HOLDINGS Co., Ltd.</strong> · CEO Howon Lee · contact@coreon-global.com · 0507-1358-1482
+      </div>
+<div class="foot-links"><a href="/en/">Home</a>
+<a href="/en/company.html">Company</a>
+<a href="/en/safety-ax/">Safety AX</a>
+<a href="/electrics/">Electrical &amp; I&amp;C B2B</a>
+<a href="/en/privacy.html">Privacy Policy</a></div>
+</div>
+<div class="wrap" style="margin-top:12px;"><div style="margin-top:14px;padding:12px 14px;border-radius:8px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.22);font-size:12px;line-height:1.65;color:#e2e8f0;"><strong style="color:#fbbf24;">[Intellectual Property Notice · Unauthorized Copying and AI Misuse Prohibited]</strong> All rights to the screen layouts, UI/UX design, source code, text, images and official documents (catalogs and user manuals) of this website and its connected software (COREON Safety AX Agent · Safety Intelligence · ESTIMA AX · SHOP ENGINEERING) belong to COREON HOLDINGS Co., Ltd. Unauthorized copying, imitation, misappropriation, redistribution or commercial use, including by generative AI or automated collection tools, violates the Copyright Act, the Unfair Competition Prevention and Trade Secret Protection Act and the Information and Communications Network Act, and will be met with civil and criminal action without prior notice.</div></div></footer>
+<script defer="" src="/assets/site-visit.js"></script>
+<script>
+    (function(){
+      var imgs = document.querySelectorAll('.hero-bg img');
+      if (imgs.length < 2) return;
+      var idx = 0;
+      setInterval(function(){
+        imgs[idx].classList.remove('on');
+        idx = (idx + 1) % imgs.length;
+        imgs[idx].classList.add('on');
+      }, 6000);
+    })();
+  </script>
+<script defer="" src="/assets/coreon-protect.js"></script>
+</body>
+</html>

@@ -70,7 +70,7 @@ privacy = replaceOnce(privacy,
   '주식회사 코레온홀딩스(브랜드명 “COREON”, 이하 “회사”)는',
   'standalone privacy controller');
 privacy = replaceOnce(privacy,
-  'contact@coreon-global.com / +82-10-9039-1482',
+  'contact@coreon-global.com / +82-507-1358-1482',
   'contact@coreon-global.com / 0507-1358-1482',
   'privacy contact');
 fs.writeFileSync('privacy.html', privacy);
