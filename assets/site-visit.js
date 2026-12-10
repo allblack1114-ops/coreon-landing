@@ -37,6 +37,7 @@
       try { r = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; } catch (e) {}
       if (!r) src = 'direct';
       else if (/(^|\.)coreon-global\.com$/.test(r)) src = 'internal_nav';
+      else if (/(^|\.)mail\.(naver|daum|google|nate)\.(com|net)$|(^|\.)outlook\.(live|office|office365)\.com$|(^|\.)mail\.yahoo\.com$|(^|\.)hiworks\.com$|(^|\.)worksmobile\.com$/.test(r)) src = 'mail_web';
       else if (/smartstore\.naver\.com$/.test(r)) src = 'smartstore';
       else if (/blog\.naver\.com$/.test(r)) src = 'naver_blog';
       else if (/(^|\.)naver\.com$/.test(r)) src = 'naver';
