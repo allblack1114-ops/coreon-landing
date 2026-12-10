@@ -253,8 +253,8 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
 <label><input type="checkbox" id="agree"> 위 내용에 동의합니다.</label>
 </div>
 </div>
-<div class="err" id="err" role="alert"></div>
-<div class="ctas" style="margin-top:8px"><button class="btn p" type="submit" data-path="pro-form-submit">상담·의뢰 메일 작성</button><a class="btn g" href="mailto:contact@coreon-global.com?subject=%5BPRO%20SERVICES%5D%20%EA%B2%AC%EC%A0%81%20%EC%83%81%EB%8B%B4&body=source%3Dpro-direct-mail">메일로 바로 문의</a><a class="btn g" href="http://pf.kakao.com/_DCnxfX/chat" target="_blank" rel="noopener" data-path="pro-kakao-chat">카카오톡 채널로 상담</a></div>
+<input type="text" id="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><div class="err" id="err" role="alert"></div>
+<div class="ctas" style="margin-top:8px"><button class="btn p" type="submit" data-path="pro-form-submit">상담·의뢰 접수하기</button><a class="btn g" href="mailto:contact@coreon-global.com?subject=%5BPRO%20SERVICES%5D%20%EA%B2%AC%EC%A0%81%20%EC%83%81%EB%8B%B4&body=source%3Dpro-direct-mail">메일로 바로 문의</a><a class="btn g" href="http://pf.kakao.com/_DCnxfX/chat" target="_blank" rel="noopener" data-path="pro-kakao-chat">카카오톡 채널로 상담</a></div>
 <p class="note" style="margin-top:8px">카카오톡 채널 채팅방 하단의 '견적·적산 실무지원' 메뉴를 누르면 접수 항목이 안내됩니다. 상담 시간: 평일 09:00~18:00. 도면·내역서 원본은 채팅으로 보내지 마시고 상담 후 안내드리는 방법을 이용해 주세요.</p>
 </form>
 <div class="note"><b>자료 전달 방법</b> 기밀 도면과 내역서는 일반 문의 메일이나 이 양식으로 받지 않습니다. 범위 확인 후 보안 전달 방법과 비밀유지 조건을 따로 안내해 드립니다. 받은 자료는 해당 의뢰 업무에만 사용하며, 다른 고객의 업무나 외부 AI 학습에 쓰지 않습니다.</div>
@@ -277,6 +277,24 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
 </footer>
 <script>
 (function(){
+  function coreonLead(pl,btn,okMsg,fallback,statusEl){
+    if(!window.fetch||!window.JSON||/lead_beta=0/.test(location.search)){fallback();return}
+    var bt=btn?btn.textContent:'',done=false;
+    if(btn){btn.disabled=true;btn.textContent='접수 중…'}
+    var end=function(){if(btn){btn.disabled=false;btn.textContent=bt}};
+    var tm=setTimeout(function(){if(!done){done=true;end();fallback()}},12000);
+    var ref='';try{ref=document.referrer?new URL(document.referrer).hostname:''}catch(_){}
+    pl.source=(pl.source+(ref?' · '+ref:'')+(location.search?' · '+location.search.slice(0,80):'')).slice(0,120);
+    pl.page=location.pathname;pl.lang='ko';pl.agree=true;
+    fetch('https://coreon-owner-dash-stg.onrender.com/api/public/lead',{method:'POST',mode:'cors',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify(pl)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
+      .then(function(x){if(done)return;done=true;clearTimeout(tm);end();
+        if(!(x.ok&&x.j&&x.j.ok)){if(x.j&&x.j.error&&statusEl){statusEl.style.color='#b42318';statusEl.textContent=x.j.error;return}fallback();return}
+        if(statusEl){statusEl.style.color='#0f6e55';statusEl.textContent=okMsg.replace('{ref}',x.j.ref)}
+        try{window.dispatchEvent(new CustomEvent('coreon:lead-received',{detail:{ref:x.j.ref}}))}catch(_){}
+        return true})
+      .catch(function(){if(done)return;done=true;clearTimeout(tm);end();fallback()});
+  }
   var f=document.getElementById('proForm'),err=document.getElementById('err');
   f.addEventListener('submit',function(e){
     e.preventDefault();err.textContent='';
@@ -288,7 +306,10 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
     if(!document.getElementById('agree').checked){err.textContent='개인정보 수집·이용에 동의해 주세요.';return}
     var body=['[PRO SERVICES 견적 상담·개별 의뢰]','공종: '+trades.join(', '),'공사명/유형: '+v('ptype'),'도면 보유: '+v('dwg'),'공내역서 상태: '+v('boq'),'물량산출 필요: '+v('qto'),'단가기준: '+v('price'),'요청 업무: '+v('req'),'희망 납기: '+v('due'),'담당자: '+v('name'),'연락처: '+v('contact'),'추가 설명: '+v('memo'),'개인정보 수집·이용 동의: 예','source=pro-form'].join('\n');
     var subj='[PRO SERVICES] '+trades.join('·')+' '+v('req');
-    var u='mailto:contact@coreon-global.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);f.setAttribute('data-last-mailto',u);window.location.href=u;
+    var u='mailto:contact@coreon-global.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);f.setAttribute('data-last-mailto',u);
+    var hp=document.getElementById('website');
+    coreonLead({itype:'pro',label:'PRO SERVICES 견적·적산 의뢰',org:v('ptype'),name:v('name')||'(성함 미기재)',contact:v('contact'),field:'견적·적산 기술용역',trade:trades.join(', ').slice(0,60),msg:body,source:'pro-form',website:hp?hp.value:''},
+      f.querySelector('button[type=submit]'),'의뢰가 접수되었습니다. 접수번호 {ref} · 담당자가 확인 후 남겨 주신 연락처로 견적과 일정을 회신드립니다.',function(){window.location.href=u},err);
   });
 })();
 </script>

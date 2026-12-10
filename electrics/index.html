@@ -257,10 +257,13 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
           <label for="qNote">추가 요청사항 (성적서 필요 여부, 배송지 등)</label>
           <input type="text" id="qNote" placeholder="예: 시험성적서 동봉 요청, 경기도 화성 현장 직배송">
         </div>
+        <div class="fgroup" style="font-size:13px;color:#475569;line-height:1.6"><label style="display:flex;gap:8px;align-items:flex-start;font-weight:500"><input type="checkbox" id="qAgree" style="width:auto;margin-top:3px;flex:none"><span>견적 회신을 위해 회사명·담당자·연락처·요청 내용을 수집·이용하는 데 동의합니다. (보유기간 1년, <a href="/privacy.html" style="color:#0b5cad">개인정보처리방침</a>)</span></label></div>
+        <input type="text" id="qWebsite" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px">
-          <button type="submit" class="btn p">공식 견적 요청 메일 작성</button>
+          <button type="submit" class="btn p">공식 견적 요청하기</button>
           <button type="button" class="btn g" id="copyQuoteBtn">요청서 텍스트 복사</button>
         </div>
+        <p id="qStatus" role="status" aria-live="polite" style="margin:12px 0 0;font-size:14px;font-weight:600;line-height:1.6"></p>
       </form>
       <div class="direct-card">
         <h3>빠른 법인 상담 창구</h3>
@@ -273,8 +276,8 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
           <a class="btn g" href="tel:0507-1358-1482" style="flex:1">전화 연결</a>
         </div>
         <div style="margin-top:14px;padding-top:14px;border-top:1px solid #E2E8F0">
-          <small style="display:block;font-size:12px;font-weight:700;color:#0F2744;margin-bottom:4px">자재 구매 + 설치·시공이 함께 필요하신가요?</small>
-          <p style="margin:0 0 10px;font-size:13px;color:#52657A;line-height:1.5">전기·정보통신·소방·산업설비·계장 시공이 필요한 현장은 적격 전문공사업체 연결과 공사 견적·적산을 함께 지원합니다.</p>
+          <small style="display:block;font-size:12px;font-weight:700;color:#FBBF24;margin-bottom:4px">자재 구매 + 설치·시공이 함께 필요하신가요?</small>
+          <p style="margin:0 0 10px;font-size:13px;color:#CBD5E1;line-height:1.5">전기·정보통신·소방·산업설비·계장 시공이 필요한 현장은 적격 전문공사업체 연결과 공사 견적·적산을 함께 지원합니다.</p>
           <div style="display:flex;flex-wrap:wrap;gap:8px">
             <a class="btn g" href="/business-inquiry.html?type=7" data-path="electrics-construction-inquiry" style="flex:1;font-size:13px">설치·시공 연결 문의</a>
             <a class="btn g" href="/construction-partners.html" data-path="electrics-construction-info" style="flex:1;font-size:13px">전문공사 안내</a>
@@ -528,12 +531,36 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
       + '[추가 요청사항]\n' + (nt||'없음');
   }
 
+
+  function coreonLead(pl,btn,okMsg,fallback,statusEl){
+    if(!window.fetch||!window.JSON||/lead_beta=0/.test(location.search)){fallback();return}
+    var bt=btn?btn.textContent:'',done=false;
+    if(btn){btn.disabled=true;btn.textContent='접수 중…'}
+    var end=function(){if(btn){btn.disabled=false;btn.textContent=bt}};
+    var tm=setTimeout(function(){if(!done){done=true;end();fallback()}},12000);
+    var ref='';try{ref=document.referrer?new URL(document.referrer).hostname:''}catch(_){}
+    pl.source=(pl.source+(ref?' · '+ref:'')+(location.search?' · '+location.search.slice(0,80):'')).slice(0,120);
+    pl.page=location.pathname;pl.lang='ko';pl.agree=true;
+    fetch('https://coreon-owner-dash-stg.onrender.com/api/public/lead',{method:'POST',mode:'cors',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify(pl)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})
+      .then(function(x){if(done)return;done=true;clearTimeout(tm);end();
+        if(!(x.ok&&x.j&&x.j.ok)){if(x.j&&x.j.error&&statusEl){statusEl.style.color='#b42318';statusEl.textContent=x.j.error;return}fallback();return}
+        if(statusEl){statusEl.style.color='#0f6e55';statusEl.textContent=okMsg.replace('{ref}',x.j.ref)}
+        try{window.dispatchEvent(new CustomEvent('coreon:lead-received',{detail:{ref:x.j.ref}}))}catch(_){}
+        return true})
+      .catch(function(){if(done)return;done=true;clearTimeout(tm);end();fallback()});
+  }
   document.getElementById('quoteForm').addEventListener('submit', function(e){
     e.preventDefault();
+    var st=document.getElementById('qStatus');st.textContent='';
     var co = document.getElementById('qCompany').value.trim();
     var subj = '[B2B 견적 요청] ' + (co || '전기·계장 자재 문의');
     var body = buildInquiryBody();
-    window.location.href = 'mailto:contact@coreon-global.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+    if(!document.getElementById('qAgree').checked){st.style.color='#b42318';st.textContent='개인정보 수집·이용에 동의해 주세요.';return}
+    var mail=function(){window.location.href = 'mailto:contact@coreon-global.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);};
+    var g=function(id){return document.getElementById(id).value.trim()};
+    coreonLead({itype:'mat',label:'전기·계장 자재 견적 요청',org:co,name:g('qPerson'),contact:g('qContact'),field:'전기·계장 자재',region:g('qDue')?('희망 납기: '+g('qDue')):'',msg:body,source:'electrics-quote',website:g('qWebsite')},
+      this.querySelector('button[type=submit]'),'견적 요청이 접수되었습니다. 접수번호 {ref} · 담당자가 확인 후 남겨 주신 연락처로 공식 견적을 회신드립니다.',mail,st);
   });
   document.getElementById('copyQuoteBtn').addEventListener('click', function(){
     var txt = buildInquiryBody();
