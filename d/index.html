@@ -6,7 +6,7 @@
   var F={profile:'/downloads/COREON-Holdings-Company-Profile-2026.pdf',brochure:'/downloads/COREON-AX-Integrated-Brochure-2026.pdf',pricing:'/downloads/COREON-AX-Official-Pricing-2026.pdf',
     pro:'/downloads/COREON-ESTIMA-PRO-Services-Pricing-2026.pdf',catalog:'/downloads/COREON_AX_Product_Catalog_2026.pdf',estima_guide:'/downloads/COREON-ESTIMA-AX-Quick-Guide-2026.pdf',
     safety_guide:'/downloads/COREON-Safety-AX-Quick-Guide-2026.pdf',estima_manual:'/downloads/COREON_ESTIMA_AX_SHOP_Manual_2026.pdf',safety_manual:'/downloads/COREON_Safety_AX_Agent_Manual_2026.pdf',
-    profile_en:'/assets/docs/COREON_HOLDINGS_Profile_EN_20260928.pdf'};
+    profile_en:'/downloads/COREON-Holdings-Company-Profile-2026.pdf'};
   var q=new URLSearchParams(location.search),ok=!!F[q.get('f')],f=F[q.get('f')]||'/company.html#business';
   var s=(q.get('source')||'mail_ref').toLowerCase();if(!/^[a-z0-9_\-]{1,24}$/.test(s))s='mail_ref';
   var go=function(){location.replace(f)};try{sessionStorage.setItem('coreon_utm_src',s)}catch(e){}
