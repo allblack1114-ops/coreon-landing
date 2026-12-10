@@ -1,4 +1,4 @@
-/* SITE01(2026-11-17) + NAVER-ADS-CONV(2026-12-08)
+/* SITE01(2026-11-17) + NAVER-ADS-CONV(2026-12-08) + NAVER-WCS-LIVE(2026-12-10: 공통키 적용, 실제 접수=lead)
    공식 홈페이지 방문 및 B2B 전환 집계 + 네이버 검색광고(네이버 애즈) 전환추적 연동.
    - 개인정보·쿠키 없이 페이지 경로, 유입 출처(UTM), 3대 전환(도입문의·PDF 다운로드·전화 클릭) 건수만 집계합니다.
    - 네이버 공통키(NAVER_WCS_ID, 예: 's_xxxxxxxxxxxx')를 입력하면 wcslog.js 공식 전환추적이 자동 활성화됩니다. */
@@ -9,7 +9,7 @@
     if (navigator.webdriver) return;
 
     // [설정] 네이버 검색광고 > 도구 > 전환추적에서 발급받은 공통키(s_로 시작)를 입력하십시오.
-    var NAVER_WCS_ID = (typeof window.COREON_NAVER_WCS_ID === 'string' && window.COREON_NAVER_WCS_ID) || '';
+    var NAVER_WCS_ID = (typeof window.COREON_NAVER_WCS_ID === 'string' && window.COREON_NAVER_WCS_ID) || 's_29d63e7112';
     var HIT_ENDPOINT = 'https://estima.coreon-global.com/api/p2/site-hit';
 
     var q = new URLSearchParams(location.search), internal = false;
@@ -115,16 +115,17 @@
         if (lower.indexOf('mailto:contact@coreon-global.com') === 0 ||
             lower.indexOf('/business-inquiry.html') !== -1 ||
             lower.indexOf('#apply') !== -1) {
-          fireConv('inquiry', 'lead');
+          fireConv('inquiry', 'custom003');
           return;
         }
       } catch (e) {}
     }, true);
 
-    document.addEventListener('submit', function () {
+    // 전환 4: 문의 서버 접수 완료(접수번호 발급) = 네이버 '신청(lead)' 전환. 클릭이 아닌 실제 접수만 집계
+    window.addEventListener('coreon:lead-received', function () {
       try {
-        fireConv('inquiry', 'lead');
+        fireConv('lead', 'lead');
       } catch (e) {}
-    }, true);
+    });
   } catch (e) {}
 })();
