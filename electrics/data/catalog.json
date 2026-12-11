@@ -84,14 +84,14 @@
     "orderTrack": "즉시구매·견적",
     "smartstoreUrl": "https://mkt.shopping.naver.com/link/6b114edf0410fb1f95dd482c",
     "name": "LS일렉트릭 Susol DC 배선용차단기 TSD250 TSD320 DC1500V",
-    "model": "TSD250N / TSD320N (3P/4P)",
+    "model": "TSD250 / TSD320 (2P/4P)",
     "summary": "LS일렉트릭 DC 전력·태양광·ESS · IEC 60947-2 DC1500V 태양광·ESS 차단기 · 선택 규격 5종",
     "options": [
-      "TSD250N 3P 125~250A DC1000V",
-      "TSD250N 4P 125~250A DC1500V",
-      "TSD320N 3P 250~320A DC1000V",
-      "TSD320N 4P 250~320A DC1500V",
-      "TSD250H 4P 250A DC1500V"
+      "TSD250 2P N DC1000V 20kA",
+      "TSD250 4P N DC1500V 20kA",
+      "TSD250 4P H DC1500V 50kA",
+      "TSD320 2P N DC1000V 20kA",
+      "TSD320 4P N DC1500V 20kA"
     ],
     "image": "/assets/catalog/cat-ls-mccb-tsd.webp",
     "tags": [
@@ -115,12 +115,12 @@
     "model": "UTD250 / UTD400 UL489B",
     "summary": "LS일렉트릭 DC 전력·태양광·ESS · 북미·수출형 UL489B DC1500V 인증 MCCB · 선택 규격 6종",
     "options": [
-      "UTD250N 3P 150A FTU",
-      "UTD250N 3P 200A FTU",
-      "UTD250N 3P 250A FTU",
-      "UTD400N 3P 300A FTU",
-      "UTD400N 3P 350A FTU",
-      "UTD400N 3P 400A FTU"
+      "UTD250 E FTU 20kA",
+      "UTD250 N FTU 40kA",
+      "UTD250 H FTU 50kA",
+      "UTD400 E FTU 20kA",
+      "UTD400 N FTU 40kA",
+      "UTD400 H FTU 50kA"
     ],
     "image": "/assets/catalog/cat-ls-mccb-utd.webp",
     "tags": [
@@ -144,9 +144,9 @@
     "model": "GIMAC-1000 (5A/RS485/Ethernet)",
     "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 배전반 종합 전력 계측·고조파 분석 · 선택 규격 3종",
     "options": [
-      "GIMAC-1000 5A RS485 기본",
-      "GIMAC-1000 5A RS485+DO",
-      "GIMAC-1000 5A Ethernet+RS485"
+      "NO 5A 기본형(통신무)",
+      "NO M485 5A RS485통신",
+      "NO ETHERNET 5A 이더넷"
     ],
     "image": "/assets/catalog/cat-ls-gimac1000.webp",
     "tags": [
@@ -193,10 +193,10 @@
     "model": "GIPAM-10 (OCR/OCGR/OVGR/UVR)",
     "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 고압 배전반 콤팩트 보호계전기 · 선택 규격 4종",
     "options": [
-      "GIPAM-10 OCR/OCGR 과전류지락",
-      "GIPAM-10 OVR/UVR 과부족전압",
-      "GIPAM-10 OVGR 지락과전압",
-      "GIPAM-10 F/S 통합형"
+      "10CU 5A 과전류 OCR",
+      "10CR 5A 과전류+지락",
+      "10VO 과전압/부족전압",
+      "10NZ 5A 지락과전압/방향"
     ],
     "image": "/assets/catalog/cat-ls-gipam10.webp",
     "tags": [
@@ -217,15 +217,15 @@
     "orderTrack": "즉시구매·견적",
     "smartstoreUrl": "https://mkt.shopping.naver.com/link/6b114ee00410fb1f95dd482e",
     "name": "LS일렉트릭 디지털 보호계전기 DPR-1000 FN FZ AC/DC110V",
-    "model": "DPR-1000 (FN/FZ/MN/TN)",
+    "model": "DPR-1000 (FN/FZ)",
     "summary": "LS일렉트릭 디지털 보호계전·전력계측 · 피더·변압기·전동기 전용 보호계전기 · 선택 규격 6종",
     "options": [
-      "DPR-1000 FN 피더용 기본",
-      "DPR-1000 FZ 피더+지락",
-      "DPR-1000 FN RS485 통신",
-      "DPR-1000 FZ RS485 통신",
-      "DPR-1000 MN 전동기보호",
-      "DPR-1000 TN 변압기보호"
+      "DPR-1000 FN 기본형",
+      "DPR-1000 FN RS M 통신",
+      "DPR-1000 FN RS M AI",
+      "DPR-1000 FZ ZCT 기본",
+      "DPR-1000 FZ RS M 통신",
+      "DPR-1000 FZ RS M AI"
     ],
     "image": "/assets/catalog/cat-ls-dpr1000.webp",
     "tags": [
