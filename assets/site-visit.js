@@ -98,6 +98,15 @@
       try {
         var el = ev.target && ev.target.closest ? ev.target.closest('a, button') : null;
         if (!el) return;
+        // 협력사 연결(외부 이동) 클릭: /out/<협력사>/<위치> 로 건수만 집계 (PARTNER-OUT 2026-12-18)
+        var out = (el.getAttribute('data-out') || '').toLowerCase();
+        if (/^[a-z0-9_\-]{1,24}$/.test(out)) {
+          var place = (el.getAttribute('data-out-place') || 'etc').toLowerCase();
+          if (!/^[a-z0-9_\-]{1,24}$/.test(place)) place = 'etc';
+          var k = 'out_' + out + '_' + place, now = Date.now();
+          if (!(lastConvTs[k] && (now - lastConvTs[k]) < 3000)) { lastConvTs[k] = now; sendHit('/out/' + out + '/' + place, src); }
+          return;
+        }
         var href = (el.getAttribute('href') || '').trim();
         var lower = href.toLowerCase();
         if (!href) return;
