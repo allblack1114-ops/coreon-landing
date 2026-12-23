@@ -62,7 +62,8 @@
     sendHit(location.pathname, src);
 
     // 2. 네이버 애즈 공통 스크립트(wcslog.js) 자동 로드
-    if (NAVER_WCS_ID && /^s_[a-zA-Z0-9]+$/.test(NAVER_WCS_ID) && !internal) {
+    // 정적 공통 스크립트가 이미 로드된 페이지는 중복 로드·중복 유입 집계를 하지 않음(2026-12-24)
+    if (NAVER_WCS_ID && /^s_[a-zA-Z0-9]+$/.test(NAVER_WCS_ID) && !internal && !window.wcs) {
       window.wcs_add = window.wcs_add || {};
       window.wcs_add['wa'] = NAVER_WCS_ID;
       window._nasa = window._nasa || {};

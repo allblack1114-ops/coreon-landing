@@ -189,6 +189,9 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
 <div class="card"><span class="badge2">건별 위탁 수행</span><h3>원가계산서(전문 판단 포함)</h3><p>품셈·단가 판단을 수반하는 원가계산 업무입니다.</p></div>
 <div class="card"><span class="badge2">건별 위탁 수행</span><h3>설계변경 내역 정리</h3><p>변경 전후 수량·단가 대비와 변경 내역서 작성 업무입니다.</p></div>
 <div class="card"><span class="badge2">건별 위탁 수행</span><h3>공내역서 단가 반영 검토</h3><p>공내역서에 단가를 반영하고 적용 기준의 적정성을 검토하는 업무입니다.</p></div>
+<div class="card" id="escalation"><span class="badge2">건별 위탁 수행</span><h3>물가변동(에스컬레이션) 계약금액 조정</h3><p>계약 이후 물가 상승으로 계약금액 조정이 필요한 공공·민간 공사의 조정 신청 자료를 작성합니다. 품목조정률·지수조정률 산정 결과와 조정 내역서를 발주처 제출 형식으로 납품합니다.</p></div>
+<div class="card" id="settlement"><span class="badge2">건별 위탁 수행</span><h3>준공정산·발주처 양식 정산</h3><p>원청·발주처가 정한 정산 양식에 맞추어 산출근거, 일위대가, 원가계산서를 작성합니다. 준공정산 시점의 수량·금액 대사 자료를 함께 납품합니다.</p></div>
+<div class="card" id="quote-review"><span class="badge2">법인·사업장 대상</span><h3>받은 공사 견적서 적정성 검토</h3><p>공장·건물·매장을 운영하는 법인이 시공사로부터 받은 전기·통신·소방·인테리어 공사 견적서의 수량·단가·누락 항목을 검토하여 검토 의견서로 회신합니다.</p></div>
 <div class="card"><span class="badge2">납품 실적 보유</span><h3>기성내역서 정합·ERP 대조 정비</h3><p>전회 ERP 확정 기성과 금회 기성준비본을 공종·품목 단위로 대조하여 재료비·노무비 배분, 누계, 간접비의 불일치를 정비합니다.</p></div>
 </div>
 <div class="note" style="margin-top:20px"><b>최근 수행 실적(고객사 비공개)</b> 수도권 공동주택 전기·정보통신공사 현장(12회 기성)의 전회 ERP 확정 기성 대조, 재료비·노무비 누계 정합, 기성준비본·정합대조표 납품을 완료했습니다(2026.12). 동일한 기성·ERP 정합 관리 기능은 <a href="/estima-ax.html#status">COREON ESTIMA AX</a> 정식 기능으로도 제공됩니다.</div>
@@ -263,7 +266,7 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
 <div class="fg">
 <div class="full"><span class="f" style="display:block;font-weight:700;font-size:14.5px;margin-bottom:6px">공종(복수 선택)</span><div class="checks" role="group" aria-label="공종"><label><input type="checkbox" name="trade" value="전기"> 전기</label><label><input type="checkbox" name="trade" value="정보통신"> 정보통신</label><label><input type="checkbox" name="trade" value="소방"> 소방</label><label><input type="checkbox" name="trade" value="인테리어"> 인테리어</label></div></div>
 <div class="full"><label class="f" for="req">요청 업무</label><select id="req">
-<optgroup label="전문 견적·적산(상담·개별 의뢰)"><option>기성내역서 정합·ERP 대조 정비</option><option>도면 물량산출</option><option>품셈·일위대가</option><option>산출근거서</option><option>원가계산서(품셈·단가 판단 포함)</option><option>설계변경 내역 정리</option><option>공내역서 단가 반영 검토</option></optgroup>
+<optgroup label="전문 견적·적산(상담·개별 의뢰)"><option>기성내역서 정합·ERP 대조 정비</option><option>도면 물량산출</option><option>품셈·일위대가</option><option>산출근거서</option><option>원가계산서(품셈·단가 판단 포함)</option><option>설계변경 내역 정리</option><option>공내역서 단가 반영 검토</option><option>물가변동(에스컬레이션) 계약금액 조정</option><option>준공정산·발주처 양식 정산</option><option>받은 공사 견적서 적정성 검토</option></optgroup>
 <optgroup label="자료처리·운영지원(고객 제공 자료 기준)"><option>공내역서 입력·금액 계산</option><option>원가계산서 계산(고객 제공 수량·단가·제비율)</option><option>단가표 정리·반영</option><option>입력 정합성 검증·확인 요청 사항 정리</option></optgroup>
 </select></div>
 <div><label class="f" for="dwg">도면 보유 여부</label><select id="dwg"><option value="">선택</option><option>DWG·DXF 보유</option><option>PDF 보유</option><option>도면 없음</option></select></div>
@@ -342,5 +345,7 @@ footer{background:#0A1A2F;color:#9FB3C8;font-size:13px;padding:30px 0;line-heigh
 </script>
 <script src="/assets/site-visit.js" defer></script>
 <script src="/assets/coreon-protect.js" defer></script>
+<script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
+<script type="text/javascript">if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "s_29d63e7112";(function(){var i=false;try{i=/[?&]coreon_internal=1/.test(location.search)||localStorage.getItem("coreon_internal")==="1";}catch(e){}if(!i&&window.wcs){wcs.inflow("coreon-global.com");wcs_do();}})();</script>
 </body>
 </html>
